@@ -1,20 +1,14 @@
 {
   "name": "forex",
   "value": {
-    "interbank": 276.413
+    "interbank": 276.3214
   },
   "as_of": "Dec 07, 2026",
-  "source": "open.er-api.com (reference rate — SBP unavailable)",
+  "source": "State Bank of Pakistan (SBP) interbank M2M",
   "ok": true,
-  "fetched_at": "2026-12-07T16:04:38Z",
+  "fetched_at": "2026-12-08T00:46:21Z",
   "cadence": "intraday",
-  "metric": "USD/PKR (reference)",
-  "source_url": "https://open.er-api.com/v6/latest/USD",
-  "approx": true,
-  "via": "er-api",
-  "failover": true,
-  "primary_errors": [
-    "[sbp-m2m] HTTPError: HTTP Error 503: Service Unavailable",
-    "[sbp-home] HTTPError: HTTP Error 503: Service Unavailable"
-  ]
+  "metric": "Interbank USD/PKR",
+  "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
+  "via": "sbp-m2m"
 }

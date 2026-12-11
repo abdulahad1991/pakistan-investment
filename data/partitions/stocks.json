@@ -1,3626 +1,4553 @@
 {
   "name": "stocks",
   "value": {
-    "count": 501,
+    "count": 457,
     "prices": {
-      "ZALR": {
-        "price": 0.24,
-        "ldcp": 0.9,
-        "change": -0.66,
-        "pct": -73.33,
-        "volume": 49531913
+      "YOUW": {
+        "price": 7.41,
+        "ldcp": 7.01,
+        "change": 0.4,
+        "pct": 5.71,
+        "volume": 9170780
       },
       "CSIL": {
-        "price": 6.39,
-        "ldcp": 5.6,
-        "change": 0.79,
-        "pct": 14.11,
-        "volume": 42113078
-      },
-      "TPLL": {
-        "price": 17.46,
-        "ldcp": 18.24,
-        "change": -0.78,
-        "pct": -4.28,
-        "volume": 30250201
+        "price": 6.71,
+        "ldcp": 6.39,
+        "change": 0.32,
+        "pct": 5.01,
+        "volume": 7080573
       },
       "BAPL": {
-        "price": 8.66,
-        "ldcp": 9.66,
-        "change": -1.0,
-        "pct": -10.35,
-        "volume": 24441630
+        "price": 8.5,
+        "ldcp": 8.66,
+        "change": -0.16,
+        "pct": -1.85,
+        "volume": 2758408
       },
-      "CNERGY": {
-        "price": 11.63,
-        "ldcp": 11.61,
-        "change": 0.02,
-        "pct": 0.17,
-        "volume": 16289425
+      "UCAPM": {
+        "price": 46.1,
+        "ldcp": 51.21,
+        "change": -5.11,
+        "pct": -9.98,
+        "volume": 2387924
+      },
+      "WTL": {
+        "price": 1.14,
+        "ldcp": 1.16,
+        "change": -0.02,
+        "pct": -1.72,
+        "volume": 2334175
+      },
+      "ZAL": {
+        "price": 29.3,
+        "ldcp": 28.87,
+        "change": 0.43,
+        "pct": 1.49,
+        "volume": 2053656
+      },
+      "KOSM": {
+        "price": 5.77,
+        "ldcp": 5.6,
+        "change": 0.17,
+        "pct": 3.04,
+        "volume": 1994774
+      },
+      "TPLL": {
+        "price": 17.74,
+        "ldcp": 17.46,
+        "change": 0.28,
+        "pct": 1.6,
+        "volume": 1971830
+      },
+      "TSPL": {
+        "price": 25.5,
+        "ldcp": 23.68,
+        "change": 1.82,
+        "pct": 7.69,
+        "volume": 1603697
+      },
+      "FCCL": {
+        "price": 57.5,
+        "ldcp": 57.28,
+        "change": 0.22,
+        "pct": 0.38,
+        "volume": 1428514
+      },
+      "FPRM": {
+        "price": 23.5,
+        "ldcp": 26.11,
+        "change": -2.61,
+        "pct": -10.0,
+        "volume": 1246156
       },
       "KEL": {
-        "price": 5.9,
-        "ldcp": 5.81,
-        "change": 0.09,
-        "pct": 1.55,
-        "volume": 14451338
+        "price": 5.92,
+        "ldcp": 5.9,
+        "change": 0.02,
+        "pct": 0.34,
+        "volume": 1138561
+      },
+      "PASL": {
+        "price": 6.74,
+        "ldcp": 6.89,
+        "change": -0.15,
+        "pct": -2.18,
+        "volume": 941340
+      },
+      "ARUJ": {
+        "price": 17.19,
+        "ldcp": 17.12,
+        "change": 0.07,
+        "pct": 0.41,
+        "volume": 848779
+      },
+      "UBL": {
+        "price": 299.8,
+        "ldcp": 304.33,
+        "change": -4.53,
+        "pct": -1.49,
+        "volume": 718072
+      },
+      "PAEL": {
+        "price": 32.18,
+        "ldcp": 32.23,
+        "change": -0.05,
+        "pct": -0.15,
+        "volume": 707739
       },
       "NGLEL": {
         "price": 14.26,
-        "ldcp": 13.55,
-        "change": 0.71,
-        "pct": 5.24,
-        "volume": 13307606
-      },
-      "WTL": {
-        "price": 1.16,
-        "ldcp": 1.17,
-        "change": -0.01,
-        "pct": -0.85,
-        "volume": 12480377
-      },
-      "UBL": {
-        "price": 304.33,
-        "ldcp": 318.85,
-        "change": -14.52,
-        "pct": -4.55,
-        "volume": 11854494
-      },
-      "YOUW": {
-        "price": 7.01,
-        "ldcp": 6.96,
-        "change": 0.05,
-        "pct": 0.72,
-        "volume": 10061569
-      },
-      "FPRM": {
-        "price": 26.11,
-        "ldcp": 29.01,
-        "change": -2.9,
-        "pct": -10.0,
-        "volume": 9893410
-      },
-      "TREET": {
-        "price": 26.41,
-        "ldcp": 26.66,
-        "change": -0.25,
-        "pct": -0.94,
-        "volume": 7836859
-      },
-      "PRL": {
-        "price": 81.36,
-        "ldcp": 81.34,
-        "change": 0.02,
-        "pct": 0.03,
-        "volume": 7810523
-      },
-      "PASL": {
-        "price": 6.89,
-        "ldcp": 7.08,
-        "change": -0.19,
-        "pct": -2.68,
-        "volume": 7455226
-      },
-      "PIAHCLA": {
-        "price": 28.81,
-        "ldcp": 29.27,
-        "change": -0.46,
-        "pct": -1.57,
-        "volume": 6709474
+        "ldcp": 14.26,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 600853
       },
       "LSECL": {
-        "price": 1.29,
-        "ldcp": 1.3,
-        "change": -0.01,
-        "pct": -0.77,
-        "volume": 6451020
+        "price": 1.3,
+        "ldcp": 1.29,
+        "change": 0.01,
+        "pct": 0.78,
+        "volume": 591581
       },
-      "PIBTL": {
-        "price": 12.46,
-        "ldcp": 12.76,
-        "change": -0.3,
-        "pct": -2.35,
-        "volume": 6251387
-      },
-      "HUBC": {
-        "price": 210.59,
-        "ldcp": 211.53,
-        "change": -0.94,
-        "pct": -0.44,
-        "volume": 6174972
+      "CNERGY": {
+        "price": 11.58,
+        "ldcp": 11.63,
+        "change": -0.05,
+        "pct": -0.43,
+        "volume": 520279
       },
       "FNEL": {
         "price": 1.11,
-        "ldcp": 1.12,
-        "change": -0.01,
-        "pct": -0.89,
-        "volume": 5810349
+        "ldcp": 1.11,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 411854
+      },
+      "KTML": {
+        "price": 44.5,
+        "ldcp": 44.52,
+        "change": -0.02,
+        "pct": -0.04,
+        "volume": 381910
       },
       "MACFL": {
-        "price": 52.75,
-        "ldcp": 48.78,
-        "change": 3.97,
-        "pct": 8.14,
-        "volume": 5808595
-      },
-      "UCAPM": {
-        "price": 51.21,
-        "ldcp": 56.9,
-        "change": -5.69,
-        "pct": -10.0,
-        "volume": 5269617
-      },
-      "ZAL": {
-        "price": 28.87,
-        "ldcp": 29.52,
-        "change": -0.65,
-        "pct": -2.2,
-        "volume": 5176844
-      },
-      "BOP": {
-        "price": 29.73,
-        "ldcp": 30.0,
-        "change": -0.27,
-        "pct": -0.9,
-        "volume": 4942363
-      },
-      "TPL": {
-        "price": 24.99,
-        "ldcp": 25.03,
-        "change": -0.04,
-        "pct": -0.16,
-        "volume": 4912045
-      },
-      "HIFA": {
-        "price": 5.29,
-        "ldcp": 5.07,
-        "change": 0.22,
-        "pct": 4.34,
-        "volume": 4723895
-      },
-      "ANL": {
-        "price": 9.74,
-        "ldcp": 10.05,
-        "change": -0.31,
-        "pct": -3.08,
-        "volume": 4394942
-      },
-      "CLOV": {
-        "price": 6.05,
-        "ldcp": 6.1,
-        "change": -0.05,
-        "pct": -0.82,
-        "volume": 4204783
-      },
-      "FCCL": {
-        "price": 57.28,
-        "ldcp": 58.65,
-        "change": -1.37,
-        "pct": -2.34,
-        "volume": 4031570
-      },
-      "TSPL": {
-        "price": 23.68,
-        "ldcp": 21.53,
-        "change": 2.15,
-        "pct": 9.99,
-        "volume": 3820271
-      },
-      "KOSM": {
-        "price": 5.6,
-        "ldcp": 5.69,
-        "change": -0.09,
-        "pct": -1.58,
-        "volume": 3593571
-      },
-      "AKBL": {
-        "price": 111.71,
-        "ldcp": 113.0,
-        "change": -1.29,
-        "pct": -1.14,
-        "volume": 3434358
-      },
-      "CWHC": {
-        "price": 19.53,
-        "ldcp": 20.44,
-        "change": -0.91,
-        "pct": -4.45,
-        "volume": 3110015
-      },
-      "NCPL": {
-        "price": 47.46,
-        "ldcp": 47.49,
-        "change": -0.03,
-        "pct": -0.06,
-        "volume": 3042783
+        "price": 51.5,
+        "ldcp": 52.75,
+        "change": -1.25,
+        "pct": -2.37,
+        "volume": 349365
       },
       "TSBL": {
         "price": 2.09,
-        "ldcp": 2.11,
-        "change": -0.02,
-        "pct": -0.95,
-        "volume": 2936129
-      },
-      "UNITY": {
-        "price": 8.0,
-        "ldcp": 8.05,
-        "change": -0.05,
-        "pct": -0.62,
-        "volume": 2709160
-      },
-      "HASCOL": {
-        "price": 15.32,
-        "ldcp": 15.7,
-        "change": -0.38,
-        "pct": -2.42,
-        "volume": 2701099
-      },
-      "EFERT": {
-        "price": 217.81,
-        "ldcp": 218.42,
-        "change": -0.61,
-        "pct": -0.28,
-        "volume": 2672177
-      },
-      "AGL": {
-        "price": 51.26,
-        "ldcp": 52.15,
-        "change": -0.89,
-        "pct": -1.71,
-        "volume": 2655363
-      },
-      "LSEFSL": {
-        "price": 3.06,
-        "ldcp": 3.06,
+        "ldcp": 2.09,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 2632974
-      },
-      "PACE": {
-        "price": 8.84,
-        "ldcp": 8.85,
-        "change": -0.01,
-        "pct": -0.11,
-        "volume": 2570754
-      },
-      "MLCF": {
-        "price": 100.26,
-        "ldcp": 101.65,
-        "change": -1.39,
-        "pct": -1.37,
-        "volume": 2555824
-      },
-      "BAFL": {
-        "price": 56.85,
-        "ldcp": 56.94,
-        "change": -0.09,
-        "pct": -0.16,
-        "volume": 2308140
-      },
-      "WAVESAPP": {
-        "price": 6.96,
-        "ldcp": 6.84,
-        "change": 0.12,
-        "pct": 1.75,
-        "volume": 2235144
-      },
-      "SSGC": {
-        "price": 22.92,
-        "ldcp": 23.25,
-        "change": -0.33,
-        "pct": -1.42,
-        "volume": 2224342
-      },
-      "AGHA": {
-        "price": 6.01,
-        "ldcp": 6.06,
-        "change": -0.05,
-        "pct": -0.83,
-        "volume": 2011494
-      },
-      "TISL": {
-        "price": 5.57,
-        "ldcp": 5.61,
-        "change": -0.04,
-        "pct": -0.71,
-        "volume": 1993711
-      },
-      "DFML": {
-        "price": 17.29,
-        "ldcp": 17.62,
-        "change": -0.33,
-        "pct": -1.87,
-        "volume": 1875504
-      },
-      "DCL": {
-        "price": 10.59,
-        "ldcp": 10.87,
-        "change": -0.28,
-        "pct": -2.58,
-        "volume": 1841447
-      },
-      "DSL": {
-        "price": 4.57,
-        "ldcp": 4.76,
-        "change": -0.19,
-        "pct": -3.99,
-        "volume": 1664326
-      },
-      "BECO": {
-        "price": 4.04,
-        "ldcp": 4.1,
-        "change": -0.06,
-        "pct": -1.46,
-        "volume": 1642358
-      },
-      "NPL": {
-        "price": 49.5,
-        "ldcp": 50.01,
-        "change": -0.51,
-        "pct": -1.02,
-        "volume": 1565254
-      },
-      "HUMNL": {
-        "price": 8.0,
-        "ldcp": 8.11,
-        "change": -0.11,
-        "pct": -1.36,
-        "volume": 1532991
-      },
-      "PREMA": {
-        "price": 31.28,
-        "ldcp": 31.27,
-        "change": 0.01,
-        "pct": 0.03,
-        "volume": 1479355
-      },
-      "FFL": {
-        "price": 15.0,
-        "ldcp": 15.01,
-        "change": -0.01,
-        "pct": -0.07,
-        "volume": 1473762
-      },
-      "OGDC": {
-        "price": 291.62,
-        "ldcp": 294.29,
-        "change": -2.67,
-        "pct": -0.91,
-        "volume": 1354019
-      },
-      "SAIF": {
-        "price": 53.12,
-        "ldcp": 50.88,
-        "change": 2.24,
-        "pct": 4.4,
-        "volume": 1290594
-      },
-      "SPEL": {
-        "price": 48.94,
-        "ldcp": 49.09,
-        "change": -0.15,
-        "pct": -0.31,
-        "volume": 1284703
-      },
-      "SLGL": {
-        "price": 15.93,
-        "ldcp": 16.08,
-        "change": -0.15,
-        "pct": -0.93,
-        "volume": 1273043
-      },
-      "AMTEX": {
-        "price": 4.62,
-        "ldcp": 4.64,
-        "change": -0.02,
-        "pct": -0.43,
-        "volume": 1260168
-      },
-      "SHDT": {
-        "price": 42.27,
-        "ldcp": 41.88,
-        "change": 0.39,
-        "pct": 0.93,
-        "volume": 1227704
-      },
-      "SYS": {
-        "price": 118.86,
-        "ldcp": 120.08,
-        "change": -1.22,
-        "pct": -1.02,
-        "volume": 1177119
-      },
-      "SPSL": {
-        "price": 12.37,
-        "ldcp": 12.6,
-        "change": -0.23,
-        "pct": -1.82,
-        "volume": 1166220
-      },
-      "GGL": {
-        "price": 22.18,
-        "ldcp": 22.11,
-        "change": 0.07,
-        "pct": 0.32,
-        "volume": 1119789
-      },
-      "ARUJ": {
-        "price": 17.12,
-        "ldcp": 15.56,
-        "change": 1.56,
-        "pct": 10.03,
-        "volume": 1107767
-      },
-      "QUICE": {
-        "price": 26.68,
-        "ldcp": 27.21,
-        "change": -0.53,
-        "pct": -1.95,
-        "volume": 1095970
-      },
-      "TBL": {
-        "price": 8.61,
-        "ldcp": 8.72,
-        "change": -0.11,
-        "pct": -1.26,
-        "volume": 1077486
-      },
-      "THCCL": {
-        "price": 73.78,
-        "ldcp": 74.79,
-        "change": -1.01,
-        "pct": -1.35,
-        "volume": 1065231
-      },
-      "PPL": {
-        "price": 207.45,
-        "ldcp": 207.92,
-        "change": -0.47,
-        "pct": -0.23,
-        "volume": 1061360
-      },
-      "ZUMA": {
-        "price": 37.01,
-        "ldcp": 36.58,
-        "change": 0.43,
-        "pct": 1.18,
-        "volume": 1030898
-      },
-      "BBFL": {
-        "price": 34.12,
-        "ldcp": 34.57,
-        "change": -0.45,
-        "pct": -1.3,
-        "volume": 1022928
-      },
-      "SEARL": {
-        "price": 77.35,
-        "ldcp": 78.78,
-        "change": -1.43,
-        "pct": -1.81,
-        "volume": 996477
-      },
-      "HGFA": {
-        "price": 13.83,
-        "ldcp": 13.6,
-        "change": 0.23,
-        "pct": 1.69,
-        "volume": 980285
-      },
-      "WASL": {
-        "price": 6.71,
-        "ldcp": 6.92,
-        "change": -0.21,
-        "pct": -3.03,
-        "volume": 978299
-      },
-      "TPLRF1": {
-        "price": 8.94,
-        "ldcp": 9.03,
-        "change": -0.09,
-        "pct": -1.0,
-        "volume": 976063
-      },
-      "GAMON": {
-        "price": 27.0,
-        "ldcp": 27.24,
-        "change": -0.24,
-        "pct": -0.88,
-        "volume": 970876
-      },
-      "NBP": {
-        "price": 175.94,
-        "ldcp": 176.97,
-        "change": -1.03,
-        "pct": -0.58,
-        "volume": 952718
-      },
-      "TPLP": {
-        "price": 12.94,
-        "ldcp": 13.06,
-        "change": -0.12,
-        "pct": -0.92,
-        "volume": 945666
-      },
-      "MDTL": {
-        "price": 6.81,
-        "ldcp": 6.98,
-        "change": -0.17,
-        "pct": -2.44,
-        "volume": 923505
-      },
-      "TRG": {
-        "price": 54.45,
-        "ldcp": 55.12,
-        "change": -0.67,
-        "pct": -1.22,
-        "volume": 917494
-      },
-      "PAEL": {
-        "price": 32.23,
-        "ldcp": 32.33,
-        "change": -0.1,
-        "pct": -0.31,
-        "volume": 905690
-      },
-      "BAHL": {
-        "price": 164.03,
-        "ldcp": 164.72,
-        "change": -0.69,
-        "pct": -0.42,
-        "volume": 880226
-      },
-      "SELECT": {
-        "price": 21.57,
-        "ldcp": 21.62,
-        "change": -0.05,
-        "pct": -0.23,
-        "volume": 879001
-      },
-      "RPL": {
-        "price": 16.93,
-        "ldcp": 16.56,
-        "change": 0.37,
-        "pct": 2.23,
-        "volume": 870890
-      },
-      "TELE": {
-        "price": 7.03,
-        "ldcp": 7.1,
-        "change": -0.07,
-        "pct": -0.99,
-        "volume": 868489
-      },
-      "NRL": {
-        "price": 453.69,
-        "ldcp": 449.48,
-        "change": 4.21,
-        "pct": 0.94,
-        "volume": 843295
-      },
-      "BNL": {
-        "price": 5.46,
-        "ldcp": 5.57,
-        "change": -0.11,
-        "pct": -1.97,
-        "volume": 839230
-      },
-      "ENGROH": {
-        "price": 300.6,
-        "ldcp": 301.28,
-        "change": -0.68,
-        "pct": -0.23,
-        "volume": 827920
-      },
-      "BCL": {
-        "price": 108.43,
-        "ldcp": 98.57,
-        "change": 9.86,
-        "pct": 10.0,
-        "volume": 824983
-      },
-      "PTC": {
-        "price": 43.69,
-        "ldcp": 44.54,
-        "change": -0.85,
-        "pct": -1.91,
-        "volume": 794403
+        "volume": 346553
       },
       "FCSC": {
-        "price": 5.24,
-        "ldcp": 5.34,
-        "change": -0.1,
-        "pct": -1.87,
-        "volume": 774794
+        "price": 5.33,
+        "ldcp": 5.24,
+        "change": 0.09,
+        "pct": 1.72,
+        "volume": 327384
       },
-      "BFMOD": {
-        "price": 30.65,
-        "ldcp": 30.19,
-        "change": 0.46,
-        "pct": 1.52,
-        "volume": 737473
+      "MLCF": {
+        "price": 101.02,
+        "ldcp": 100.26,
+        "change": 0.76,
+        "pct": 0.76,
+        "volume": 307852
       },
-      "LSEVL": {
-        "price": 12.93,
-        "ldcp": 13.18,
-        "change": -0.25,
-        "pct": -1.9,
-        "volume": 735345
+      "INIL": {
+        "price": 144.0,
+        "ldcp": 144.24,
+        "change": -0.24,
+        "pct": -0.17,
+        "volume": 298298
       },
-      "PIL": {
-        "price": 5.74,
-        "ldcp": 5.37,
-        "change": 0.37,
-        "pct": 6.89,
-        "volume": 726735
+      "TPL": {
+        "price": 24.95,
+        "ldcp": 24.99,
+        "change": -0.04,
+        "pct": -0.16,
+        "volume": 290231
       },
-      "PSO": {
-        "price": 352.07,
-        "ldcp": 352.82,
-        "change": -0.75,
-        "pct": -0.21,
-        "volume": 705934
+      "BOP": {
+        "price": 29.79,
+        "ldcp": 29.73,
+        "change": 0.06,
+        "pct": 0.2,
+        "volume": 287116
       },
-      "FCL": {
-        "price": 23.13,
-        "ldcp": 23.06,
-        "change": 0.07,
-        "pct": 0.3,
-        "volume": 689790
+      "DCL": {
+        "price": 10.61,
+        "ldcp": 10.59,
+        "change": 0.02,
+        "pct": 0.19,
+        "volume": 285497
+      },
+      "PINL": {
+        "price": 9.0,
+        "ldcp": 9.22,
+        "change": -0.22,
+        "pct": -2.39,
+        "volume": 280521
+      },
+      "PIAHCLA": {
+        "price": 28.79,
+        "ldcp": 28.81,
+        "change": -0.02,
+        "pct": -0.07,
+        "volume": 276838
+      },
+      "TREET": {
+        "price": 26.25,
+        "ldcp": 26.41,
+        "change": -0.16,
+        "pct": -0.61,
+        "volume": 251924
       },
       "BML": {
-        "price": 66.13,
-        "ldcp": 68.02,
-        "change": -1.89,
-        "pct": -2.78,
-        "volume": 675397
+        "price": 63.88,
+        "ldcp": 66.13,
+        "change": -2.25,
+        "pct": -3.4,
+        "volume": 245007
       },
-      "AIRLINK": {
-        "price": 108.84,
-        "ldcp": 110.39,
-        "change": -1.55,
-        "pct": -1.4,
-        "volume": 646277
+      "PRL": {
+        "price": 80.9,
+        "ldcp": 81.36,
+        "change": -0.46,
+        "pct": -0.56,
+        "volume": 239746
       },
-      "DGKC": {
-        "price": 198.53,
-        "ldcp": 200.06,
-        "change": -1.53,
-        "pct": -0.76,
-        "volume": 607619
-      },
-      "GCIL": {
-        "price": 32.96,
-        "ldcp": 33.22,
-        "change": -0.26,
-        "pct": -0.78,
-        "volume": 606177
-      },
-      "DFSM": {
-        "price": 13.26,
-        "ldcp": 13.75,
-        "change": -0.49,
-        "pct": -3.56,
-        "volume": 597597
-      },
-      "OBOY": {
-        "price": 12.63,
-        "ldcp": 12.86,
-        "change": -0.23,
-        "pct": -1.79,
-        "volume": 583679
-      },
-      "HBL": {
-        "price": 290.17,
-        "ldcp": 292.86,
-        "change": -2.69,
-        "pct": -0.92,
-        "volume": 563512
+      "ZUMA": {
+        "price": 37.25,
+        "ldcp": 37.01,
+        "change": 0.24,
+        "pct": 0.65,
+        "volume": 236519
       },
       "STPL": {
-        "price": 8.07,
-        "ldcp": 8.16,
-        "change": -0.09,
-        "pct": -1.1,
-        "volume": 562677
+        "price": 8.2,
+        "ldcp": 8.07,
+        "change": 0.13,
+        "pct": 1.61,
+        "volume": 234460
       },
-      "OML": {
-        "price": 118.31,
-        "ldcp": 126.6,
-        "change": -8.29,
-        "pct": -6.55,
-        "volume": 551106
+      "TISL": {
+        "price": 5.55,
+        "ldcp": 5.57,
+        "change": -0.02,
+        "pct": -0.36,
+        "volume": 234007
       },
-      "EFUL": {
-        "price": 118.26,
-        "ldcp": 119.0,
-        "change": -0.74,
-        "pct": -0.62,
-        "volume": 536639
+      "HASCOL": {
+        "price": 15.38,
+        "ldcp": 15.32,
+        "change": 0.06,
+        "pct": 0.39,
+        "volume": 202290
       },
-      "GATM": {
-        "price": 22.65,
-        "ldcp": 22.8,
-        "change": -0.15,
-        "pct": -0.66,
-        "volume": 534529
+      "LSEFSL": {
+        "price": 3.05,
+        "ldcp": 3.06,
+        "change": -0.01,
+        "pct": -0.33,
+        "volume": 191894
       },
-      "SLM": {
-        "price": 20.85,
-        "ldcp": 21.1,
-        "change": -0.25,
-        "pct": -1.18,
-        "volume": 534417
+      "TRG": {
+        "price": 54.8,
+        "ldcp": 54.45,
+        "change": 0.35,
+        "pct": 0.64,
+        "volume": 186828
       },
-      "ITANZ": {
-        "price": 32.78,
-        "ldcp": 33.05,
-        "change": -0.27,
-        "pct": -0.82,
-        "volume": 531197
-      },
-      "NOVENTRA": {
-        "price": 24.08,
-        "ldcp": 24.0,
-        "change": 0.08,
+      "FFL": {
+        "price": 15.05,
+        "ldcp": 15.0,
+        "change": 0.05,
         "pct": 0.33,
-        "volume": 513772
+        "volume": 168103
       },
-      "DWSM": {
-        "price": 8.34,
-        "ldcp": 8.39,
-        "change": -0.05,
-        "pct": -0.6,
-        "volume": 512970
+      "SPEL": {
+        "price": 49.2,
+        "ldcp": 48.94,
+        "change": 0.26,
+        "pct": 0.53,
+        "volume": 160736
       },
-      "CEPB": {
-        "price": 23.38,
-        "ldcp": 23.09,
-        "change": 0.29,
-        "pct": 1.26,
-        "volume": 507669
+      "BCL": {
+        "price": 109.99,
+        "ldcp": 108.43,
+        "change": 1.56,
+        "pct": 1.44,
+        "volume": 155827
       },
-      "AHCL": {
-        "price": 13.95,
-        "ldcp": 14.04,
-        "change": -0.09,
-        "pct": -0.64,
-        "volume": 505987
+      "DNCC": {
+        "price": 27.6,
+        "ldcp": 27.85,
+        "change": -0.25,
+        "pct": -0.9,
+        "volume": 151581
       },
-      "ORM": {
-        "price": 14.36,
-        "ldcp": 14.85,
-        "change": -0.49,
-        "pct": -3.3,
-        "volume": 499521
+      "DGKC": {
+        "price": 200.1,
+        "ldcp": 198.53,
+        "change": 1.57,
+        "pct": 0.79,
+        "volume": 141529
+      },
+      "TPLP": {
+        "price": 12.91,
+        "ldcp": 12.94,
+        "change": -0.03,
+        "pct": -0.23,
+        "volume": 133696
+      },
+      "NCPL": {
+        "price": 47.5,
+        "ldcp": 47.46,
+        "change": 0.04,
+        "pct": 0.08,
+        "volume": 127185
+      },
+      "UBDL": {
+        "price": 33.3,
+        "ldcp": 31.99,
+        "change": 1.31,
+        "pct": 4.1,
+        "volume": 124291
+      },
+      "PIBTL": {
+        "price": 12.43,
+        "ldcp": 12.46,
+        "change": -0.03,
+        "pct": -0.24,
+        "volume": 117952
+      },
+      "SPSL": {
+        "price": 12.29,
+        "ldcp": 12.37,
+        "change": -0.08,
+        "pct": -0.65,
+        "volume": 110041
       },
       "FEM": {
-        "price": 15.64,
-        "ldcp": 15.92,
-        "change": -0.28,
-        "pct": -1.76,
-        "volume": 497176
+        "price": 15.3,
+        "ldcp": 15.64,
+        "change": -0.34,
+        "pct": -2.17,
+        "volume": 104945
       },
-      "MIIETF": {
-        "price": 16.64,
-        "ldcp": 16.73,
-        "change": -0.09,
-        "pct": -0.54,
-        "volume": 490000
+      "LOADS": {
+        "price": 12.11,
+        "ldcp": 12.13,
+        "change": -0.02,
+        "pct": -0.16,
+        "volume": 102813
       },
-      "ALAC": {
-        "price": 23.59,
-        "ldcp": 23.7,
-        "change": -0.11,
-        "pct": -0.46,
-        "volume": 489855
+      "SSML": {
+        "price": 29.52,
+        "ldcp": 26.84,
+        "change": 2.68,
+        "pct": 9.99,
+        "volume": 101568
       },
-      "ICCI": {
-        "price": 26.02,
-        "ldcp": 27.09,
-        "change": -1.07,
-        "pct": -3.95,
-        "volume": 476718
+      "SSGC": {
+        "price": 22.99,
+        "ldcp": 22.92,
+        "change": 0.07,
+        "pct": 0.31,
+        "volume": 101383
       },
-      "NCL": {
-        "price": 46.05,
-        "ldcp": 45.7,
-        "change": 0.35,
-        "pct": 0.77,
-        "volume": 472879
+      "ANL": {
+        "price": 9.7,
+        "ldcp": 9.74,
+        "change": -0.04,
+        "pct": -0.41,
+        "volume": 101210
       },
-      "MZNPETF": {
-        "price": 17.95,
-        "ldcp": 18.03,
-        "change": -0.08,
-        "pct": -0.44,
-        "volume": 455500
+      "ASTL": {
+        "price": 18.1,
+        "ldcp": 18.26,
+        "change": -0.16,
+        "pct": -0.88,
+        "volume": 96002
       },
-      "KOHE": {
-        "price": 14.83,
-        "ldcp": 15.33,
-        "change": -0.5,
-        "pct": -3.26,
-        "volume": 452776
+      "MDTL": {
+        "price": 6.77,
+        "ldcp": 6.81,
+        "change": -0.04,
+        "pct": -0.59,
+        "volume": 95869
       },
-      "SNGP": {
-        "price": 87.13,
-        "ldcp": 86.68,
-        "change": 0.45,
-        "pct": 0.52,
-        "volume": 434280
+      "SLM": {
+        "price": 20.9,
+        "ldcp": 20.85,
+        "change": 0.05,
+        "pct": 0.24,
+        "volume": 95595
       },
-      "WAVES": {
-        "price": 8.64,
-        "ldcp": 8.64,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 433512
+      "PPP": {
+        "price": 153.0,
+        "ldcp": 148.65,
+        "change": 4.35,
+        "pct": 2.93,
+        "volume": 94342
+      },
+      "QUICE": {
+        "price": 26.5,
+        "ldcp": 26.68,
+        "change": -0.18,
+        "pct": -0.67,
+        "volume": 93051
+      },
+      "WAVESAPP": {
+        "price": 6.97,
+        "ldcp": 6.96,
+        "change": 0.01,
+        "pct": 0.14,
+        "volume": 90215
+      },
+      "BECO": {
+        "price": 4.08,
+        "ldcp": 4.04,
+        "change": 0.04,
+        "pct": 0.99,
+        "volume": 89163
+      },
+      "AGL": {
+        "price": 50.75,
+        "ldcp": 51.26,
+        "change": -0.51,
+        "pct": -1.0,
+        "volume": 85475
+      },
+      "HUBC": {
+        "price": 210.75,
+        "ldcp": 210.59,
+        "change": 0.16,
+        "pct": 0.08,
+        "volume": 83032
       },
       "BLUEX": {
-        "price": 5.72,
-        "ldcp": 5.93,
-        "change": -0.21,
-        "pct": -3.54,
-        "volume": 423562
+        "price": 5.75,
+        "ldcp": 5.72,
+        "change": 0.03,
+        "pct": 0.52,
+        "volume": 81501
       },
-      "GGGL": {
-        "price": 8.38,
-        "ldcp": 8.52,
-        "change": -0.14,
-        "pct": -1.64,
-        "volume": 415795
+      "STL": {
+        "price": 22.87,
+        "ldcp": 23.14,
+        "change": -0.27,
+        "pct": -1.17,
+        "volume": 80865
       },
-      "MERIT": {
-        "price": 9.03,
-        "ldcp": 9.13,
-        "change": -0.1,
-        "pct": -1.09,
-        "volume": 402817
+      "PACE": {
+        "price": 8.85,
+        "ldcp": 8.84,
+        "change": 0.01,
+        "pct": 0.11,
+        "volume": 77829
       },
-      "PIOC": {
-        "price": 261.29,
-        "ldcp": 267.32,
-        "change": -6.03,
-        "pct": -2.26,
-        "volume": 387543
+      "WASL": {
+        "price": 6.65,
+        "ldcp": 6.71,
+        "change": -0.06,
+        "pct": -0.89,
+        "volume": 77634
       },
-      "FCEPL": {
-        "price": 154.33,
-        "ldcp": 152.94,
-        "change": 1.39,
-        "pct": 0.91,
-        "volume": 379670
+      "CWHC": {
+        "price": 19.35,
+        "ldcp": 19.53,
+        "change": -0.18,
+        "pct": -0.92,
+        "volume": 76795
       },
-      "TOMCL": {
-        "price": 28.5,
-        "ldcp": 28.61,
-        "change": -0.11,
-        "pct": -0.38,
-        "volume": 372130
+      "MQTM": {
+        "price": 29.84,
+        "ldcp": 28.78,
+        "change": 1.06,
+        "pct": 3.68,
+        "volume": 76684
+      },
+      "PTC": {
+        "price": 43.9,
+        "ldcp": 43.69,
+        "change": 0.21,
+        "pct": 0.48,
+        "volume": 72024
+      },
+      "NRL": {
+        "price": 450.24,
+        "ldcp": 453.69,
+        "change": -3.45,
+        "pct": -0.76,
+        "volume": 69475
       },
       "ASL": {
-        "price": 14.41,
-        "ldcp": 14.62,
-        "change": -0.21,
-        "pct": -1.44,
-        "volume": 368108
+        "price": 14.45,
+        "ldcp": 14.41,
+        "change": 0.04,
+        "pct": 0.28,
+        "volume": 68451
       },
-      "FDPL": {
-        "price": 5.84,
-        "ldcp": 5.96,
+      "BBFL": {
+        "price": 34.16,
+        "ldcp": 34.12,
+        "change": 0.04,
+        "pct": 0.12,
+        "volume": 66230
+      },
+      "OGDC": {
+        "price": 291.33,
+        "ldcp": 291.62,
+        "change": -0.29,
+        "pct": -0.1,
+        "volume": 64568
+      },
+      "LEUL": {
+        "price": 199.73,
+        "ldcp": 181.57,
+        "change": 18.16,
+        "pct": 10.0,
+        "volume": 55888
+      },
+      "NETSOL": {
+        "price": 113.79,
+        "ldcp": 113.82,
+        "change": -0.03,
+        "pct": -0.03,
+        "volume": 55557
+      },
+      "UNITY": {
+        "price": 7.95,
+        "ldcp": 8.0,
+        "change": -0.05,
+        "pct": -0.62,
+        "volume": 53235
+      },
+      "PSO": {
+        "price": 352.7,
+        "ldcp": 352.07,
+        "change": 0.63,
+        "pct": 0.18,
+        "volume": 52230
+      },
+      "GGL": {
+        "price": 22.11,
+        "ldcp": 22.18,
+        "change": -0.07,
+        "pct": -0.32,
+        "volume": 49361
+      },
+      "HUSI": {
+        "price": 55.2,
+        "ldcp": 51.11,
+        "change": 4.09,
+        "pct": 8.0,
+        "volume": 47705
+      },
+      "OBOY": {
+        "price": 12.6,
+        "ldcp": 12.63,
+        "change": -0.03,
+        "pct": -0.24,
+        "volume": 46367
+      },
+      "LIVEN": {
+        "price": 45.82,
+        "ldcp": 46.17,
+        "change": -0.35,
+        "pct": -0.76,
+        "volume": 45699
+      },
+      "AGHA": {
+        "price": 6.07,
+        "ldcp": 6.01,
+        "change": 0.06,
+        "pct": 1.0,
+        "volume": 45224
+      },
+      "HIFA": {
+        "price": 5.35,
+        "ldcp": 5.29,
+        "change": 0.06,
+        "pct": 1.13,
+        "volume": 44796
+      },
+      "AMTEX": {
+        "price": 4.7,
+        "ldcp": 4.62,
+        "change": 0.08,
+        "pct": 1.73,
+        "volume": 44623
+      },
+      "GRR": {
+        "price": 16.75,
+        "ldcp": 16.95,
+        "change": -0.2,
+        "pct": -1.18,
+        "volume": 42931
+      },
+      "ASC": {
+        "price": 7.28,
+        "ldcp": 7.35,
+        "change": -0.07,
+        "pct": -0.95,
+        "volume": 42416
+      },
+      "BAFL": {
+        "price": 56.81,
+        "ldcp": 56.85,
+        "change": -0.04,
+        "pct": -0.07,
+        "volume": 41978
+      },
+      "GCIL": {
+        "price": 33.1,
+        "ldcp": 32.96,
+        "change": 0.14,
+        "pct": 0.43,
+        "volume": 38861
+      },
+      "AIRLINK": {
+        "price": 108.65,
+        "ldcp": 108.84,
+        "change": -0.19,
+        "pct": -0.18,
+        "volume": 37244
+      },
+      "PPL": {
+        "price": 207.0,
+        "ldcp": 207.45,
+        "change": -0.45,
+        "pct": -0.22,
+        "volume": 36996
+      },
+      "MZNPETF": {
+        "price": 17.97,
+        "ldcp": 17.95,
+        "change": 0.02,
+        "pct": 0.11,
+        "volume": 36500
+      },
+      "NBP": {
+        "price": 175.63,
+        "ldcp": 175.94,
+        "change": -0.31,
+        "pct": -0.18,
+        "volume": 34417
+      },
+      "OML": {
+        "price": 114.01,
+        "ldcp": 118.31,
+        "change": -4.3,
+        "pct": -3.63,
+        "volume": 32621
+      },
+      "DSL": {
+        "price": 4.65,
+        "ldcp": 4.57,
+        "change": 0.08,
+        "pct": 1.75,
+        "volume": 32472
+      },
+      "PABC": {
+        "price": 99.0,
+        "ldcp": 97.72,
+        "change": 1.28,
+        "pct": 1.31,
+        "volume": 32235
+      },
+      "DFML": {
+        "price": 17.17,
+        "ldcp": 17.29,
         "change": -0.12,
-        "pct": -2.01,
-        "volume": 352499
+        "pct": -0.69,
+        "volume": 30886
       },
-      "AICL": {
-        "price": 80.81,
-        "ldcp": 81.54,
-        "change": -0.73,
-        "pct": -0.89,
-        "volume": 343711
+      "ASHT": {
+        "price": 43.87,
+        "ldcp": 39.88,
+        "change": 3.99,
+        "pct": 10.01,
+        "volume": 30706
+      },
+      "TELE": {
+        "price": 7.1,
+        "ldcp": 7.03,
+        "change": 0.07,
+        "pct": 1.0,
+        "volume": 30705
+      },
+      "WAVES": {
+        "price": 8.78,
+        "ldcp": 8.64,
+        "change": 0.14,
+        "pct": 1.62,
+        "volume": 30404
+      },
+      "EFERT": {
+        "price": 218.0,
+        "ldcp": 217.81,
+        "change": 0.19,
+        "pct": 0.09,
+        "volume": 29523
+      },
+      "SNGP": {
+        "price": 87.4,
+        "ldcp": 87.13,
+        "change": 0.27,
+        "pct": 0.31,
+        "volume": 29479
       },
       "KOHC": {
         "price": 87.5,
-        "ldcp": 89.97,
-        "change": -2.47,
-        "pct": -2.74,
-        "volume": 340749
-      },
-      "LUCK": {
-        "price": 414.83,
-        "ldcp": 416.87,
-        "change": -2.04,
-        "pct": -0.49,
-        "volume": 334920
-      },
-      "MEBL": {
-        "price": 539.39,
-        "ldcp": 541.88,
-        "change": -2.49,
-        "pct": -0.46,
-        "volume": 328939
-      },
-      "JSMFETF": {
-        "price": 9.74,
-        "ldcp": 9.82,
-        "change": -0.08,
-        "pct": -0.81,
-        "volume": 322000
-      },
-      "FFC": {
-        "price": 576.77,
-        "ldcp": 579.48,
-        "change": -2.71,
-        "pct": -0.47,
-        "volume": 319861
-      },
-      "ATRL": {
-        "price": 888.28,
-        "ldcp": 894.37,
-        "change": -6.09,
-        "pct": -0.68,
-        "volume": 317385
-      },
-      "MARI": {
-        "price": 697.02,
-        "ldcp": 699.09,
-        "change": -2.07,
-        "pct": -0.3,
-        "volume": 304976
-      },
-      "SYM": {
-        "price": 9.9,
-        "ldcp": 9.98,
-        "change": -0.08,
-        "pct": -0.8,
-        "volume": 290062
-      },
-      "CLCPS": {
-        "price": 4.51,
-        "ldcp": 4.79,
-        "change": -0.28,
-        "pct": -5.85,
-        "volume": 285555
-      },
-      "UBDL": {
-        "price": 31.99,
-        "ldcp": 29.08,
-        "change": 2.91,
-        "pct": 10.01,
-        "volume": 283281
-      },
-      "NML": {
-        "price": 128.08,
-        "ldcp": 129.77,
-        "change": -1.69,
-        "pct": -1.3,
-        "volume": 277605
-      },
-      "ANSM": {
-        "price": 24.03,
-        "ldcp": 23.36,
-        "change": 0.67,
-        "pct": 2.87,
-        "volume": 275536
-      },
-      "ITTEFAQ": {
-        "price": 8.08,
-        "ldcp": 8.14,
-        "change": -0.06,
-        "pct": -0.74,
-        "volume": 274541
-      },
-      "STL": {
-        "price": 23.14,
-        "ldcp": 23.26,
-        "change": -0.12,
-        "pct": -0.52,
-        "volume": 258878
-      },
-      "KAPCO": {
-        "price": 26.98,
-        "ldcp": 27.02,
-        "change": -0.04,
-        "pct": -0.15,
-        "volume": 258347
-      },
-      "DNCC": {
-        "price": 27.85,
-        "ldcp": 28.9,
-        "change": -1.05,
-        "pct": -3.63,
-        "volume": 258133
-      },
-      "POWER": {
-        "price": 20.86,
-        "ldcp": 21.13,
-        "change": -0.27,
-        "pct": -1.28,
-        "volume": 256775
-      },
-      "GDL": {
-        "price": 16.9,
-        "ldcp": 17.0,
-        "change": -0.1,
-        "pct": -0.59,
-        "volume": 250988
-      },
-      "DSIL": {
-        "price": 54.31,
-        "ldcp": 54.85,
-        "change": -0.54,
-        "pct": -0.98,
-        "volume": 245523
-      },
-      "NRSL": {
-        "price": 36.14,
-        "ldcp": 36.02,
-        "change": 0.12,
-        "pct": 0.33,
-        "volume": 233956
-      },
-      "786": {
-        "price": 22.34,
-        "ldcp": 22.3,
-        "change": 0.04,
-        "pct": 0.18,
-        "volume": 232441
-      },
-      "FPJM": {
-        "price": 16.44,
-        "ldcp": 17.05,
-        "change": -0.61,
-        "pct": -3.58,
-        "volume": 231611
-      },
-      "CHBL": {
-        "price": 9.59,
-        "ldcp": 9.55,
-        "change": 0.04,
-        "pct": 0.42,
-        "volume": 229765
-      },
-      "LOADS": {
-        "price": 12.13,
-        "ldcp": 12.37,
-        "change": -0.24,
-        "pct": -1.94,
-        "volume": 229410
-      },
-      "WAHDAT": {
-        "price": 13.03,
-        "ldcp": 13.2,
-        "change": -0.17,
-        "pct": -1.29,
-        "volume": 222361
-      },
-      "SSOM": {
-        "price": 624.63,
-        "ldcp": 599.41,
-        "change": 25.22,
-        "pct": 4.21,
-        "volume": 218221
-      },
-      "INKL": {
-        "price": 199.95,
-        "ldcp": 196.29,
-        "change": 3.66,
-        "pct": 1.87,
-        "volume": 217231
-      },
-      "FML": {
-        "price": 39.52,
-        "ldcp": 39.48,
-        "change": 0.04,
-        "pct": 0.1,
-        "volume": 215700
-      },
-      "JSBL": {
-        "price": 11.08,
-        "ldcp": 11.19,
-        "change": -0.11,
-        "pct": -0.98,
-        "volume": 209665
-      },
-      "CPHL": {
-        "price": 60.01,
-        "ldcp": 61.02,
-        "change": -1.01,
-        "pct": -1.65,
-        "volume": 207609
-      },
-      "ALTN": {
-        "price": 6.8,
-        "ldcp": 6.81,
-        "change": -0.01,
-        "pct": -0.15,
-        "volume": 206067
-      },
-      "SNBL": {
-        "price": 18.99,
-        "ldcp": 18.98,
-        "change": 0.01,
-        "pct": 0.05,
-        "volume": 206032
-      },
-      "CJPL": {
-        "price": 15.41,
-        "ldcp": 15.99,
-        "change": -0.58,
-        "pct": -3.63,
-        "volume": 205442
-      },
-      "IPAK": {
-        "price": 29.85,
-        "ldcp": 29.84,
-        "change": 0.01,
-        "pct": 0.03,
-        "volume": 202473
-      },
-      "ASC": {
-        "price": 7.35,
-        "ldcp": 7.43,
-        "change": -0.08,
-        "pct": -1.08,
-        "volume": 201375
-      },
-      "OCTOPUS": {
-        "price": 24.87,
-        "ldcp": 25.13,
-        "change": -0.26,
-        "pct": -1.03,
-        "volume": 197484
-      },
-      "FATIMA": {
-        "price": 148.53,
-        "ldcp": 150.07,
-        "change": -1.54,
-        "pct": -1.03,
-        "volume": 196123
-      },
-      "PTL": {
-        "price": 48.39,
-        "ldcp": 48.11,
-        "change": 0.28,
-        "pct": 0.58,
-        "volume": 192555
-      },
-      "POL": {
-        "price": 663.58,
-        "ldcp": 663.27,
-        "change": 0.31,
-        "pct": 0.05,
-        "volume": 192554
-      },
-      "FECM": {
-        "price": 21.8,
-        "ldcp": 20.5,
-        "change": 1.3,
-        "pct": 6.34,
-        "volume": 188167
-      },
-      "CTM": {
-        "price": 6.2,
-        "ldcp": 6.2,
+        "ldcp": 87.5,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 188120
+        "volume": 26588
       },
-      "AVN": {
-        "price": 25.24,
-        "ldcp": 25.15,
-        "change": 0.09,
-        "pct": 0.36,
-        "volume": 185814
+      "ORM": {
+        "price": 14.3,
+        "ldcp": 14.36,
+        "change": -0.06,
+        "pct": -0.42,
+        "volume": 26020
       },
-      "PSX": {
-        "price": 41.85,
-        "ldcp": 42.28,
-        "change": -0.43,
-        "pct": -1.02,
-        "volume": 181488
+      "SEARL": {
+        "price": 77.49,
+        "ldcp": 77.35,
+        "change": 0.14,
+        "pct": 0.18,
+        "volume": 25568
+      },
+      "SLGL": {
+        "price": 15.8,
+        "ldcp": 15.93,
+        "change": -0.13,
+        "pct": -0.82,
+        "volume": 24644
+      },
+      "THCCL": {
+        "price": 73.83,
+        "ldcp": 73.78,
+        "change": 0.05,
+        "pct": 0.07,
+        "volume": 24505
       },
       "TRSM": {
-        "price": 13.59,
-        "ldcp": 13.8,
-        "change": -0.21,
-        "pct": -1.52,
-        "volume": 181142
+        "price": 13.65,
+        "ldcp": 13.59,
+        "change": 0.06,
+        "pct": 0.44,
+        "volume": 24468
       },
-      "CLVL": {
+      "HICL": {
+        "price": 8.8,
+        "ldcp": 8.88,
+        "change": -0.08,
+        "pct": -0.9,
+        "volume": 24000
+      },
+      "AHCL": {
+        "price": 13.98,
+        "ldcp": 13.95,
+        "change": 0.03,
+        "pct": 0.22,
+        "volume": 23989
+      },
+      "MEBL": {
+        "price": 537.95,
+        "ldcp": 539.39,
+        "change": -1.44,
+        "pct": -0.27,
+        "volume": 22807
+      },
+      "IPAK": {
+        "price": 29.75,
+        "ldcp": 29.85,
+        "change": -0.1,
+        "pct": -0.33,
+        "volume": 22480
+      },
+      "SSOM": {
+        "price": 636.9,
+        "ldcp": 624.63,
+        "change": 12.27,
+        "pct": 1.96,
+        "volume": 21497
+      },
+      "FDPL": {
+        "price": 5.83,
+        "ldcp": 5.84,
+        "change": -0.01,
+        "pct": -0.17,
+        "volume": 21153
+      },
+      "ATRL": {
+        "price": 885.0,
+        "ldcp": 888.28,
+        "change": -3.28,
+        "pct": -0.37,
+        "volume": 21004
+      },
+      "CLCPS": {
+        "price": 4.43,
+        "ldcp": 4.51,
+        "change": -0.08,
+        "pct": -1.77,
+        "volume": 20507
+      },
+      "FFC": {
+        "price": 577.5,
+        "ldcp": 576.77,
+        "change": 0.73,
+        "pct": 0.13,
+        "volume": 19891
+      },
+      "TOMCL": {
         "price": 28.5,
-        "ldcp": 29.11,
-        "change": -0.61,
-        "pct": -2.09,
-        "volume": 172703
-      },
-      "JSCL": {
-        "price": 19.05,
-        "ldcp": 19.27,
-        "change": -0.22,
-        "pct": -1.14,
-        "volume": 170230
-      },
-      "ABHI": {
-        "price": 11.88,
-        "ldcp": 11.97,
-        "change": -0.09,
-        "pct": -0.75,
-        "volume": 169600
-      },
-      "FANM": {
-        "price": 12.32,
-        "ldcp": 12.46,
-        "change": -0.14,
-        "pct": -1.12,
-        "volume": 169444
-      },
-      "ILP": {
-        "price": 100.19,
-        "ldcp": 101.52,
-        "change": -1.33,
-        "pct": -1.31,
-        "volume": 169123
-      },
-      "MFL": {
-        "price": 47.0,
-        "ldcp": 47.32,
-        "change": -0.32,
-        "pct": -0.68,
-        "volume": 168761
-      },
-      "PAKRI": {
-        "price": 16.5,
-        "ldcp": 16.64,
-        "change": -0.14,
-        "pct": -0.84,
-        "volume": 167112
-      },
-      "SPAC2": {
-        "price": 16.04,
-        "ldcp": 15.6,
-        "change": 0.44,
-        "pct": 2.82,
-        "volume": 166866
-      },
-      "FABL": {
-        "price": 93.28,
-        "ldcp": 93.89,
-        "change": -0.61,
-        "pct": -0.65,
-        "volume": 166260
+        "ldcp": 28.5,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 19798
       },
       "DWAE": {
-        "price": 28.07,
-        "ldcp": 30.85,
-        "change": -2.78,
-        "pct": -9.01,
-        "volume": 164370
+        "price": 26.62,
+        "ldcp": 28.07,
+        "change": -1.45,
+        "pct": -5.17,
+        "volume": 19350
       },
-      "PINL": {
-        "price": 9.22,
-        "ldcp": 9.23,
-        "change": -0.01,
-        "pct": -0.11,
-        "volume": 163842
+      "PREMA": {
+        "price": 31.2,
+        "ldcp": 31.28,
+        "change": -0.08,
+        "pct": -0.26,
+        "volume": 19154
       },
-      "UBLPETF": {
-        "price": 28.58,
-        "ldcp": 28.81,
-        "change": -0.23,
-        "pct": -0.8,
-        "volume": 157500
+      "SYS": {
+        "price": 118.75,
+        "ldcp": 118.86,
+        "change": -0.11,
+        "pct": -0.09,
+        "volume": 19144
       },
-      "BIPL": {
-        "price": 24.58,
-        "ldcp": 24.73,
-        "change": -0.15,
-        "pct": -0.61,
-        "volume": 156603
+      "PRWM": {
+        "price": 104.99,
+        "ldcp": 116.66,
+        "change": -11.67,
+        "pct": -10.0,
+        "volume": 18764
       },
-      "JVDC": {
-        "price": 136.84,
-        "ldcp": 137.58,
-        "change": -0.74,
-        "pct": -0.54,
-        "volume": 154483
+      "AKBL": {
+        "price": 111.52,
+        "ldcp": 111.71,
+        "change": -0.19,
+        "pct": -0.17,
+        "volume": 18744
       },
-      "PPP": {
-        "price": 148.65,
-        "ldcp": 135.14,
-        "change": 13.51,
+      "NOVENTRA": {
+        "price": 24.1,
+        "ldcp": 24.08,
+        "change": 0.02,
+        "pct": 0.08,
+        "volume": 18711
+      },
+      "SAIF": {
+        "price": 51.99,
+        "ldcp": 53.12,
+        "change": -1.13,
+        "pct": -2.13,
+        "volume": 18042
+      },
+      "ENGROH": {
+        "price": 300.5,
+        "ldcp": 300.6,
+        "change": -0.1,
+        "pct": -0.03,
+        "volume": 17791
+      },
+      "FCEPL": {
+        "price": 153.51,
+        "ldcp": 154.33,
+        "change": -0.82,
+        "pct": -0.53,
+        "volume": 17693
+      },
+      "NML": {
+        "price": 128.0,
+        "ldcp": 128.08,
+        "change": -0.08,
+        "pct": -0.06,
+        "volume": 16933
+      },
+      "FCL": {
+        "price": 23.21,
+        "ldcp": 23.13,
+        "change": 0.08,
+        "pct": 0.35,
+        "volume": 16209
+      },
+      "FECM": {
+        "price": 21.5,
+        "ldcp": 21.8,
+        "change": -0.3,
+        "pct": -1.38,
+        "volume": 16113
+      },
+      "BELA": {
+        "price": 127.61,
+        "ldcp": 116.01,
+        "change": 11.6,
         "pct": 10.0,
-        "volume": 154334
+        "volume": 16066
       },
-      "LIVEN": {
-        "price": 46.17,
-        "ldcp": 46.39,
-        "change": -0.22,
-        "pct": -0.47,
-        "volume": 150957
+      "CLOV": {
+        "price": 6.07,
+        "ldcp": 6.05,
+        "change": 0.02,
+        "pct": 0.33,
+        "volume": 15797
+      },
+      "PTL": {
+        "price": 48.2,
+        "ldcp": 48.39,
+        "change": -0.19,
+        "pct": -0.39,
+        "volume": 15360
+      },
+      "SHDT": {
+        "price": 43.0,
+        "ldcp": 42.27,
+        "change": 0.73,
+        "pct": 1.73,
+        "volume": 15181
+      },
+      "ARMG": {
+        "price": 116.24,
+        "ldcp": 129.16,
+        "change": -12.92,
+        "pct": -10.0,
+        "volume": 14818
+      },
+      "EPCLPS": {
+        "price": 13.81,
+        "ldcp": 14.01,
+        "change": -0.2,
+        "pct": -1.43,
+        "volume": 14005
+      },
+      "FANM": {
+        "price": 12.28,
+        "ldcp": 12.32,
+        "change": -0.04,
+        "pct": -0.32,
+        "volume": 14005
+      },
+      "FABL": {
+        "price": 92.95,
+        "ldcp": 93.28,
+        "change": -0.33,
+        "pct": -0.35,
+        "volume": 13939
+      },
+      "GAMON": {
+        "price": 26.2,
+        "ldcp": 27.0,
+        "change": -0.8,
+        "pct": -2.96,
+        "volume": 13401
+      },
+      "IBLHL": {
+        "price": 42.45,
+        "ldcp": 42.22,
+        "change": 0.23,
+        "pct": 0.55,
+        "volume": 13304
+      },
+      "NPL": {
+        "price": 49.5,
+        "ldcp": 49.5,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 13268
+      },
+      "FML": {
+        "price": 40.0,
+        "ldcp": 39.52,
+        "change": 0.48,
+        "pct": 1.21,
+        "volume": 12786
       },
       "GCWL": {
         "price": 11.22,
-        "ldcp": 11.4,
-        "change": -0.18,
-        "pct": -1.58,
-        "volume": 139664
-      },
-      "GLAXO": {
-        "price": 331.92,
-        "ldcp": 331.44,
-        "change": 0.48,
-        "pct": 0.15,
-        "volume": 136863
-      },
-      "BPL": {
-        "price": 96.68,
-        "ldcp": 98.55,
-        "change": -1.87,
-        "pct": -1.9,
-        "volume": 136411
-      },
-      "GFIL": {
-        "price": 26.03,
-        "ldcp": 27.0,
-        "change": -0.97,
-        "pct": -3.59,
-        "volume": 135433
-      },
-      "DCR": {
-        "price": 38.71,
-        "ldcp": 38.69,
-        "change": 0.02,
-        "pct": 0.05,
-        "volume": 131316
-      },
-      "MQTM": {
-        "price": 28.78,
-        "ldcp": 26.16,
-        "change": 2.62,
-        "pct": 10.02,
-        "volume": 126055
-      },
-      "KTML": {
-        "price": 44.52,
-        "ldcp": 44.74,
-        "change": -0.22,
-        "pct": -0.49,
-        "volume": 125442
-      },
-      "FRCL": {
-        "price": 125.78,
-        "ldcp": 116.44,
-        "change": 9.34,
-        "pct": 8.02,
-        "volume": 125015
-      },
-      "CPPL": {
-        "price": 85.78,
-        "ldcp": 87.03,
-        "change": -1.25,
-        "pct": -1.44,
-        "volume": 117978
-      },
-      "PGLC": {
-        "price": 17.86,
-        "ldcp": 17.87,
-        "change": -0.01,
-        "pct": -0.06,
-        "volume": 116712
-      },
-      "PICT": {
-        "price": 43.83,
-        "ldcp": 44.63,
-        "change": -0.8,
-        "pct": -1.79,
-        "volume": 114914
-      },
-      "DAAG": {
-        "price": 159.14,
-        "ldcp": 157.39,
-        "change": 1.75,
-        "pct": 1.11,
-        "volume": 112189
-      },
-      "BGL": {
-        "price": 9.25,
-        "ldcp": 9.48,
-        "change": -0.23,
-        "pct": -2.43,
-        "volume": 110341
-      },
-      "SGF": {
-        "price": 107.99,
-        "ldcp": 110.27,
-        "change": -2.28,
-        "pct": -2.07,
-        "volume": 108334
-      },
-      "FIBLM": {
-        "price": 16.16,
-        "ldcp": 16.0,
-        "change": 0.16,
-        "pct": 1.0,
-        "volume": 107428
-      },
-      "ISL": {
-        "price": 81.82,
-        "ldcp": 83.06,
-        "change": -1.24,
-        "pct": -1.49,
-        "volume": 105653
-      },
-      "ARMG": {
-        "price": 129.16,
-        "ldcp": 131.92,
-        "change": -2.76,
-        "pct": -2.09,
-        "volume": 103743
-      },
-      "GRR": {
-        "price": 16.95,
-        "ldcp": 16.96,
-        "change": -0.01,
-        "pct": -0.06,
-        "volume": 101939
-      },
-      "IREIT": {
-        "price": 8.12,
-        "ldcp": 8.08,
-        "change": 0.04,
-        "pct": 0.5,
-        "volume": 101067
-      },
-      "NATF": {
-        "price": 340.04,
-        "ldcp": 340.3,
-        "change": -0.26,
-        "pct": -0.08,
-        "volume": 100888
-      },
-      "NETSOL": {
-        "price": 113.82,
-        "ldcp": 114.35,
-        "change": -0.53,
-        "pct": -0.46,
-        "volume": 96229
-      },
-      "GWLC": {
-        "price": 43.22,
-        "ldcp": 43.96,
-        "change": -0.74,
-        "pct": -1.68,
-        "volume": 95999
-      },
-      "IMS": {
-        "price": 18.33,
-        "ldcp": 18.32,
-        "change": 0.01,
-        "pct": 0.06,
-        "volume": 91174
-      },
-      "KSBP": {
-        "price": 219.44,
-        "ldcp": 215.04,
-        "change": 4.4,
-        "pct": 2.05,
-        "volume": 89618
-      },
-      "TPLT": {
-        "price": 43.03,
-        "ldcp": 44.16,
-        "change": -1.13,
-        "pct": -2.56,
-        "volume": 88203
-      },
-      "ASTL": {
-        "price": 18.26,
-        "ldcp": 18.23,
-        "change": 0.03,
-        "pct": 0.17,
-        "volume": 87105
-      },
-      "SIBL": {
-        "price": 9.37,
-        "ldcp": 9.99,
-        "change": -0.62,
-        "pct": -6.21,
-        "volume": 86973
-      },
-      "TATM": {
-        "price": 121.46,
-        "ldcp": 123.17,
-        "change": -1.71,
-        "pct": -1.39,
-        "volume": 86515
-      },
-      "FCIBL": {
-        "price": 60.47,
-        "ldcp": 65.3,
-        "change": -4.83,
-        "pct": -7.4,
-        "volume": 86061
-      },
-      "BELA": {
-        "price": 116.01,
-        "ldcp": 105.46,
-        "change": 10.55,
-        "pct": 10.0,
-        "volume": 85221
-      },
-      "DADX": {
-        "price": 149.71,
-        "ldcp": 153.04,
-        "change": -3.33,
-        "pct": -2.18,
-        "volume": 85016
-      },
-      "SBL": {
-        "price": 12.0,
-        "ldcp": 12.04,
-        "change": -0.04,
-        "pct": -0.33,
-        "volume": 84694
-      },
-      "SOYASUP": {
-        "price": 26.53,
-        "ldcp": 26.69,
-        "change": -0.16,
-        "pct": -0.6,
-        "volume": 84331
-      },
-      "PRWM": {
-        "price": 116.66,
-        "ldcp": 114.22,
-        "change": 2.44,
-        "pct": 2.14,
-        "volume": 81404
-      },
-      "ADMM": {
-        "price": 52.58,
-        "ldcp": 52.33,
-        "change": 0.25,
-        "pct": 0.48,
-        "volume": 81366
-      },
-      "EMCO": {
-        "price": 38.92,
-        "ldcp": 39.47,
-        "change": -0.55,
-        "pct": -1.39,
-        "volume": 80673
-      },
-      "GADT": {
-        "price": 304.97,
-        "ldcp": 296.84,
-        "change": 8.13,
-        "pct": 2.74,
-        "volume": 80166
-      },
-      "STCL": {
-        "price": 8.95,
-        "ldcp": 8.99,
-        "change": -0.04,
-        "pct": -0.44,
-        "volume": 80066
-      },
-      "UDLI": {
-        "price": 15.97,
-        "ldcp": 16.16,
-        "change": -0.19,
-        "pct": -1.18,
-        "volume": 79907
-      },
-      "PPVC": {
-        "price": 19.02,
-        "ldcp": 20.0,
-        "change": -0.98,
-        "pct": -4.9,
-        "volume": 79135
-      },
-      "DBCI": {
-        "price": 9.81,
-        "ldcp": 9.98,
-        "change": -0.17,
-        "pct": -1.7,
-        "volume": 78941
-      },
-      "MUGHAL": {
-        "price": 60.48,
-        "ldcp": 60.72,
-        "change": -0.24,
-        "pct": -0.39,
-        "volume": 78112
-      },
-      "SPWL": {
-        "price": 7.77,
-        "ldcp": 7.8,
-        "change": -0.03,
-        "pct": -0.38,
-        "volume": 77781
-      },
-      "PQGTL": {
-        "price": 12.34,
-        "ldcp": 12.51,
-        "change": -0.17,
-        "pct": -1.36,
-        "volume": 77499
-      },
-      "ECOP": {
-        "price": 39.08,
-        "ldcp": 39.52,
-        "change": -0.44,
-        "pct": -1.11,
-        "volume": 77425
-      },
-      "GAL": {
-        "price": 509.44,
-        "ldcp": 512.93,
-        "change": -3.49,
-        "pct": -0.68,
-        "volume": 77068
-      },
-      "MCB": {
-        "price": 384.45,
-        "ldcp": 390.65,
-        "change": -6.2,
-        "pct": -1.59,
-        "volume": 75455
-      },
-      "MTL": {
-        "price": 296.21,
-        "ldcp": 299.09,
-        "change": -2.88,
-        "pct": -0.96,
-        "volume": 75423
-      },
-      "TCORP": {
-        "price": 20.38,
-        "ldcp": 20.49,
-        "change": -0.11,
-        "pct": -0.54,
-        "volume": 74684
-      },
-      "HCAR": {
-        "price": 195.61,
-        "ldcp": 196.24,
-        "change": -0.63,
-        "pct": -0.32,
-        "volume": 73298
-      },
-      "HRPL": {
-        "price": 22.05,
-        "ldcp": 22.18,
-        "change": -0.13,
-        "pct": -0.59,
-        "volume": 72743
-      },
-      "IBLHL": {
-        "price": 42.22,
-        "ldcp": 42.28,
-        "change": -0.06,
-        "pct": -0.14,
-        "volume": 72550
-      },
-      "JATM": {
-        "price": 60.95,
-        "ldcp": 62.9,
-        "change": -1.95,
-        "pct": -3.1,
-        "volume": 72050
-      },
-      "JDMT": {
-        "price": 119.65,
-        "ldcp": 121.92,
-        "change": -2.27,
-        "pct": -1.86,
-        "volume": 71392
-      },
-      "FTMM": {
-        "price": 25.83,
-        "ldcp": 26.75,
-        "change": -0.92,
-        "pct": -3.44,
-        "volume": 71038
-      },
-      "KML": {
-        "price": 8.65,
-        "ldcp": 8.86,
-        "change": -0.21,
-        "pct": -2.37,
-        "volume": 70966
-      },
-      "IMAGE": {
-        "price": 22.17,
-        "ldcp": 22.41,
-        "change": -0.24,
-        "pct": -1.07,
-        "volume": 70816
-      },
-      "GATI": {
-        "price": 83.52,
-        "ldcp": 82.98,
-        "change": 0.54,
-        "pct": 0.65,
-        "volume": 70531
-      },
-      "POML": {
-        "price": 223.74,
-        "ldcp": 223.66,
-        "change": 0.08,
-        "pct": 0.04,
-        "volume": 69349
-      },
-      "QTECH": {
-        "price": 33.75,
-        "ldcp": 33.96,
-        "change": -0.21,
-        "pct": -0.62,
-        "volume": 66821
-      },
-      "ZTL": {
-        "price": 17.05,
-        "ldcp": 17.27,
-        "change": -0.22,
-        "pct": -1.27,
-        "volume": 63875
-      },
-      "EPQL": {
-        "price": 25.0,
-        "ldcp": 24.99,
-        "change": 0.01,
-        "pct": 0.04,
-        "volume": 63847
-      },
-      "AKDSL": {
-        "price": 29.59,
-        "ldcp": 29.82,
-        "change": -0.23,
-        "pct": -0.77,
-        "volume": 62496
-      },
-      "DOL": {
-        "price": 29.59,
-        "ldcp": 29.7,
-        "change": -0.11,
-        "pct": -0.37,
-        "volume": 62440
-      },
-      "AATM": {
-        "price": 55.97,
-        "ldcp": 55.11,
-        "change": 0.86,
-        "pct": 1.56,
-        "volume": 56564
-      },
-      "FFLM": {
-        "price": 12.79,
-        "ldcp": 12.87,
-        "change": -0.08,
-        "pct": -0.62,
-        "volume": 54308
-      },
-      "HWQS": {
-        "price": 19.57,
-        "ldcp": 18.91,
-        "change": 0.66,
-        "pct": 3.49,
-        "volume": 53282
-      },
-      "SRVI": {
-        "price": 169.8,
-        "ldcp": 172.12,
-        "change": -2.32,
-        "pct": -1.35,
-        "volume": 52020
-      },
-      "AKGL": {
-        "price": 64.02,
-        "ldcp": 63.02,
-        "change": 1.0,
-        "pct": 1.59,
-        "volume": 51392
-      },
-      "PASM": {
-        "price": 8.83,
-        "ldcp": 8.8,
-        "change": 0.03,
-        "pct": 0.34,
-        "volume": 51066
-      },
-      "CSAP": {
-        "price": 80.8,
-        "ldcp": 81.47,
-        "change": -0.67,
-        "pct": -0.82,
-        "volume": 50567
-      },
-      "GHGL": {
-        "price": 38.27,
-        "ldcp": 38.66,
-        "change": -0.39,
-        "pct": -1.01,
-        "volume": 49321
-      },
-      "SAZEW": {
-        "price": 1406.17,
-        "ldcp": 1410.38,
-        "change": -4.21,
-        "pct": -0.3,
-        "volume": 49088
-      },
-      "MSCL": {
-        "price": 22.8,
-        "ldcp": 22.98,
-        "change": -0.18,
-        "pct": -0.78,
-        "volume": 48829
-      },
-      "LEUL": {
-        "price": 181.57,
-        "ldcp": 165.06,
-        "change": 16.51,
-        "pct": 10.0,
-        "volume": 47656
-      },
-      "AGP": {
-        "price": 150.56,
-        "ldcp": 151.95,
-        "change": -1.39,
-        "pct": -0.91,
-        "volume": 46900
-      },
-      "ABL": {
-        "price": 170.38,
-        "ldcp": 170.1,
-        "change": 0.28,
-        "pct": 0.17,
-        "volume": 46853
-      },
-      "EPCL": {
-        "price": 33.3,
-        "ldcp": 33.18,
-        "change": 0.12,
-        "pct": 0.36,
-        "volume": 45167
-      },
-      "DINT": {
-        "price": 64.44,
-        "ldcp": 60.23,
-        "change": 4.21,
-        "pct": 6.99,
-        "volume": 44123
-      },
-      "HTL": {
-        "price": 36.18,
-        "ldcp": 36.54,
-        "change": -0.36,
-        "pct": -0.98,
-        "volume": 43972
-      },
-      "SLYT": {
-        "price": 29.62,
-        "ldcp": 29.37,
-        "change": 0.25,
-        "pct": 0.85,
-        "volume": 43429
-      },
-      "SSML": {
-        "price": 26.84,
-        "ldcp": 24.4,
-        "change": 2.44,
-        "pct": 10.0,
-        "volume": 42730
-      },
-      "HMB": {
-        "price": 102.19,
-        "ldcp": 102.09,
-        "change": 0.1,
-        "pct": 0.1,
-        "volume": 41783
-      },
-      "AGSML": {
-        "price": 9.04,
-        "ldcp": 9.27,
-        "change": -0.23,
-        "pct": -2.48,
-        "volume": 41729
-      },
-      "GHNI": {
-        "price": 1131.97,
-        "ldcp": 1145.5,
-        "change": -13.53,
-        "pct": -1.18,
-        "volume": 41711
-      },
-      "PAKQATAR": {
-        "price": 15.91,
-        "ldcp": 15.93,
-        "change": -0.02,
-        "pct": -0.13,
-        "volume": 41322
-      },
-      "ADAMS": {
-        "price": 83.15,
-        "ldcp": 87.88,
-        "change": -4.73,
-        "pct": -5.38,
-        "volume": 41105
-      },
-      "GTYR": {
-        "price": 24.05,
-        "ldcp": 24.23,
-        "change": -0.18,
-        "pct": -0.74,
-        "volume": 40269
-      },
-      "UVIC": {
-        "price": 12.72,
-        "ldcp": 12.79,
-        "change": -0.07,
-        "pct": -0.55,
-        "volume": 37553
-      },
-      "ICIBL": {
-        "price": 16.75,
-        "ldcp": 16.75,
+        "ldcp": 11.22,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 37127
+        "volume": 12728
       },
-      "NATM": {
-        "price": 109.63,
-        "ldcp": 100.83,
-        "change": 8.8,
-        "pct": 8.73,
-        "volume": 37093
+      "TBL": {
+        "price": 8.67,
+        "ldcp": 8.61,
+        "change": 0.06,
+        "pct": 0.7,
+        "volume": 12302
       },
-      "FTSM": {
-        "price": 31.25,
-        "ldcp": 31.76,
-        "change": -0.51,
-        "pct": -1.61,
-        "volume": 35643
+      "KPUS": {
+        "price": 1217.9,
+        "ldcp": 1112.43,
+        "change": 105.47,
+        "pct": 9.48,
+        "volume": 12257
       },
-      "KOHTM": {
-        "price": 90.31,
-        "ldcp": 90.88,
-        "change": -0.57,
-        "pct": -0.63,
-        "volume": 34921
+      "786": {
+        "price": 22.65,
+        "ldcp": 22.34,
+        "change": 0.31,
+        "pct": 1.39,
+        "volume": 12091
       },
-      "PABC": {
-        "price": 97.72,
-        "ldcp": 102.02,
-        "change": -4.3,
-        "pct": -4.21,
-        "volume": 34808
+      "CEPB": {
+        "price": 23.25,
+        "ldcp": 23.38,
+        "change": -0.13,
+        "pct": -0.56,
+        "volume": 12020
       },
-      "NNAR": {
-        "price": 21.33,
-        "ldcp": 21.3,
-        "change": 0.03,
-        "pct": 0.14,
-        "volume": 33503
+      "NCL": {
+        "price": 45.8,
+        "ldcp": 46.05,
+        "change": -0.25,
+        "pct": -0.54,
+        "volume": 11767
+      },
+      "CRTM": {
+        "price": 65.15,
+        "ldcp": 64.14,
+        "change": 1.01,
+        "pct": 1.58,
+        "volume": 11764
+      },
+      "SYM": {
+        "price": 10.1,
+        "ldcp": 9.9,
+        "change": 0.2,
+        "pct": 2.02,
+        "volume": 11715
+      },
+      "HBL": {
+        "price": 290.0,
+        "ldcp": 290.17,
+        "change": -0.17,
+        "pct": -0.06,
+        "volume": 11563
+      },
+      "FCEL": {
+        "price": 5.05,
+        "ldcp": 5.09,
+        "change": -0.04,
+        "pct": -0.79,
+        "volume": 11490
+      },
+      "LUCK": {
+        "price": 415.94,
+        "ldcp": 414.83,
+        "change": 1.11,
+        "pct": 0.27,
+        "volume": 11316
+      },
+      "TPLRF1": {
+        "price": 8.99,
+        "ldcp": 8.94,
+        "change": 0.05,
+        "pct": 0.56,
+        "volume": 10803
+      },
+      "STCL": {
+        "price": 9.0,
+        "ldcp": 8.95,
+        "change": 0.05,
+        "pct": 0.56,
+        "volume": 10774
+      },
+      "ICCI": {
+        "price": 25.0,
+        "ldcp": 26.02,
+        "change": -1.02,
+        "pct": -3.92,
+        "volume": 10655
+      },
+      "DCR": {
+        "price": 38.7,
+        "ldcp": 38.71,
+        "change": -0.01,
+        "pct": -0.03,
+        "volume": 10582
+      },
+      "UDLI": {
+        "price": 15.51,
+        "ldcp": 15.97,
+        "change": -0.46,
+        "pct": -2.88,
+        "volume": 10504
+      },
+      "MIIETF": {
+        "price": 16.65,
+        "ldcp": 16.64,
+        "change": 0.01,
+        "pct": 0.06,
+        "volume": 10500
+      },
+      "HBLTETF": {
+        "price": 108.63,
+        "ldcp": 108.74,
+        "change": -0.11,
+        "pct": -0.1,
+        "volume": 10100
+      },
+      "SBL": {
+        "price": 12.28,
+        "ldcp": 12.0,
+        "change": 0.28,
+        "pct": 2.33,
+        "volume": 10022
+      },
+      "PIL": {
+        "price": 5.64,
+        "ldcp": 5.74,
+        "change": -0.1,
+        "pct": -1.74,
+        "volume": 10004
+      },
+      "KOHE": {
+        "price": 14.81,
+        "ldcp": 14.83,
+        "change": -0.02,
+        "pct": -0.13,
+        "volume": 10003
+      },
+      "UNIC": {
+        "price": 12.59,
+        "ldcp": 12.38,
+        "change": 0.21,
+        "pct": 1.7,
+        "volume": 9966
+      },
+      "ITANZ": {
+        "price": 32.42,
+        "ldcp": 32.78,
+        "change": -0.36,
+        "pct": -1.1,
+        "volume": 9323
+      },
+      "PQGTL": {
+        "price": 12.45,
+        "ldcp": 12.34,
+        "change": 0.11,
+        "pct": 0.89,
+        "volume": 9322
+      },
+      "LSEVL": {
+        "price": 12.75,
+        "ldcp": 12.93,
+        "change": -0.18,
+        "pct": -1.39,
+        "volume": 9009
+      },
+      "MUGHAL": {
+        "price": 60.5,
+        "ldcp": 60.48,
+        "change": 0.02,
+        "pct": 0.03,
+        "volume": 8767
+      },
+      "ESBL": {
+        "price": 11.62,
+        "ldcp": 10.97,
+        "change": 0.65,
+        "pct": 5.93,
+        "volume": 8696
+      },
+      "DSIL": {
+        "price": 54.55,
+        "ldcp": 54.31,
+        "change": 0.24,
+        "pct": 0.44,
+        "volume": 8617
+      },
+      "NICL": {
+        "price": 278.05,
+        "ldcp": 277.02,
+        "change": 1.03,
+        "pct": 0.37,
+        "volume": 8509
+      },
+      "ABHI": {
+        "price": 11.92,
+        "ldcp": 11.88,
+        "change": 0.04,
+        "pct": 0.34,
+        "volume": 8444
+      },
+      "ABL": {
+        "price": 170.69,
+        "ldcp": 170.38,
+        "change": 0.31,
+        "pct": 0.18,
+        "volume": 8418
+      },
+      "SPWL": {
+        "price": 7.74,
+        "ldcp": 7.77,
+        "change": -0.03,
+        "pct": -0.39,
+        "volume": 8377
+      },
+      "MARI": {
+        "price": 699.49,
+        "ldcp": 697.02,
+        "change": 2.47,
+        "pct": 0.35,
+        "volume": 8352
+      },
+      "IREIT": {
+        "price": 8.01,
+        "ldcp": 8.12,
+        "change": -0.11,
+        "pct": -1.35,
+        "volume": 8153
+      },
+      "BFMOD": {
+        "price": 30.79,
+        "ldcp": 30.65,
+        "change": 0.14,
+        "pct": 0.46,
+        "volume": 7900
+      },
+      "SELECT": {
+        "price": 21.66,
+        "ldcp": 21.57,
+        "change": 0.09,
+        "pct": 0.42,
+        "volume": 7351
+      },
+      "HAEL": {
+        "price": 27.8,
+        "ldcp": 26.85,
+        "change": 0.95,
+        "pct": 3.54,
+        "volume": 7325
+      },
+      "CFL": {
+        "price": 100.41,
+        "ldcp": 91.28,
+        "change": 9.13,
+        "pct": 10.0,
+        "volume": 7317
+      },
+      "BNL": {
+        "price": 5.5,
+        "ldcp": 5.46,
+        "change": 0.04,
+        "pct": 0.73,
+        "volume": 7233
+      },
+      "JATM": {
+        "price": 61.43,
+        "ldcp": 60.95,
+        "change": 0.48,
+        "pct": 0.79,
+        "volume": 6970
+      },
+      "TATM": {
+        "price": 121.79,
+        "ldcp": 121.46,
+        "change": 0.33,
+        "pct": 0.27,
+        "volume": 6841
       },
       "AHL": {
-        "price": 103.93,
-        "ldcp": 105.03,
-        "change": -1.1,
-        "pct": -1.05,
-        "volume": 33421
+        "price": 103.01,
+        "ldcp": 103.93,
+        "change": -0.92,
+        "pct": -0.88,
+        "volume": 6565
+      },
+      "FRSM": {
+        "price": 42.76,
+        "ldcp": 43.05,
+        "change": -0.29,
+        "pct": -0.67,
+        "volume": 6406
+      },
+      "HUMNL": {
+        "price": 8.11,
+        "ldcp": 8.0,
+        "change": 0.11,
+        "pct": 1.38,
+        "volume": 6262
+      },
+      "MSCL": {
+        "price": 23.25,
+        "ldcp": 22.8,
+        "change": 0.45,
+        "pct": 1.97,
+        "volume": 5974
+      },
+      "POWER": {
+        "price": 21.09,
+        "ldcp": 20.86,
+        "change": 0.23,
+        "pct": 1.1,
+        "volume": 5795
+      },
+      "EMCO": {
+        "price": 39.0,
+        "ldcp": 38.92,
+        "change": 0.08,
+        "pct": 0.21,
+        "volume": 5708
+      },
+      "FPJM": {
+        "price": 16.2,
+        "ldcp": 16.44,
+        "change": -0.24,
+        "pct": -1.46,
+        "volume": 5661
+      },
+      "MERIT": {
+        "price": 9.0,
+        "ldcp": 9.03,
+        "change": -0.03,
+        "pct": -0.33,
+        "volume": 5514
+      },
+      "JSML": {
+        "price": 56.49,
+        "ldcp": 54.9,
+        "change": 1.59,
+        "pct": 2.9,
+        "volume": 5283
+      },
+      "KAPCO": {
+        "price": 26.94,
+        "ldcp": 26.98,
+        "change": -0.04,
+        "pct": -0.15,
+        "volume": 5196
+      },
+      "PNSC": {
+        "price": 630.01,
+        "ldcp": 635.47,
+        "change": -5.46,
+        "pct": -0.86,
+        "volume": 5009
+      },
+      "GTYR": {
+        "price": 24.15,
+        "ldcp": 24.05,
+        "change": 0.1,
+        "pct": 0.42,
+        "volume": 5003
+      },
+      "ALAC": {
+        "price": 23.89,
+        "ldcp": 23.59,
+        "change": 0.3,
+        "pct": 1.27,
+        "volume": 5002
+      },
+      "JGICL": {
+        "price": 76.25,
+        "ldcp": 76.07,
+        "change": 0.18,
+        "pct": 0.24,
+        "volume": 5000
+      },
+      "BPL": {
+        "price": 96.0,
+        "ldcp": 96.68,
+        "change": -0.68,
+        "pct": -0.7,
+        "volume": 4806
+      },
+      "JSCL": {
+        "price": 19.2,
+        "ldcp": 19.05,
+        "change": 0.15,
+        "pct": 0.79,
+        "volume": 4764
+      },
+      "AICL": {
+        "price": 80.79,
+        "ldcp": 80.81,
+        "change": -0.02,
+        "pct": -0.02,
+        "volume": 4758
+      },
+      "FIBLM": {
+        "price": 16.45,
+        "ldcp": 16.16,
+        "change": 0.29,
+        "pct": 1.8,
+        "volume": 4727
+      },
+      "FATIMA": {
+        "price": 148.25,
+        "ldcp": 148.53,
+        "change": -0.28,
+        "pct": -0.19,
+        "volume": 4696
+      },
+      "POML": {
+        "price": 227.1,
+        "ldcp": 223.74,
+        "change": 3.36,
+        "pct": 1.5,
+        "volume": 4688
+      },
+      "CPHL": {
+        "price": 60.0,
+        "ldcp": 60.01,
+        "change": -0.01,
+        "pct": -0.02,
+        "volume": 4658
+      },
+      "EFUG": {
+        "price": 121.89,
+        "ldcp": 123.39,
+        "change": -1.5,
+        "pct": -1.22,
+        "volume": 4575
+      },
+      "UBLPETF": {
+        "price": 28.53,
+        "ldcp": 28.58,
+        "change": -0.05,
+        "pct": -0.18,
+        "volume": 4500
+      },
+      "DFSM": {
+        "price": 13.35,
+        "ldcp": 13.26,
+        "change": 0.09,
+        "pct": 0.68,
+        "volume": 4449
+      },
+      "NRSL": {
+        "price": 36.49,
+        "ldcp": 36.14,
+        "change": 0.35,
+        "pct": 0.97,
+        "volume": 4184
+      },
+      "WAHDAT": {
+        "price": 13.15,
+        "ldcp": 13.03,
+        "change": 0.12,
+        "pct": 0.92,
+        "volume": 4015
+      },
+      "FFLM": {
+        "price": 12.89,
+        "ldcp": 12.79,
+        "change": 0.1,
+        "pct": 0.78,
+        "volume": 4003
+      },
+      "JSMFETF": {
+        "price": 9.78,
+        "ldcp": 9.74,
+        "change": 0.04,
+        "pct": 0.41,
+        "volume": 4000
+      },
+      "OCTOPUS": {
+        "price": 24.89,
+        "ldcp": 24.87,
+        "change": 0.02,
+        "pct": 0.08,
+        "volume": 3673
+      },
+      "DAAG": {
+        "price": 160.0,
+        "ldcp": 159.14,
+        "change": 0.86,
+        "pct": 0.54,
+        "volume": 3531
+      },
+      "MCB": {
+        "price": 386.0,
+        "ldcp": 384.45,
+        "change": 1.55,
+        "pct": 0.4,
+        "volume": 3497
+      },
+      "HCAR": {
+        "price": 196.0,
+        "ldcp": 195.61,
+        "change": 0.39,
+        "pct": 0.2,
+        "volume": 3432
+      },
+      "FRCL": {
+        "price": 124.9,
+        "ldcp": 125.78,
+        "change": -0.88,
+        "pct": -0.7,
+        "volume": 3378
+      },
+      "GRYL": {
+        "price": 56.21,
+        "ldcp": 62.45,
+        "change": -6.24,
+        "pct": -9.99,
+        "volume": 3349
+      },
+      "GGGL": {
+        "price": 8.32,
+        "ldcp": 8.38,
+        "change": -0.06,
+        "pct": -0.72,
+        "volume": 3315
+      },
+      "CSAP": {
+        "price": 81.0,
+        "ldcp": 80.8,
+        "change": 0.2,
+        "pct": 0.25,
+        "volume": 3194
+      },
+      "RPL": {
+        "price": 16.8,
+        "ldcp": 16.93,
+        "change": -0.13,
+        "pct": -0.77,
+        "volume": 3178
+      },
+      "ADMM": {
+        "price": 53.09,
+        "ldcp": 52.58,
+        "change": 0.51,
+        "pct": 0.97,
+        "volume": 3056
+      },
+      "UVIC": {
+        "price": 12.4,
+        "ldcp": 12.72,
+        "change": -0.32,
+        "pct": -2.52,
+        "volume": 3004
+      },
+      "CLVL": {
+        "price": 28.49,
+        "ldcp": 28.5,
+        "change": -0.01,
+        "pct": -0.03,
+        "volume": 3002
+      },
+      "CPPL": {
+        "price": 86.0,
+        "ldcp": 85.78,
+        "change": 0.22,
+        "pct": 0.26,
+        "volume": 2968
+      },
+      "SARC": {
+        "price": 72.54,
+        "ldcp": 74.21,
+        "change": -1.67,
+        "pct": -2.25,
+        "volume": 2936
+      },
+      "PIOC": {
+        "price": 264.0,
+        "ldcp": 261.29,
+        "change": 2.71,
+        "pct": 1.04,
+        "volume": 2893
+      },
+      "PICT": {
+        "price": 43.75,
+        "ldcp": 43.83,
+        "change": -0.08,
+        "pct": -0.18,
+        "volume": 2639
+      },
+      "PSX": {
+        "price": 41.9,
+        "ldcp": 41.85,
+        "change": 0.05,
+        "pct": 0.12,
+        "volume": 2638
+      },
+      "NATM": {
+        "price": 114.5,
+        "ldcp": 109.63,
+        "change": 4.87,
+        "pct": 4.44,
+        "volume": 2623
+      },
+      "LPGL": {
+        "price": 100.51,
+        "ldcp": 101.48,
+        "change": -0.97,
+        "pct": -0.96,
+        "volume": 2505
+      },
+      "FHAM": {
+        "price": 28.7,
+        "ldcp": 28.28,
+        "change": 0.42,
+        "pct": 1.49,
+        "volume": 2504
+      },
+      "KSBP": {
+        "price": 219.96,
+        "ldcp": 219.44,
+        "change": 0.52,
+        "pct": 0.24,
+        "volume": 2497
+      },
+      "PAKQATAR": {
+        "price": 15.8,
+        "ldcp": 15.91,
+        "change": -0.11,
+        "pct": -0.69,
+        "volume": 2496
+      },
+      "DINT": {
+        "price": 64.0,
+        "ldcp": 64.44,
+        "change": -0.44,
+        "pct": -0.68,
+        "volume": 2405
+      },
+      "CHBL": {
+        "price": 9.76,
+        "ldcp": 9.59,
+        "change": 0.17,
+        "pct": 1.77,
+        "volume": 2344
+      },
+      "ILP": {
+        "price": 100.5,
+        "ldcp": 100.19,
+        "change": 0.31,
+        "pct": 0.31,
+        "volume": 2236
+      },
+      "IDEAL": {
+        "price": 70.5,
+        "ldcp": 64.34,
+        "change": 6.16,
+        "pct": 9.57,
+        "volume": 2188
+      },
+      "SERT": {
+        "price": 36.0,
+        "ldcp": 36.8,
+        "change": -0.8,
+        "pct": -2.17,
+        "volume": 2164
+      },
+      "HRPL": {
+        "price": 21.23,
+        "ldcp": 22.05,
+        "change": -0.82,
+        "pct": -3.72,
+        "volume": 2163
+      },
+      "GHNI": {
+        "price": 1135.0,
+        "ldcp": 1131.97,
+        "change": 3.03,
+        "pct": 0.27,
+        "volume": 2134
+      },
+      "NATF": {
+        "price": 340.9,
+        "ldcp": 340.04,
+        "change": 0.86,
+        "pct": 0.25,
+        "volume": 2119
+      },
+      "CCM": {
+        "price": 50.0,
+        "ldcp": 49.66,
+        "change": 0.34,
+        "pct": 0.69,
+        "volume": 2009
+      },
+      "KOIL": {
+        "price": 34.24,
+        "ldcp": 33.91,
+        "change": 0.33,
+        "pct": 0.97,
+        "volume": 2006
+      },
+      "RUBY": {
+        "price": 24.15,
+        "ldcp": 24.01,
+        "change": 0.14,
+        "pct": 0.58,
+        "volume": 2005
+      },
+      "SITC": {
+        "price": 490.0,
+        "ldcp": 484.08,
+        "change": 5.92,
+        "pct": 1.22,
+        "volume": 1992
+      },
+      "PSYL": {
+        "price": 269.99,
+        "ldcp": 259.81,
+        "change": 10.18,
+        "pct": 3.92,
+        "volume": 1985
+      },
+      "GDL": {
+        "price": 16.9,
+        "ldcp": 16.9,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 1904
+      },
+      "MACTER": {
+        "price": 48.51,
+        "ldcp": 49.06,
+        "change": -0.55,
+        "pct": -1.12,
+        "volume": 1815
+      },
+      "LPL": {
+        "price": 17.33,
+        "ldcp": 17.62,
+        "change": -0.29,
+        "pct": -1.65,
+        "volume": 1801
+      },
+      "AATM": {
+        "price": 55.5,
+        "ldcp": 55.97,
+        "change": -0.47,
+        "pct": -0.84,
+        "volume": 1733
+      },
+      "EPCL": {
+        "price": 33.39,
+        "ldcp": 33.3,
+        "change": 0.09,
+        "pct": 0.27,
+        "volume": 1704
+      },
+      "MWMP": {
+        "price": 67.0,
+        "ldcp": 68.21,
+        "change": -1.21,
+        "pct": -1.77,
+        "volume": 1680
+      },
+      "MTL": {
+        "price": 297.0,
+        "ldcp": 296.21,
+        "change": 0.79,
+        "pct": 0.27,
+        "volume": 1665
+      },
+      "SMCPL": {
+        "price": 41.85,
+        "ldcp": 41.1,
+        "change": 0.75,
+        "pct": 1.83,
+        "volume": 1665
+      },
+      "CENI": {
+        "price": 37.6,
+        "ldcp": 37.49,
+        "change": 0.11,
+        "pct": 0.29,
+        "volume": 1616
       },
       "BERG": {
         "price": 101.74,
-        "ldcp": 102.45,
-        "change": -0.71,
-        "pct": -0.69,
-        "volume": 32641
-      },
-      "ESBL": {
-        "price": 10.97,
-        "ldcp": 10.98,
-        "change": -0.01,
-        "pct": -0.09,
-        "volume": 31095
-      },
-      "KSTM": {
-        "price": 17.29,
-        "ldcp": 17.83,
-        "change": -0.54,
-        "pct": -3.03,
-        "volume": 30329
-      },
-      "UNIC": {
-        "price": 12.38,
-        "ldcp": 12.4,
-        "change": -0.02,
-        "pct": -0.16,
-        "volume": 29565
-      },
-      "INIL": {
-        "price": 144.24,
-        "ldcp": 145.57,
-        "change": -1.33,
-        "pct": -0.91,
-        "volume": 29447
-      },
-      "KOIL": {
-        "price": 33.91,
-        "ldcp": 34.29,
-        "change": -0.38,
-        "pct": -1.11,
-        "volume": 29370
-      },
-      "QUET": {
-        "price": 17.63,
-        "ldcp": 18.78,
-        "change": -1.15,
-        "pct": -6.12,
-        "volume": 29286
-      },
-      "HUSI": {
-        "price": 51.11,
-        "ldcp": 46.46,
-        "change": 4.65,
-        "pct": 10.01,
-        "volume": 29082
-      },
-      "PKGI": {
-        "price": 22.66,
-        "ldcp": 22.9,
-        "change": -0.24,
-        "pct": -1.05,
-        "volume": 28602
-      },
-      "FLYNG": {
-        "price": 44.0,
-        "ldcp": 44.2,
-        "change": -0.2,
-        "pct": -0.45,
-        "volume": 26716
-      },
-      "PAKD": {
-        "price": 112.96,
-        "ldcp": 109.02,
-        "change": 3.94,
-        "pct": 3.61,
-        "volume": 26517
-      },
-      "ICL": {
-        "price": 133.73,
-        "ldcp": 134.9,
-        "change": -1.17,
-        "pct": -0.87,
-        "volume": 26108
-      },
-      "BFBIO": {
-        "price": 128.08,
-        "ldcp": 129.9,
-        "change": -1.82,
-        "pct": -1.4,
-        "volume": 25818
-      },
-      "NBPGETF": {
-        "price": 25.75,
-        "ldcp": 25.97,
-        "change": -0.22,
-        "pct": -0.85,
-        "volume": 25500
-      },
-      "IDEAL": {
-        "price": 64.34,
-        "ldcp": 58.49,
-        "change": 5.85,
-        "pct": 10.0,
-        "volume": 25399
-      },
-      "AGIC": {
-        "price": 44.59,
-        "ldcp": 43.96,
-        "change": 0.63,
-        "pct": 1.43,
-        "volume": 25154
-      },
-      "SEL": {
-        "price": 27.94,
-        "ldcp": 28.59,
-        "change": -0.65,
-        "pct": -2.27,
-        "volume": 25120
-      },
-      "SARC": {
-        "price": 74.21,
-        "ldcp": 77.25,
-        "change": -3.04,
-        "pct": -3.94,
-        "volume": 24627
-      },
-      "JSIL": {
-        "price": 37.87,
-        "ldcp": 37.41,
-        "change": 0.46,
-        "pct": 1.23,
-        "volume": 24309
-      },
-      "TOWL": {
-        "price": 129.97,
-        "ldcp": 128.09,
-        "change": 1.88,
-        "pct": 1.47,
-        "volume": 22725
-      },
-      "KPUS": {
-        "price": 1112.43,
-        "ldcp": 1011.3,
-        "change": 101.13,
-        "pct": 10.0,
-        "volume": 22440
-      },
-      "SPL": {
-        "price": 46.07,
-        "ldcp": 46.6,
-        "change": -0.53,
-        "pct": -1.14,
-        "volume": 21568
-      },
-      "TGL": {
-        "price": 188.51,
-        "ldcp": 188.51,
+        "ldcp": 101.74,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 21295
+        "volume": 1595
       },
-      "FZCM": {
-        "price": 329.7,
-        "ldcp": 319.43,
-        "change": 10.27,
-        "pct": 3.22,
-        "volume": 21159
+      "KOHTM": {
+        "price": 91.2,
+        "ldcp": 90.31,
+        "change": 0.89,
+        "pct": 0.99,
+        "volume": 1574
       },
-      "DLL": {
-        "price": 44.67,
-        "ldcp": 44.48,
-        "change": 0.19,
-        "pct": 0.43,
-        "volume": 20994
+      "INKL": {
+        "price": 207.0,
+        "ldcp": 199.95,
+        "change": 7.05,
+        "pct": 3.53,
+        "volume": 1462
       },
-      "SINDM": {
-        "price": 57.97,
-        "ldcp": 59.02,
-        "change": -1.05,
-        "pct": -1.78,
-        "volume": 20053
+      "ICIBL": {
+        "price": 16.95,
+        "ldcp": 16.75,
+        "change": 0.2,
+        "pct": 1.19,
+        "volume": 1460
       },
-      "NEXT": {
-        "price": 17.79,
-        "ldcp": 17.58,
-        "change": 0.21,
-        "pct": 1.2,
-        "volume": 19841
+      "STML": {
+        "price": 51.8,
+        "ldcp": 48.81,
+        "change": 2.99,
+        "pct": 6.13,
+        "volume": 1460
       },
       "MEHT": {
-        "price": 140.72,
-        "ldcp": 143.75,
-        "change": -3.03,
-        "pct": -2.11,
-        "volume": 19657
+        "price": 140.55,
+        "ldcp": 140.72,
+        "change": -0.17,
+        "pct": -0.12,
+        "volume": 1441
       },
-      "LCI": {
-        "price": 178.68,
-        "ldcp": 179.61,
-        "change": -0.93,
-        "pct": -0.52,
-        "volume": 19475
+      "AGTL": {
+        "price": 403.5,
+        "ldcp": 405.89,
+        "change": -2.39,
+        "pct": -0.59,
+        "volume": 1406
       },
-      "SUHJ": {
-        "price": 215.58,
-        "ldcp": 210.73,
-        "change": 4.85,
-        "pct": 2.3,
-        "volume": 19439
+      "DWSM": {
+        "price": 8.25,
+        "ldcp": 8.34,
+        "change": -0.09,
+        "pct": -1.08,
+        "volume": 1403
       },
-      "NICL": {
-        "price": 277.02,
-        "ldcp": 279.55,
-        "change": -2.53,
-        "pct": -0.9,
-        "volume": 19023
-      },
-      "MWMP": {
-        "price": 68.21,
-        "ldcp": 68.53,
-        "change": -0.32,
-        "pct": -0.47,
-        "volume": 18717
-      },
-      "ASTM": {
-        "price": 56.5,
-        "ldcp": 56.99,
-        "change": -0.49,
-        "pct": -0.86,
-        "volume": 18075
-      },
-      "COLG": {
-        "price": 1269.33,
-        "ldcp": 1240.38,
-        "change": 28.95,
-        "pct": 2.33,
-        "volume": 17993
-      },
-      "CHAS": {
-        "price": 106.88,
-        "ldcp": 108.0,
-        "change": -1.12,
-        "pct": -1.04,
-        "volume": 17648
-      },
-      "CRTM": {
-        "price": 64.14,
-        "ldcp": 66.0,
-        "change": -1.86,
-        "pct": -2.82,
-        "volume": 17160
-      },
-      "GSPM": {
-        "price": 7.87,
-        "ldcp": 8.01,
-        "change": -0.14,
-        "pct": -1.75,
-        "volume": 16838
-      },
-      "FRSM": {
-        "price": 43.05,
-        "ldcp": 43.12,
+      "GADT": {
+        "price": 304.9,
+        "ldcp": 304.97,
         "change": -0.07,
-        "pct": -0.16,
-        "volume": 16811
+        "pct": -0.02,
+        "volume": 1403
       },
-      "PNSC": {
-        "price": 635.47,
-        "ldcp": 637.72,
-        "change": -2.25,
-        "pct": -0.35,
-        "volume": 16705
+      "ICL": {
+        "price": 134.49,
+        "ldcp": 133.73,
+        "change": 0.76,
+        "pct": 0.57,
+        "volume": 1398
       },
-      "IML": {
-        "price": 23.25,
-        "ldcp": 23.08,
-        "change": 0.17,
-        "pct": 0.74,
-        "volume": 16560
+      "BUXL": {
+        "price": 318.11,
+        "ldcp": 317.31,
+        "change": 0.8,
+        "pct": 0.25,
+        "volume": 1355
       },
-      "SRR": {
-        "price": 17.74,
-        "ldcp": 17.7,
-        "change": 0.04,
-        "pct": 0.23,
-        "volume": 16220
-      },
-      "HICL": {
-        "price": 8.88,
-        "ldcp": 8.98,
-        "change": -0.1,
-        "pct": -1.11,
-        "volume": 16103
-      },
-      "OLPL": {
-        "price": 45.55,
-        "ldcp": 45.67,
-        "change": -0.12,
-        "pct": -0.26,
-        "volume": 16077
-      },
-      "SKRS": {
-        "price": 23.26,
-        "ldcp": 23.44,
-        "change": -0.18,
-        "pct": -0.77,
-        "volume": 14961
-      },
-      "SHNI": {
-        "price": 7.93,
-        "ldcp": 7.89,
-        "change": 0.04,
-        "pct": 0.51,
-        "volume": 14722
-      },
-      "APL": {
-        "price": 567.13,
-        "ldcp": 567.4,
-        "change": -0.27,
-        "pct": -0.05,
-        "volume": 14498
-      },
-      "WAHN": {
-        "price": 231.36,
-        "ldcp": 230.71,
-        "change": 0.65,
-        "pct": 0.28,
-        "volume": 14348
+      "GAL": {
+        "price": 510.0,
+        "ldcp": 509.44,
+        "change": 0.56,
+        "pct": 0.11,
+        "volume": 1299
       },
       "DIIL": {
-        "price": 79.96,
-        "ldcp": 80.0,
-        "change": -0.04,
-        "pct": -0.05,
-        "volume": 14016
+        "price": 79.97,
+        "ldcp": 79.96,
+        "change": 0.01,
+        "pct": 0.01,
+        "volume": 1225
       },
-      "LPGL": {
-        "price": 101.48,
-        "ldcp": 102.31,
-        "change": -0.83,
-        "pct": -0.81,
-        "volume": 13967
+      "ECOP": {
+        "price": 39.48,
+        "ldcp": 39.08,
+        "change": 0.4,
+        "pct": 1.02,
+        "volume": 1214
       },
-      "HABSM": {
-        "price": 84.47,
-        "ldcp": 84.51,
+      "UDPL": {
+        "price": 90.2,
+        "ldcp": 91.4,
+        "change": -1.2,
+        "pct": -1.31,
+        "volume": 1130
+      },
+      "SPAC2": {
+        "price": 16.0,
+        "ldcp": 16.04,
         "change": -0.04,
+        "pct": -0.25,
+        "volume": 1116
+      },
+      "FCIBL": {
+        "price": 61.79,
+        "ldcp": 60.47,
+        "change": 1.32,
+        "pct": 2.18,
+        "volume": 1110
+      },
+      "TGL": {
+        "price": 189.5,
+        "ldcp": 188.51,
+        "change": 0.99,
+        "pct": 0.53,
+        "volume": 1107
+      },
+      "BIPL": {
+        "price": 24.68,
+        "ldcp": 24.58,
+        "change": 0.1,
+        "pct": 0.41,
+        "volume": 1082
+      },
+      "ASTM": {
+        "price": 56.0,
+        "ldcp": 56.5,
+        "change": -0.5,
+        "pct": -0.88,
+        "volume": 1073
+      },
+      "POL": {
+        "price": 665.5,
+        "ldcp": 663.58,
+        "change": 1.92,
+        "pct": 0.29,
+        "volume": 1069
+      },
+      "AVN": {
+        "price": 25.3,
+        "ldcp": 25.24,
+        "change": 0.06,
+        "pct": 0.24,
+        "volume": 1062
+      },
+      "ADAMS": {
+        "price": 84.0,
+        "ldcp": 83.15,
+        "change": 0.85,
+        "pct": 1.02,
+        "volume": 1057
+      },
+      "AGP": {
+        "price": 150.9,
+        "ldcp": 150.56,
+        "change": 0.34,
+        "pct": 0.23,
+        "volume": 1055
+      },
+      "ACPL": {
+        "price": 255.0,
+        "ldcp": 255.12,
+        "change": -0.12,
         "pct": -0.05,
-        "volume": 13934
+        "volume": 1040
+      },
+      "EWIC": {
+        "price": 79.95,
+        "ldcp": 72.68,
+        "change": 7.27,
+        "pct": 10.0,
+        "volume": 1040
+      },
+      "PGLC": {
+        "price": 18.2,
+        "ldcp": 17.86,
+        "change": 0.34,
+        "pct": 1.9,
+        "volume": 1002
+      },
+      "COLG": {
+        "price": 1275.0,
+        "ldcp": 1269.33,
+        "change": 5.67,
+        "pct": 0.45,
+        "volume": 998
+      },
+      "GATM": {
+        "price": 22.66,
+        "ldcp": 22.65,
+        "change": 0.01,
+        "pct": 0.04,
+        "volume": 854
+      },
+      "BFBIO": {
+        "price": 128.79,
+        "ldcp": 128.08,
+        "change": 0.71,
+        "pct": 0.55,
+        "volume": 850
+      },
+      "QTECH": {
+        "price": 33.98,
+        "ldcp": 33.75,
+        "change": 0.23,
+        "pct": 0.68,
+        "volume": 835
+      },
+      "ATBA": {
+        "price": 165.0,
+        "ldcp": 165.98,
+        "change": -0.98,
+        "pct": -0.59,
+        "volume": 820
+      },
+      "TOWL": {
+        "price": 129.1,
+        "ldcp": 129.97,
+        "change": -0.87,
+        "pct": -0.67,
+        "volume": 804
+      },
+      "SAZEW": {
+        "price": 1406.99,
+        "ldcp": 1406.17,
+        "change": 0.82,
+        "pct": 0.06,
+        "volume": 779
+      },
+      "RICL": {
+        "price": 11.75,
+        "ldcp": 12.0,
+        "change": -0.25,
+        "pct": -2.08,
+        "volume": 750
+      },
+      "JVDC": {
+        "price": 135.8,
+        "ldcp": 136.84,
+        "change": -1.04,
+        "pct": -0.76,
+        "volume": 733
+      },
+      "GOC": {
+        "price": 191.0,
+        "ldcp": 187.3,
+        "change": 3.7,
+        "pct": 1.98,
+        "volume": 720
+      },
+      "GATI": {
+        "price": 83.15,
+        "ldcp": 83.52,
+        "change": -0.37,
+        "pct": -0.44,
+        "volume": 694
+      },
+      "SNBL": {
+        "price": 18.76,
+        "ldcp": 18.99,
+        "change": -0.23,
+        "pct": -1.21,
+        "volume": 684
+      },
+      "FTMM": {
+        "price": 26.2,
+        "ldcp": 25.83,
+        "change": 0.37,
+        "pct": 1.43,
+        "volume": 683
+      },
+      "GLAXO": {
+        "price": 331.01,
+        "ldcp": 331.92,
+        "change": -0.91,
+        "pct": -0.27,
+        "volume": 680
+      },
+      "SGF": {
+        "price": 107.0,
+        "ldcp": 107.99,
+        "change": -0.99,
+        "pct": -0.92,
+        "volume": 626
+      },
+      "EPQL": {
+        "price": 25.0,
+        "ldcp": 25.0,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 595
+      },
+      "BGL": {
+        "price": 9.19,
+        "ldcp": 9.25,
+        "change": -0.06,
+        "pct": -0.65,
+        "volume": 575
+      },
+      "SKRS": {
+        "price": 23.88,
+        "ldcp": 23.26,
+        "change": 0.62,
+        "pct": 2.67,
+        "volume": 553
+      },
+      "SEPL": {
+        "price": 141.5,
+        "ldcp": 140.8,
+        "change": 0.7,
+        "pct": 0.5,
+        "volume": 549
       },
       "PAKL": {
         "price": 78.87,
-        "ldcp": 79.05,
-        "change": -0.18,
-        "pct": -0.23,
-        "volume": 13881
-      },
-      "BFAGRO": {
-        "price": 27.47,
-        "ldcp": 27.52,
-        "change": -0.05,
-        "pct": -0.18,
-        "volume": 13641
-      },
-      "HAEL": {
-        "price": 26.85,
-        "ldcp": 26.39,
-        "change": 0.46,
-        "pct": 1.74,
-        "volume": 13494
-      },
-      "HBLTETF": {
-        "price": 108.74,
-        "ldcp": 108.13,
-        "change": 0.61,
-        "pct": 0.56,
-        "volume": 13400
-      },
-      "MRNS": {
-        "price": 63.91,
-        "ldcp": 64.74,
-        "change": -0.83,
-        "pct": -1.28,
-        "volume": 13046
-      },
-      "BNWM": {
-        "price": 62.25,
-        "ldcp": 62.49,
-        "change": -0.24,
-        "pct": -0.38,
-        "volume": 12639
-      },
-      "CCM": {
-        "price": 49.66,
-        "ldcp": 47.09,
-        "change": 2.57,
-        "pct": 5.46,
-        "volume": 12363
-      },
-      "RUBY": {
-        "price": 24.01,
-        "ldcp": 24.21,
-        "change": -0.2,
-        "pct": -0.83,
-        "volume": 12054
-      },
-      "JSML": {
-        "price": 54.9,
-        "ldcp": 55.35,
-        "change": -0.45,
-        "pct": -0.81,
-        "volume": 11954
-      },
-      "AMBL": {
-        "price": 33.0,
-        "ldcp": 33.5,
-        "change": -0.5,
-        "pct": -1.49,
-        "volume": 11675
-      },
-      "JLICL": {
-        "price": 104.23,
-        "ldcp": 104.71,
-        "change": -0.48,
-        "pct": -0.46,
-        "volume": 11610
-      },
-      "CENI": {
-        "price": 37.49,
-        "ldcp": 37.39,
-        "change": 0.1,
-        "pct": 0.27,
-        "volume": 11454
-      },
-      "IDRT": {
-        "price": 33.0,
-        "ldcp": 33.07,
-        "change": -0.07,
-        "pct": -0.21,
-        "volume": 11448
-      },
-      "SERT": {
-        "price": 36.8,
-        "ldcp": 37.43,
-        "change": -0.63,
-        "pct": -1.68,
-        "volume": 11389
-      },
-      "DEL": {
-        "price": 16.86,
-        "ldcp": 17.0,
-        "change": -0.14,
-        "pct": -0.82,
-        "volume": 11124
-      },
-      "NITGETF": {
-        "price": 32.89,
-        "ldcp": 33.13,
-        "change": -0.24,
-        "pct": -0.72,
-        "volume": 11000
-      },
-      "GOC": {
-        "price": 187.3,
-        "ldcp": 188.18,
-        "change": -0.88,
-        "pct": -0.47,
-        "volume": 10909
-      },
-      "TSMF": {
-        "price": 16.63,
-        "ldcp": 16.08,
-        "change": 0.55,
-        "pct": 3.42,
-        "volume": 10794
-      },
-      "SMCPL": {
-        "price": 41.1,
-        "ldcp": 41.29,
-        "change": -0.19,
-        "pct": -0.46,
-        "volume": 10215
-      },
-      "GUSM": {
-        "price": 9.15,
-        "ldcp": 9.4,
-        "change": -0.25,
-        "pct": -2.66,
-        "volume": 10175
-      },
-      "GRYL": {
-        "price": 62.45,
-        "ldcp": 69.39,
-        "change": -6.94,
-        "pct": -10.0,
-        "volume": 9691
-      },
-      "ACIETF": {
-        "price": 16.46,
-        "ldcp": 16.56,
-        "change": -0.1,
-        "pct": -0.6,
-        "volume": 9500
-      },
-      "FECTC": {
-        "price": 87.43,
-        "ldcp": 88.09,
-        "change": -0.66,
-        "pct": -0.75,
-        "volume": 9239
-      },
-      "HINO": {
-        "price": 298.33,
-        "ldcp": 304.06,
-        "change": -5.73,
-        "pct": -1.88,
-        "volume": 9233
-      },
-      "WAFI": {
-        "price": 159.09,
-        "ldcp": 160.88,
-        "change": -1.79,
-        "pct": -1.11,
-        "volume": 9065
-      },
-      "JSGBETF": {
-        "price": 38.31,
-        "ldcp": 38.68,
-        "change": -0.37,
-        "pct": -0.96,
-        "volume": 9000
-      },
-      "ARCTM": {
-        "price": 68.02,
-        "ldcp": 68.9,
-        "change": -0.88,
-        "pct": -1.28,
-        "volume": 8757
-      },
-      "ZAHID": {
-        "price": 59.74,
-        "ldcp": 59.6,
-        "change": 0.14,
-        "pct": 0.24,
-        "volume": 8494
-      },
-      "SITC": {
-        "price": 484.08,
-        "ldcp": 483.91,
-        "change": 0.17,
-        "pct": 0.03,
-        "volume": 8449
-      },
-      "HALEON": {
-        "price": 669.53,
-        "ldcp": 669.29,
-        "change": 0.24,
-        "pct": 0.04,
-        "volume": 8255
-      },
-      "LPL": {
-        "price": 17.62,
-        "ldcp": 17.5,
-        "change": 0.12,
-        "pct": 0.69,
-        "volume": 8089
-      },
-      "IGIHL": {
-        "price": 239.76,
-        "ldcp": 239.93,
-        "change": -0.17,
-        "pct": -0.07,
-        "volume": 7959
-      },
-      "EPCLPS": {
-        "price": 14.01,
-        "ldcp": 14.0,
-        "change": 0.01,
-        "pct": 0.07,
-        "volume": 7439
-      },
-      "AGIL": {
-        "price": 133.71,
-        "ldcp": 134.04,
-        "change": -0.33,
-        "pct": -0.25,
-        "volume": 7390
-      },
-      "DWTM": {
-        "price": 9.99,
-        "ldcp": 10.45,
-        "change": -0.46,
-        "pct": -4.4,
-        "volume": 7336
-      },
-      "RUPL": {
-        "price": 26.26,
-        "ldcp": 26.69,
-        "change": -0.43,
-        "pct": -1.61,
-        "volume": 7259
-      },
-      "PIM": {
-        "price": 92.49,
-        "ldcp": 94.23,
-        "change": -1.74,
-        "pct": -1.85,
-        "volume": 7248
-      },
-      "BIFO": {
-        "price": 102.17,
-        "ldcp": 102.93,
-        "change": -0.76,
-        "pct": -0.74,
-        "volume": 7069
-      },
-      "THALL": {
-        "price": 533.39,
-        "ldcp": 531.0,
-        "change": 2.39,
-        "pct": 0.45,
-        "volume": 6805
-      },
-      "EFUG": {
-        "price": 123.39,
-        "ldcp": 121.3,
-        "change": 2.09,
-        "pct": 1.72,
-        "volume": 6617
-      },
-      "IDYM": {
-        "price": 151.53,
-        "ldcp": 153.88,
-        "change": -2.35,
-        "pct": -1.53,
-        "volume": 6439
-      },
-      "JAZZSURE": {
-        "price": 96.48,
-        "ldcp": 101.39,
-        "change": -4.91,
-        "pct": -4.84,
-        "volume": 6427
-      },
-      "CFL": {
-        "price": 91.28,
-        "ldcp": 88.86,
-        "change": 2.42,
-        "pct": 2.72,
-        "volume": 6366
-      },
-      "SUTM": {
-        "price": 133.78,
-        "ldcp": 136.69,
-        "change": -2.91,
-        "pct": -2.13,
-        "volume": 6340
-      },
-      "CHCC": {
-        "price": 288.35,
-        "ldcp": 290.75,
-        "change": -2.4,
-        "pct": -0.83,
-        "volume": 6182
-      },
-      "SCBPL": {
-        "price": 59.3,
-        "ldcp": 59.52,
-        "change": -0.22,
-        "pct": -0.37,
-        "volume": 5891
-      },
-      "AGTL": {
-        "price": 405.89,
-        "ldcp": 406.37,
-        "change": -0.48,
-        "pct": -0.12,
-        "volume": 5748
-      },
-      "UDPL": {
-        "price": 91.4,
-        "ldcp": 91.51,
-        "change": -0.11,
-        "pct": -0.12,
-        "volume": 5733
-      },
-      "SEPL": {
-        "price": 140.8,
-        "ldcp": 141.28,
-        "change": -0.48,
-        "pct": -0.34,
-        "volume": 5574
-      },
-      "GEMBCEM": {
-        "price": 14.07,
-        "ldcp": 14.41,
-        "change": -0.34,
-        "pct": -2.36,
-        "volume": 5554
-      },
-      "REDCO": {
-        "price": 32.28,
-        "ldcp": 32.5,
-        "change": -0.22,
-        "pct": -0.68,
-        "volume": 5424
-      },
-      "ALIFE": {
-        "price": 26.73,
-        "ldcp": 27.0,
-        "change": -0.27,
-        "pct": -1.0,
-        "volume": 5417
-      },
-      "MACTER": {
-        "price": 49.06,
-        "ldcp": 49.06,
+        "ldcp": 78.87,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 5214
-      },
-      "BUXL": {
-        "price": 317.31,
-        "ldcp": 320.32,
-        "change": -3.01,
-        "pct": -0.94,
-        "volume": 5192
-      },
-      "PRET": {
-        "price": 626.85,
-        "ldcp": 636.78,
-        "change": -9.93,
-        "pct": -1.56,
-        "volume": 5090
-      },
-      "NAGC": {
-        "price": 125.78,
-        "ldcp": 131.78,
-        "change": -6.0,
-        "pct": -4.55,
-        "volume": 5068
-      },
-      "OLPM": {
-        "price": 25.9,
-        "ldcp": 25.98,
-        "change": -0.08,
-        "pct": -0.31,
-        "volume": 4566
-      },
-      "BWCL": {
-        "price": 444.42,
-        "ldcp": 445.81,
-        "change": -1.39,
-        "pct": -0.31,
-        "volume": 4375
-      },
-      "ATLH": {
-        "price": 1626.44,
-        "ldcp": 1639.31,
-        "change": -12.87,
-        "pct": -0.78,
-        "volume": 4284
-      },
-      "BOK": {
-        "price": 25.06,
-        "ldcp": 25.42,
-        "change": -0.36,
-        "pct": -1.42,
-        "volume": 4230
-      },
-      "STML": {
-        "price": 48.81,
-        "ldcp": 49.76,
-        "change": -0.95,
-        "pct": -1.91,
-        "volume": 4220
-      },
-      "PSYL": {
-        "price": 259.81,
-        "ldcp": 243.79,
-        "change": 16.02,
-        "pct": 6.57,
-        "volume": 4058
-      },
-      "MIRKS": {
-        "price": 32.84,
-        "ldcp": 33.01,
-        "change": -0.17,
-        "pct": -0.51,
-        "volume": 4031
-      },
-      "ATBA": {
-        "price": 165.98,
-        "ldcp": 166.19,
-        "change": -0.21,
-        "pct": -0.13,
-        "volume": 3925
-      },
-      "FSWL": {
-        "price": 192.53,
-        "ldcp": 209.0,
-        "change": -16.47,
-        "pct": -7.88,
-        "volume": 3681
-      },
-      "JGICL": {
-        "price": 76.07,
-        "ldcp": 76.5,
-        "change": -0.43,
-        "pct": -0.56,
-        "volume": 3662
-      },
-      "SZTM": {
-        "price": 134.08,
-        "ldcp": 138.75,
-        "change": -4.67,
-        "pct": -3.37,
-        "volume": 3294
-      },
-      "ABOT": {
-        "price": 1022.76,
-        "ldcp": 1011.53,
-        "change": 11.23,
-        "pct": 1.11,
-        "volume": 3291
-      },
-      "DYNO": {
-        "price": 231.09,
-        "ldcp": 234.1,
-        "change": -3.01,
-        "pct": -1.29,
-        "volume": 2735
-      },
-      "BAFS": {
-        "price": 770.94,
-        "ldcp": 769.7,
-        "change": 1.24,
-        "pct": 0.16,
-        "volume": 2716
-      },
-      "ATIL": {
-        "price": 79.03,
-        "ldcp": 78.96,
-        "change": 0.07,
-        "pct": 0.09,
-        "volume": 2707
-      },
-      "TRIPF": {
-        "price": 121.19,
-        "ldcp": 121.81,
-        "change": -0.62,
-        "pct": -0.51,
-        "volume": 2663
+        "volume": 523
       },
       "KOHP": {
-        "price": 22.65,
-        "ldcp": 22.6,
-        "change": 0.05,
-        "pct": 0.22,
-        "volume": 2628
-      },
-      "SURC": {
-        "price": 132.85,
-        "ldcp": 133.99,
-        "change": -1.14,
-        "pct": -0.85,
-        "volume": 2434
-      },
-      "JDWS": {
-        "price": 919.62,
-        "ldcp": 917.96,
-        "change": 1.66,
-        "pct": 0.18,
-        "volume": 2322
-      },
-      "GCWLPRS": {
-        "price": 109.16,
-        "ldcp": 118.79,
-        "change": -9.63,
-        "pct": -8.11,
-        "volume": 2262
-      },
-      "PAKT": {
-        "price": 1568.06,
-        "ldcp": 1570.08,
-        "change": -2.02,
-        "pct": -0.13,
-        "volume": 2256
-      },
-      "BWHL": {
-        "price": 219.68,
-        "ldcp": 220.27,
+        "price": 22.06,
+        "ldcp": 22.65,
         "change": -0.59,
-        "pct": -0.27,
-        "volume": 2192
-      },
-      "SNAI": {
-        "price": 37.51,
-        "ldcp": 36.11,
-        "change": 1.4,
-        "pct": 3.88,
-        "volume": 2148
-      },
-      "FCEL": {
-        "price": 5.09,
-        "ldcp": 5.07,
-        "change": 0.02,
-        "pct": 0.39,
-        "volume": 2042
-      },
-      "SANSM": {
-        "price": 149.4,
-        "ldcp": 144.02,
-        "change": 5.38,
-        "pct": 3.74,
-        "volume": 1940
-      },
-      "HINOON": {
-        "price": 986.95,
-        "ldcp": 987.11,
-        "change": -0.16,
-        "pct": -0.02,
-        "volume": 1882
-      },
-      "NONS": {
-        "price": 93.84,
-        "ldcp": 93.84,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 1882
-      },
-      "PKGS": {
-        "price": 628.67,
-        "ldcp": 628.43,
-        "change": 0.24,
-        "pct": 0.04,
-        "volume": 1839
-      },
-      "MSOT": {
-        "price": 125.67,
-        "ldcp": 125.95,
-        "change": -0.28,
-        "pct": -0.22,
-        "volume": 1803
-      },
-      "INDU": {
-        "price": 1833.14,
-        "ldcp": 1836.55,
-        "change": -3.41,
-        "pct": -0.19,
-        "volume": 1794
-      },
-      "SHFA": {
-        "price": 439.9,
-        "ldcp": 442.0,
-        "change": -2.1,
-        "pct": -0.47,
-        "volume": 1775
-      },
-      "MFFL": {
-        "price": 140.21,
-        "ldcp": 140.99,
-        "change": -0.78,
-        "pct": -0.55,
-        "volume": 1769
-      },
-      "SHEZ": {
-        "price": 263.04,
-        "ldcp": 263.0,
-        "change": 0.04,
-        "pct": 0.02,
-        "volume": 1523
-      },
-      "MUREB": {
-        "price": 919.36,
-        "ldcp": 916.92,
-        "change": 2.44,
-        "pct": 0.27,
-        "volume": 1496
-      },
-      "SML": {
-        "price": 82.05,
-        "ldcp": 82.24,
-        "change": -0.19,
-        "pct": -0.23,
-        "volume": 1460
-      },
-      "SHCM": {
-        "price": 62.72,
-        "ldcp": 62.84,
-        "change": -0.12,
-        "pct": -0.19,
-        "volume": 1411
-      },
-      "ALNRS": {
-        "price": 136.3,
-        "ldcp": 137.81,
-        "change": -1.51,
-        "pct": -1.1,
-        "volume": 1388
-      },
-      "ANTM": {
-        "price": 47.24,
-        "ldcp": 48.48,
-        "change": -1.24,
-        "pct": -2.56,
-        "volume": 1387
-      },
-      "ACPL": {
-        "price": 255.12,
-        "ldcp": 256.03,
-        "change": -0.91,
-        "pct": -0.36,
-        "volume": 1345
-      },
-      "ASHT": {
-        "price": 39.88,
-        "ldcp": 39.93,
-        "change": -0.05,
-        "pct": -0.12,
-        "volume": 1345
-      },
-      "EWIC": {
-        "price": 72.68,
-        "ldcp": 66.07,
-        "change": 6.61,
-        "pct": 10.01,
-        "volume": 1339
-      },
-      "ELSM": {
-        "price": 188.59,
-        "ldcp": 192.0,
-        "change": -3.41,
-        "pct": -1.78,
-        "volume": 1187
-      },
-      "IBFL": {
-        "price": 235.12,
-        "ldcp": 240.0,
-        "change": -4.88,
-        "pct": -2.03,
-        "volume": 1148
-      },
-      "ARPL": {
-        "price": 382.07,
-        "ldcp": 385.18,
-        "change": -3.11,
-        "pct": -0.81,
-        "volume": 1130
-      },
-      "EXIDE": {
-        "price": 407.0,
-        "ldcp": 408.88,
-        "change": -1.88,
-        "pct": -0.46,
-        "volume": 1094
-      },
-      "FHAM": {
-        "price": 28.28,
-        "ldcp": 28.22,
-        "change": 0.06,
-        "pct": 0.21,
-        "volume": 1066
-      },
-      "BRRG": {
-        "price": 37.59,
-        "ldcp": 37.03,
-        "change": 0.56,
-        "pct": 1.51,
-        "volume": 1024
-      },
-      "BHAT": {
-        "price": 1021.24,
-        "ldcp": 989.3,
-        "change": 31.94,
-        "pct": 3.23,
-        "volume": 952
-      },
-      "STJT": {
-        "price": 112.05,
-        "ldcp": 112.01,
-        "change": 0.04,
-        "pct": 0.04,
-        "volume": 949
-      },
-      "PAKOXY": {
-        "price": 350.04,
-        "ldcp": 350.42,
-        "change": -0.38,
-        "pct": -0.11,
-        "volume": 913
-      },
-      "SHJS": {
-        "price": 149.97,
-        "ldcp": 147.29,
-        "change": 2.68,
-        "pct": 1.82,
-        "volume": 862
-      },
-      "NCML": {
-        "price": 17.82,
-        "ldcp": 18.0,
-        "change": -0.18,
-        "pct": -1.0,
-        "volume": 852
-      },
-      "FIL": {
-        "price": 293.54,
-        "ldcp": 286.46,
-        "change": 7.08,
-        "pct": 2.47,
-        "volume": 823
+        "pct": -2.6,
+        "volume": 516
       },
       "KHTC": {
-        "price": 302.1,
-        "ldcp": 304.09,
-        "change": -1.99,
-        "pct": -0.65,
-        "volume": 810
+        "price": 300.01,
+        "ldcp": 302.1,
+        "change": -2.09,
+        "pct": -0.69,
+        "volume": 514
       },
-      "AKDHL": {
-        "price": 157.31,
-        "ldcp": 165.86,
-        "change": -8.55,
-        "pct": -5.15,
-        "volume": 806
+      "ITTEFAQ": {
+        "price": 8.0,
+        "ldcp": 8.08,
+        "change": -0.08,
+        "pct": -0.99,
+        "volume": 505
+      },
+      "JSIL": {
+        "price": 38.0,
+        "ldcp": 37.87,
+        "change": 0.13,
+        "pct": 0.34,
+        "volume": 503
+      },
+      "ANSM": {
+        "price": 24.25,
+        "ldcp": 24.03,
+        "change": 0.22,
+        "pct": 0.92,
+        "volume": 500
+      },
+      "AMBL": {
+        "price": 33.99,
+        "ldcp": 33.0,
+        "change": 0.99,
+        "pct": 3.0,
+        "volume": 500
+      },
+      "SCBPL": {
+        "price": 59.67,
+        "ldcp": 59.3,
+        "change": 0.37,
+        "pct": 0.62,
+        "volume": 445
+      },
+      "HALEON": {
+        "price": 669.87,
+        "ldcp": 669.53,
+        "change": 0.34,
+        "pct": 0.05,
+        "volume": 440
+      },
+      "AGSML": {
+        "price": 9.25,
+        "ldcp": 9.04,
+        "change": 0.21,
+        "pct": 2.32,
+        "volume": 413
+      },
+      "GHGL": {
+        "price": 38.8,
+        "ldcp": 38.27,
+        "change": 0.53,
+        "pct": 1.39,
+        "volume": 405
+      },
+      "BWCL": {
+        "price": 445.95,
+        "ldcp": 444.42,
+        "change": 1.53,
+        "pct": 0.34,
+        "volume": 384
+      },
+      "HINOON": {
+        "price": 991.0,
+        "ldcp": 986.95,
+        "change": 4.05,
+        "pct": 0.41,
+        "volume": 383
+      },
+      "SINDM": {
+        "price": 57.6,
+        "ldcp": 57.97,
+        "change": -0.37,
+        "pct": -0.64,
+        "volume": 373
+      },
+      "PSEL": {
+        "price": 1140.03,
+        "ldcp": 1144.75,
+        "change": -4.72,
+        "pct": -0.41,
+        "volume": 365
+      },
+      "ISL": {
+        "price": 82.0,
+        "ldcp": 81.82,
+        "change": 0.18,
+        "pct": 0.22,
+        "volume": 355
+      },
+      "IMAGE": {
+        "price": 22.04,
+        "ldcp": 22.17,
+        "change": -0.13,
+        "pct": -0.59,
+        "volume": 331
+      },
+      "PIM": {
+        "price": 94.0,
+        "ldcp": 92.49,
+        "change": 1.51,
+        "pct": 1.63,
+        "volume": 319
+      },
+      "AKGL": {
+        "price": 63.0,
+        "ldcp": 64.02,
+        "change": -1.02,
+        "pct": -1.59,
+        "volume": 318
+      },
+      "DOL": {
+        "price": 29.51,
+        "ldcp": 29.59,
+        "change": -0.08,
+        "pct": -0.27,
+        "volume": 316
+      },
+      "LCI": {
+        "price": 179.98,
+        "ldcp": 178.68,
+        "change": 1.3,
+        "pct": 0.73,
+        "volume": 315
+      },
+      "DEL": {
+        "price": 17.0,
+        "ldcp": 16.86,
+        "change": 0.14,
+        "pct": 0.83,
+        "volume": 303
+      },
+      "ZTL": {
+        "price": 17.45,
+        "ldcp": 17.05,
+        "change": 0.4,
+        "pct": 2.35,
+        "volume": 301
+      },
+      "CHAS": {
+        "price": 106.0,
+        "ldcp": 106.88,
+        "change": -0.88,
+        "pct": -0.82,
+        "volume": 300
+      },
+      "PAKD": {
+        "price": 112.0,
+        "ldcp": 112.96,
+        "change": -0.96,
+        "pct": -0.85,
+        "volume": 295
+      },
+      "FZCM": {
+        "price": 334.0,
+        "ldcp": 329.7,
+        "change": 4.3,
+        "pct": 1.3,
+        "volume": 283
+      },
+      "CHCC": {
+        "price": 289.5,
+        "ldcp": 288.35,
+        "change": 1.15,
+        "pct": 0.4,
+        "volume": 260
+      },
+      "SUHJ": {
+        "price": 206.06,
+        "ldcp": 215.58,
+        "change": -9.52,
+        "pct": -4.42,
+        "volume": 226
+      },
+      "SASML": {
+        "price": 310.0,
+        "ldcp": 293.68,
+        "change": 16.32,
+        "pct": 5.56,
+        "volume": 217
+      },
+      "ARCTM": {
+        "price": 68.9,
+        "ldcp": 68.02,
+        "change": 0.88,
+        "pct": 1.29,
+        "volume": 213
+      },
+      "MFL": {
+        "price": 46.8,
+        "ldcp": 47.0,
+        "change": -0.2,
+        "pct": -0.43,
+        "volume": 210
+      },
+      "INDU": {
+        "price": 1825.0,
+        "ldcp": 1833.14,
+        "change": -8.14,
+        "pct": -0.44,
+        "volume": 204
+      },
+      "FECTC": {
+        "price": 87.8,
+        "ldcp": 87.43,
+        "change": 0.37,
+        "pct": 0.42,
+        "volume": 204
+      },
+      "JSBL": {
+        "price": 11.26,
+        "ldcp": 11.08,
+        "change": 0.18,
+        "pct": 1.63,
+        "volume": 202
+      },
+      "NSRM": {
+        "price": 256.99,
+        "ldcp": 234.68,
+        "change": 22.31,
+        "pct": 9.51,
+        "volume": 200
+      },
+      "BHAT": {
+        "price": 1059.0,
+        "ldcp": 1021.24,
+        "change": 37.76,
+        "pct": 3.7,
+        "volume": 187
+      },
+      "TSML": {
+        "price": 639.0,
+        "ldcp": 615.01,
+        "change": 23.99,
+        "pct": 3.9,
+        "volume": 172
+      },
+      "NEXT": {
+        "price": 19.0,
+        "ldcp": 17.79,
+        "change": 1.21,
+        "pct": 6.8,
+        "volume": 166
+      },
+      "SML": {
+        "price": 83.45,
+        "ldcp": 82.05,
+        "change": 1.4,
+        "pct": 1.71,
+        "volume": 158
+      },
+      "REWM": {
+        "price": 171.99,
+        "ldcp": 160.42,
+        "change": 11.57,
+        "pct": 7.21,
+        "volume": 155
+      },
+      "MIRKS": {
+        "price": 33.0,
+        "ldcp": 32.84,
+        "change": 0.16,
+        "pct": 0.49,
+        "volume": 154
+      },
+      "BAHL": {
+        "price": 163.21,
+        "ldcp": 164.03,
+        "change": -0.82,
+        "pct": -0.5,
+        "volume": 148
+      },
+      "PAKOXY": {
+        "price": 350.0,
+        "ldcp": 350.04,
+        "change": -0.04,
+        "pct": -0.01,
+        "volume": 146
+      },
+      "IMS": {
+        "price": 18.55,
+        "ldcp": 18.33,
+        "change": 0.22,
+        "pct": 1.2,
+        "volume": 138
+      },
+      "DLL": {
+        "price": 44.88,
+        "ldcp": 44.67,
+        "change": 0.21,
+        "pct": 0.47,
+        "volume": 135
+      },
+      "SPL": {
+        "price": 45.51,
+        "ldcp": 46.07,
+        "change": -0.56,
+        "pct": -1.22,
+        "volume": 111
+      },
+      "TPLT": {
+        "price": 43.73,
+        "ldcp": 43.03,
+        "change": 0.7,
+        "pct": 1.63,
+        "volume": 102
+      },
+      "HGFA": {
+        "price": 13.99,
+        "ldcp": 13.83,
+        "change": 0.16,
+        "pct": 1.16,
+        "volume": 100
+      },
+      "BNWM": {
+        "price": 63.39,
+        "ldcp": 62.25,
+        "change": 1.14,
+        "pct": 1.83,
+        "volume": 100
+      },
+      "ASLPS": {
+        "price": 18.01,
+        "ldcp": 17.1,
+        "change": 0.91,
+        "pct": 5.32,
+        "volume": 91
+      },
+      "JDMT": {
+        "price": 119.65,
+        "ldcp": 119.65,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 83
+      },
+      "HABSM": {
+        "price": 83.52,
+        "ldcp": 84.47,
+        "change": -0.95,
+        "pct": -1.12,
+        "volume": 79
+      },
+      "FTSM": {
+        "price": 31.16,
+        "ldcp": 31.25,
+        "change": -0.09,
+        "pct": -0.29,
+        "volume": 79
+      },
+      "APL": {
+        "price": 567.0,
+        "ldcp": 567.13,
+        "change": -0.13,
+        "pct": -0.02,
+        "volume": 78
+      },
+      "WAHN": {
+        "price": 230.01,
+        "ldcp": 231.36,
+        "change": -1.35,
+        "pct": -0.58,
+        "volume": 72
+      },
+      "FEROZ": {
+        "price": 353.0,
+        "ldcp": 355.47,
+        "change": -2.47,
+        "pct": -0.69,
+        "volume": 60
+      },
+      "BFAGRO": {
+        "price": 27.5,
+        "ldcp": 27.47,
+        "change": 0.03,
+        "pct": 0.11,
+        "volume": 60
+      },
+      "TICL": {
+        "price": 999.98,
+        "ldcp": 1000.41,
+        "change": -0.43,
+        "pct": -0.04,
+        "volume": 53
+      },
+      "IGIHL": {
+        "price": 231.0,
+        "ldcp": 239.76,
+        "change": -8.76,
+        "pct": -3.65,
+        "volume": 50
       },
       "ARPAK": {
         "price": 112.0,
-        "ldcp": 112.39,
-        "change": -0.39,
-        "pct": -0.35,
-        "volume": 764
-      },
-      "MCBIM": {
-        "price": 129.76,
-        "ldcp": 130.47,
-        "change": -0.71,
-        "pct": -0.54,
-        "volume": 749
-      },
-      "GVGL": {
-        "price": 46.83,
-        "ldcp": 46.58,
-        "change": 0.25,
-        "pct": 0.54,
-        "volume": 624
-      },
-      "BATA": {
-        "price": 780.16,
-        "ldcp": 779.44,
-        "change": 0.72,
-        "pct": 0.09,
-        "volume": 598
-      },
-      "GEMPACRA": {
-        "price": 45.4,
-        "ldcp": 41.28,
-        "change": 4.12,
-        "pct": 9.98,
-        "volume": 590
-      },
-      "PCAL": {
-        "price": 122.8,
-        "ldcp": 122.0,
-        "change": 0.8,
-        "pct": 0.66,
-        "volume": 566
-      },
-      "ASIC": {
-        "price": 31.35,
-        "ldcp": 31.35,
+        "ldcp": 112.0,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 563
+        "volume": 50
+      },
+      "NAGC": {
+        "price": 127.9,
+        "ldcp": 125.78,
+        "change": 2.12,
+        "pct": 1.69,
+        "volume": 50
+      },
+      "GUSM": {
+        "price": 9.0,
+        "ldcp": 9.15,
+        "change": -0.15,
+        "pct": -1.64,
+        "volume": 46
       },
       "OTSU": {
-        "price": 472.7,
-        "ldcp": 468.7,
-        "change": 4.0,
-        "pct": 0.85,
-        "volume": 555
+        "price": 472.0,
+        "ldcp": 472.7,
+        "change": -0.7,
+        "pct": -0.15,
+        "volume": 46
       },
-      "TICL": {
-        "price": 1000.41,
-        "ldcp": 1030.46,
-        "change": -30.05,
-        "pct": -2.92,
-        "volume": 547
+      "JAZZSURE": {
+        "price": 103.5,
+        "ldcp": 96.48,
+        "change": 7.02,
+        "pct": 7.28,
+        "volume": 46
       },
-      "GEMMEL": {
-        "price": 57.18,
-        "ldcp": 52.02,
-        "change": 5.16,
-        "pct": 9.92,
-        "volume": 514
+      "NONS": {
+        "price": 93.9,
+        "ldcp": 93.84,
+        "change": 0.06,
+        "pct": 0.06,
+        "volume": 43
       },
-      "GEMPAPL": {
-        "price": 10.65,
-        "ldcp": 10.75,
-        "change": -0.1,
-        "pct": -0.93,
-        "volume": 502
+      "WAFI": {
+        "price": 159.12,
+        "ldcp": 159.09,
+        "change": 0.03,
+        "pct": 0.02,
+        "volume": 38
       },
-      "PSEL": {
-        "price": 1144.75,
-        "ldcp": 1136.9,
-        "change": 7.85,
-        "pct": 0.69,
-        "volume": 487
+      "QUET": {
+        "price": 17.85,
+        "ldcp": 17.63,
+        "change": 0.22,
+        "pct": 1.25,
+        "volume": 33
       },
-      "FEROZ": {
-        "price": 355.47,
-        "ldcp": 355.64,
-        "change": -0.17,
-        "pct": -0.05,
-        "volume": 463
+      "SOYASUP": {
+        "price": 26.9,
+        "ldcp": 26.53,
+        "change": 0.37,
+        "pct": 1.4,
+        "volume": 33
       },
-      "TSML": {
-        "price": 615.01,
-        "ldcp": 620.96,
-        "change": -5.95,
-        "pct": -0.96,
-        "volume": 433
+      "STJT": {
+        "price": 112.9,
+        "ldcp": 112.05,
+        "change": 0.85,
+        "pct": 0.76,
+        "volume": 31
       },
-      "MUGHALC": {
-        "price": 62.0,
-        "ldcp": 62.0,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 389
+      "BIFO": {
+        "price": 102.01,
+        "ldcp": 102.17,
+        "change": -0.16,
+        "pct": -0.16,
+        "volume": 30
       },
-      "ANLNV": {
-        "price": 7.7,
-        "ldcp": 7.43,
-        "change": 0.27,
-        "pct": 3.63,
-        "volume": 384
+      "NNAR": {
+        "price": 21.4,
+        "ldcp": 21.33,
+        "change": 0.07,
+        "pct": 0.33,
+        "volume": 29
       },
-      "JUBS": {
-        "price": 65.78,
-        "ldcp": 65.78,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 381
+      "DADX": {
+        "price": 149.79,
+        "ldcp": 149.71,
+        "change": 0.08,
+        "pct": 0.05,
+        "volume": 27
       },
-      "RICL": {
-        "price": 12.0,
-        "ldcp": 12.0,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 360
+      "ATLH": {
+        "price": 1625.0,
+        "ldcp": 1626.44,
+        "change": -1.44,
+        "pct": -0.09,
+        "volume": 24
       },
-      "PECO": {
-        "price": 991.4,
-        "ldcp": 1006.5,
-        "change": -15.1,
-        "pct": -1.5,
-        "volume": 334
-      },
-      "ASLPS": {
-        "price": 17.1,
-        "ldcp": 17.1,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 334
+      "SANSM": {
+        "price": 144.0,
+        "ldcp": 149.4,
+        "change": -5.4,
+        "pct": -3.61,
+        "volume": 23
       },
       "NESTLE": {
-        "price": 7088.52,
-        "ldcp": 7133.13,
-        "change": -44.61,
-        "pct": -0.62,
-        "volume": 282
+        "price": 7097.0,
+        "ldcp": 7088.52,
+        "change": 8.48,
+        "pct": 0.12,
+        "volume": 23
       },
-      "DMC": {
-        "price": 138.36,
-        "ldcp": 140.58,
-        "change": -2.22,
-        "pct": -1.58,
-        "volume": 265
-      },
-      "KCL": {
-        "price": 206.83,
-        "ldcp": 223.74,
-        "change": -16.91,
-        "pct": -7.56,
-        "volume": 262
-      },
-      "NSRM": {
-        "price": 234.68,
-        "ldcp": 246.66,
-        "change": -11.98,
-        "pct": -4.86,
-        "volume": 221
-      },
-      "PKGP": {
-        "price": 31.56,
-        "ldcp": 31.56,
+      "AGIL": {
+        "price": 133.71,
+        "ldcp": 133.71,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 155
+        "volume": 22
       },
-      "HPL": {
-        "price": 3999.0,
-        "ldcp": 4000.0,
-        "change": -1.0,
-        "pct": -0.02,
-        "volume": 152
+      "HTL": {
+        "price": 36.37,
+        "ldcp": 36.18,
+        "change": 0.19,
+        "pct": 0.53,
+        "volume": 20
       },
-      "REWM": {
-        "price": 160.42,
-        "ldcp": 160.42,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 150
+      "HINO": {
+        "price": 299.99,
+        "ldcp": 298.33,
+        "change": 1.66,
+        "pct": 0.56,
+        "volume": 20
       },
-      "PMRS": {
-        "price": 435.1,
-        "ldcp": 451.15,
-        "change": -16.05,
-        "pct": -3.56,
-        "volume": 146
+      "MRNS": {
+        "price": 63.6,
+        "ldcp": 63.91,
+        "change": -0.31,
+        "pct": -0.48,
+        "volume": 18
       },
-      "JVDCPS": {
-        "price": 54.27,
-        "ldcp": 54.27,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 100
+      "TCORP": {
+        "price": 20.48,
+        "ldcp": 20.38,
+        "change": 0.1,
+        "pct": 0.49,
+        "volume": 15
       },
-      "STYLERS": {
-        "price": 49.01,
-        "ldcp": 49.01,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 97
+      "REDCO": {
+        "price": 31.8,
+        "ldcp": 32.28,
+        "change": -0.48,
+        "pct": -1.49,
+        "volume": 13
       },
-      "JSGCL": {
-        "price": 133.0,
-        "ldcp": 133.0,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 96
+      "SRVI": {
+        "price": 169.25,
+        "ldcp": 169.8,
+        "change": -0.55,
+        "pct": -0.32,
+        "volume": 13
       },
-      "AHTM": {
-        "price": 87.04,
-        "ldcp": 87.04,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 86
+      "OLPL": {
+        "price": 45.98,
+        "ldcp": 45.55,
+        "change": 0.43,
+        "pct": 0.94,
+        "volume": 13
       },
       "SAPT": {
-        "price": 1612.15,
-        "ldcp": 1646.12,
-        "change": -33.97,
-        "pct": -2.06,
-        "volume": 85
+        "price": 1600.02,
+        "ldcp": 1612.15,
+        "change": -12.13,
+        "pct": -0.75,
+        "volume": 12
+      },
+      "AGIC": {
+        "price": 45.97,
+        "ldcp": 44.59,
+        "change": 1.38,
+        "pct": 3.1,
+        "volume": 12
       },
       "FIMM": {
         "price": 201.83,
         "ldcp": 201.83,
         "change": 0.0,
         "pct": 0.0,
-        "volume": 78
+        "volume": 11
       },
-      "ZIL": {
-        "price": 280.77,
-        "ldcp": 280.77,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 76
+      "PAKT": {
+        "price": 1572.99,
+        "ldcp": 1568.06,
+        "change": 4.93,
+        "pct": 0.31,
+        "volume": 11
       },
-      "ISIL": {
-        "price": 1717.99,
-        "ldcp": 1730.0,
-        "change": -12.01,
-        "pct": -0.69,
-        "volume": 70
+      "FSWL": {
+        "price": 196.0,
+        "ldcp": 192.53,
+        "change": 3.47,
+        "pct": 1.8,
+        "volume": 11
       },
-      "FASM": {
-        "price": 335.67,
-        "ldcp": 335.67,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 65
+      "SHEZ": {
+        "price": 260.01,
+        "ldcp": 263.04,
+        "change": -3.03,
+        "pct": -1.15,
+        "volume": 10
       },
-      "JKSM": {
-        "price": 288.2,
-        "ldcp": 288.2,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 58
-      },
-      "JSRR": {
-        "price": 10.55,
-        "ldcp": 10.55,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 55
-      },
-      "SASML": {
-        "price": 293.68,
-        "ldcp": 293.68,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 44
-      },
-      "AABS": {
-        "price": 760.94,
-        "ldcp": 759.03,
-        "change": 1.91,
-        "pct": 0.25,
-        "volume": 44
-      },
-      "KHYT": {
-        "price": 1810.26,
-        "ldcp": 1842.19,
-        "change": -31.93,
-        "pct": -1.73,
-        "volume": 29
-      },
-      "SIEM": {
-        "price": 1550.59,
-        "ldcp": 1552.13,
-        "change": -1.54,
-        "pct": -0.1,
-        "volume": 19
-      },
-      "UPFL": {
-        "price": 26449.71,
-        "ldcp": 26458.0,
-        "change": -8.29,
-        "pct": -0.03,
-        "volume": 19
-      },
-      "BTL": {
-        "price": 796.89,
-        "ldcp": 796.89,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 19
-      },
-      "RMPL": {
-        "price": 8443.35,
-        "ldcp": 8494.86,
-        "change": -51.51,
-        "pct": -0.61,
-        "volume": 17
-      },
-      "POWERPS": {
-        "price": 27.61,
-        "ldcp": 27.61,
-        "change": 0.0,
-        "pct": 0.0,
-        "volume": 16
-      },
-      "HAFL": {
-        "price": 499.45,
-        "ldcp": 499.45,
+      "DYNO": {
+        "price": 231.09,
+        "ldcp": 231.09,
         "change": 0.0,
         "pct": 0.0,
         "volume": 10
       },
-      "SHSML": {
-        "price": 355.07,
-        "ldcp": 355.07,
-        "change": 0.0,
-        "pct": 0.0,
+      "SHCM": {
+        "price": 62.75,
+        "ldcp": 62.72,
+        "change": 0.03,
+        "pct": 0.05,
+        "volume": 10
+      },
+      "DBCI": {
+        "price": 10.09,
+        "ldcp": 9.81,
+        "change": 0.28,
+        "pct": 2.85,
+        "volume": 10
+      },
+      "EXIDE": {
+        "price": 405.0,
+        "ldcp": 407.0,
+        "change": -2.0,
+        "pct": -0.49,
+        "volume": 9
+      },
+      "SHJS": {
+        "price": 135.61,
+        "ldcp": 149.97,
+        "change": -14.36,
+        "pct": -9.57,
+        "volume": 8
+      },
+      "SIEM": {
+        "price": 1594.0,
+        "ldcp": 1550.59,
+        "change": 43.41,
+        "pct": 2.8,
+        "volume": 8
+      },
+      "IDRT": {
+        "price": 33.25,
+        "ldcp": 33.0,
+        "change": 0.25,
+        "pct": 0.76,
         "volume": 7
       },
-      "ASLCPS": {
-        "price": 75.21,
-        "ldcp": 75.21,
-        "change": 0.0,
-        "pct": 0.0,
+      "MFFL": {
+        "price": 142.02,
+        "ldcp": 140.21,
+        "change": 1.81,
+        "pct": 1.29,
+        "volume": 7
+      },
+      "BATA": {
+        "price": 770.0,
+        "ldcp": 780.16,
+        "change": -10.16,
+        "pct": -1.3,
+        "volume": 6
+      },
+      "GWLC": {
+        "price": 43.32,
+        "ldcp": 43.22,
+        "change": 0.1,
+        "pct": 0.23,
+        "volume": 6
+      },
+      "EFUL": {
+        "price": 119.4,
+        "ldcp": 118.26,
+        "change": 1.14,
+        "pct": 0.96,
+        "volume": 6
+      },
+      "THALL": {
+        "price": 525.54,
+        "ldcp": 533.39,
+        "change": -7.85,
+        "pct": -1.47,
         "volume": 5
       },
-      "PIAHCLB": {
-        "price": 13800.0,
-        "ldcp": 14027.0,
-        "change": -227.0,
-        "pct": -1.62,
+      "FIL": {
+        "price": 290.0,
+        "ldcp": 293.54,
+        "change": -3.54,
+        "pct": -1.21,
+        "volume": 5
+      },
+      "ABOT": {
+        "price": 1016.0,
+        "ldcp": 1022.76,
+        "change": -6.76,
+        "pct": -0.66,
+        "volume": 5
+      },
+      "SHFA": {
+        "price": 440.5,
+        "ldcp": 439.9,
+        "change": 0.6,
+        "pct": 0.14,
+        "volume": 5
+      },
+      "ISIL": {
+        "price": 1725.0,
+        "ldcp": 1717.99,
+        "change": 7.01,
+        "pct": 0.41,
+        "volume": 5
+      },
+      "CJPL": {
+        "price": 15.7,
+        "ldcp": 15.41,
+        "change": 0.29,
+        "pct": 1.88,
+        "volume": 5
+      },
+      "GSPM": {
+        "price": 8.2,
+        "ldcp": 7.87,
+        "change": 0.33,
+        "pct": 4.19,
+        "volume": 5
+      },
+      "SNAI": {
+        "price": 36.0,
+        "ldcp": 37.51,
+        "change": -1.51,
+        "pct": -4.03,
         "volume": 4
       },
+      "MCBIM": {
+        "price": 127.01,
+        "ldcp": 129.76,
+        "change": -2.75,
+        "pct": -2.12,
+        "volume": 4
+      },
+      "PKGS": {
+        "price": 626.0,
+        "ldcp": 628.67,
+        "change": -2.67,
+        "pct": -0.43,
+        "volume": 4
+      },
+      "OLPM": {
+        "price": 26.1,
+        "ldcp": 25.9,
+        "change": 0.2,
+        "pct": 0.77,
+        "volume": 4
+      },
+      "SRR": {
+        "price": 17.89,
+        "ldcp": 17.74,
+        "change": 0.15,
+        "pct": 0.85,
+        "volume": 4
+      },
+      "SURC": {
+        "price": 133.99,
+        "ldcp": 132.85,
+        "change": 1.14,
+        "pct": 0.86,
+        "volume": 4
+      },
+      "SHSML": {
+        "price": 362.0,
+        "ldcp": 355.07,
+        "change": 6.93,
+        "pct": 1.95,
+        "volume": 4
+      },
+      "HWQS": {
+        "price": 19.97,
+        "ldcp": 19.57,
+        "change": 0.4,
+        "pct": 2.04,
+        "volume": 4
+      },
+      "SEL": {
+        "price": 28.64,
+        "ldcp": 27.94,
+        "change": 0.7,
+        "pct": 2.51,
+        "volume": 4
+      },
+      "GFIL": {
+        "price": 26.69,
+        "ldcp": 26.03,
+        "change": 0.66,
+        "pct": 2.54,
+        "volume": 4
+      },
+      "KSTM": {
+        "price": 17.78,
+        "ldcp": 17.29,
+        "change": 0.49,
+        "pct": 2.83,
+        "volume": 4
+      },
+      "RUPL": {
+        "price": 27.48,
+        "ldcp": 26.26,
+        "change": 1.22,
+        "pct": 4.65,
+        "volume": 4
+      },
+      "JUBS": {
+        "price": 59.61,
+        "ldcp": 65.78,
+        "change": -6.17,
+        "pct": -9.38,
+        "volume": 3
+      },
       "ELCM": {
-        "price": 230.19,
+        "price": 216.16,
         "ldcp": 230.19,
+        "change": -14.03,
+        "pct": -6.09,
+        "volume": 3
+      },
+      "IML": {
+        "price": 22.02,
+        "ldcp": 23.25,
+        "change": -1.23,
+        "pct": -5.29,
+        "volume": 3
+      },
+      "JSGCL": {
+        "price": 126.02,
+        "ldcp": 133.0,
+        "change": -6.98,
+        "pct": -5.25,
+        "volume": 3
+      },
+      "STYLERS": {
+        "price": 46.55,
+        "ldcp": 49.01,
+        "change": -2.46,
+        "pct": -5.02,
+        "volume": 3
+      },
+      "KHYT": {
+        "price": 1723.16,
+        "ldcp": 1810.26,
+        "change": -87.1,
+        "pct": -4.81,
+        "volume": 3
+      },
+      "HPL": {
+        "price": 3920.0,
+        "ldcp": 3999.0,
+        "change": -79.0,
+        "pct": -1.97,
+        "volume": 3
+      },
+      "NCML": {
+        "price": 17.49,
+        "ldcp": 17.82,
+        "change": -0.33,
+        "pct": -1.85,
+        "volume": 3
+      },
+      "ZIL": {
+        "price": 276.01,
+        "ldcp": 280.77,
+        "change": -4.76,
+        "pct": -1.69,
+        "volume": 3
+      },
+      "RMPL": {
+        "price": 8302.0,
+        "ldcp": 8443.35,
+        "change": -141.35,
+        "pct": -1.67,
+        "volume": 3
+      },
+      "PECO": {
+        "price": 975.02,
+        "ldcp": 991.4,
+        "change": -16.38,
+        "pct": -1.65,
+        "volume": 3
+      },
+      "IBFL": {
+        "price": 233.0,
+        "ldcp": 235.12,
+        "change": -2.12,
+        "pct": -0.9,
+        "volume": 3
+      },
+      "GVGL": {
+        "price": 46.45,
+        "ldcp": 46.83,
+        "change": -0.38,
+        "pct": -0.81,
+        "volume": 3
+      },
+      "UPFL": {
+        "price": 26304.0,
+        "ldcp": 26449.71,
+        "change": -145.71,
+        "pct": -0.55,
+        "volume": 3
+      },
+      "DMC": {
+        "price": 138.36,
+        "ldcp": 138.36,
         "change": 0.0,
         "pct": 0.0,
         "volume": 3
       },
-      "GEMNETS": {
-        "price": 22.0,
-        "ldcp": 22.0,
+      "FLYNG": {
+        "price": 44.0,
+        "ldcp": 44.0,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 3
+      },
+      "MSOT": {
+        "price": 125.67,
+        "ldcp": 125.67,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 3
+      },
+      "SIBL": {
+        "price": 9.37,
+        "ldcp": 9.37,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 3
+      },
+      "SZTM": {
+        "price": 134.08,
+        "ldcp": 134.08,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 3
+      },
+      "ZAHID": {
+        "price": 59.74,
+        "ldcp": 59.74,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 3
+      },
+      "KCL": {
+        "price": 207.0,
+        "ldcp": 206.83,
+        "change": 0.17,
+        "pct": 0.08,
+        "volume": 3
+      },
+      "PAKRI": {
+        "price": 16.6,
+        "ldcp": 16.5,
+        "change": 0.1,
+        "pct": 0.61,
+        "volume": 3
+      },
+      "ALTN": {
+        "price": 6.86,
+        "ldcp": 6.8,
+        "change": 0.06,
+        "pct": 0.88,
+        "volume": 3
+      },
+      "PMRS": {
+        "price": 411.01,
+        "ldcp": 435.1,
+        "change": -24.09,
+        "pct": -5.54,
+        "volume": 2
+      },
+      "BOK": {
+        "price": 24.72,
+        "ldcp": 25.06,
+        "change": -0.34,
+        "pct": -1.36,
+        "volume": 2
+      },
+      "PRET": {
+        "price": 626.85,
+        "ldcp": 626.85,
         "change": 0.0,
         "pct": 0.0,
         "volume": 2
+      },
+      "PCAL": {
+        "price": 123.98,
+        "ldcp": 122.8,
+        "change": 1.18,
+        "pct": 0.96,
+        "volume": 2
+      },
+      "ASIC": {
+        "price": 32.25,
+        "ldcp": 31.35,
+        "change": 0.9,
+        "pct": 2.87,
+        "volume": 2
+      },
+      "GCWLPRS": {
+        "price": 104.01,
+        "ldcp": 109.16,
+        "change": -5.15,
+        "pct": -4.72,
+        "volume": 1
+      },
+      "JDWS": {
+        "price": 910.02,
+        "ldcp": 919.62,
+        "change": -9.6,
+        "pct": -1.04,
+        "volume": 1
+      },
+      "BAFS": {
+        "price": 770.0,
+        "ldcp": 770.94,
+        "change": -0.94,
+        "pct": -0.12,
+        "volume": 1
+      },
+      "JLICL": {
+        "price": 104.75,
+        "ldcp": 104.23,
+        "change": 0.52,
+        "pct": 0.5,
+        "volume": 1
+      },
+      "CTM": {
+        "price": 6.34,
+        "ldcp": 6.2,
+        "change": 0.14,
+        "pct": 2.26,
+        "volume": 1
+      },
+      "ALIFE": {
+        "price": 27.48,
+        "ldcp": 26.73,
+        "change": 0.75,
+        "pct": 2.81,
+        "volume": 1
+      },
+      "PKGI": {
+        "price": 23.34,
+        "ldcp": 22.66,
+        "change": 0.68,
+        "pct": 3.0,
+        "volume": 1
+      },
+      "BRRG": {
+        "price": 39.0,
+        "ldcp": 37.59,
+        "change": 1.41,
+        "pct": 3.75,
+        "volume": 1
       }
     },
     "headlines": {
-      "OGDC": {
-        "price": 291.62,
-        "ldcp": 294.29,
-        "change": -2.67,
-        "pct": -0.91,
-        "volume": 1354019,
-        "pe_ttm": 4.78,
-        "eps": 56.35,
-        "wk52_low": 250.0,
-        "wk52_high": 352.0,
-        "chg1y": 7.92,
-        "as_of": "Thu, Dec 10, 2026 3:49 PM"
-      },
-      "LUCK": {
-        "price": 414.83,
-        "ldcp": 416.87,
-        "change": -2.04,
-        "pct": -0.49,
-        "volume": 334920,
-        "pe_ttm": 12.37,
-        "eps": 31.83,
-        "wk52_low": 339.0,
-        "wk52_high": 529.5,
+      "AGTL": {
+        "price": 403.5,
+        "ldcp": 405.89,
+        "change": -2.39,
+        "pct": -0.59,
+        "volume": 1406,
+        "pe_ttm": 7.67,
+        "eps": 22.44,
+        "wk52_low": 288.0,
+        "wk52_high": 451.0,
         "chg1y": null,
-        "as_of": "Thu, Dec 10, 2026 3:49 PM"
+        "as_of": "Fri, Dec 11, 2026 9:40 AM"
+      },
+      "ATBA": {
+        "price": 165.0,
+        "ldcp": 165.98,
+        "change": -0.98,
+        "pct": -0.59,
+        "volume": 820,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 152.52,
+        "wk52_high": 265.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "ATLH": {
+        "price": 1625.0,
+        "ldcp": 1626.44,
+        "change": -1.44,
+        "pct": -0.09,
+        "volume": 24,
+        "pe_ttm": 8.76,
+        "eps": 170.21,
+        "wk52_low": 1390.0,
+        "wk52_high": 1931.0,
+        "chg1y": 13.41,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "EXIDE": {
+        "price": 405.0,
+        "ldcp": 407.0,
+        "change": -2.0,
+        "pct": -0.49,
+        "volume": 9,
+        "pe_ttm": 21.22,
+        "eps": 55.57,
+        "wk52_low": 358.5,
+        "wk52_high": 684.49,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "GHNI": {
+        "price": 1135.0,
+        "ldcp": 1131.97,
+        "change": 3.03,
+        "pct": 0.27,
+        "volume": 2134,
+        "pe_ttm": 6.09,
+        "eps": 162.57,
+        "wk52_low": 590.0,
+        "wk52_high": 1371.99,
+        "chg1y": 36.49,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "HCAR": {
+        "price": 196.0,
+        "ldcp": 195.61,
+        "change": 0.39,
+        "pct": 0.2,
+        "volume": 3432,
+        "pe_ttm": 5.0,
+        "eps": 22.64,
+        "wk52_low": 147.5,
+        "wk52_high": 286.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "INDU": {
+        "price": 1825.0,
+        "ldcp": 1833.14,
+        "change": -8.14,
+        "pct": -0.44,
+        "volume": 204,
+        "pe_ttm": 5.48,
+        "eps": 324.5,
+        "wk52_low": 1695.0,
+        "wk52_high": 2250.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "LOADS": {
+        "price": 12.11,
+        "ldcp": 12.13,
+        "change": -0.02,
+        "pct": -0.16,
+        "volume": 102813,
+        "pe_ttm": 6.58,
+        "eps": 1.9,
+        "wk52_low": 10.93,
+        "wk52_high": 20.63,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "MTL": {
+        "price": 297.0,
+        "ldcp": 296.21,
+        "change": 0.79,
+        "pct": 0.27,
+        "volume": 1665,
+        "pe_ttm": 15.2,
+        "eps": 19.65,
+        "wk52_low": 232.5,
+        "wk52_high": 318.9,
+        "chg1y": 16.98,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "THALL": {
+        "price": 525.54,
+        "ldcp": 533.39,
+        "change": -7.85,
+        "pct": -1.47,
+        "volume": 5,
+        "pe_ttm": 4.0,
+        "eps": 103.14,
+        "wk52_low": 490.0,
+        "wk52_high": 730.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "AKBL": {
+        "price": 111.52,
+        "ldcp": 111.71,
+        "change": -0.19,
+        "pct": -0.17,
+        "volume": 18744,
+        "pe_ttm": 6.4,
+        "eps": 15.73,
+        "wk52_low": 73.22,
+        "wk52_high": 127.9,
+        "chg1y": 18.34,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "BAFL": {
+        "price": 56.81,
+        "ldcp": 56.85,
+        "change": -0.04,
+        "pct": -0.07,
+        "volume": 41978,
+        "pe_ttm": 2.85,
+        "eps": null,
+        "wk52_low": 51.95,
+        "wk52_high": 68.5,
+        "chg1y": 8.49,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "BAHL": {
+        "price": 163.21,
+        "ldcp": 164.03,
+        "change": -0.82,
+        "pct": -0.5,
+        "volume": 148,
+        "pe_ttm": 6.48,
+        "eps": 27.57,
+        "wk52_low": 144.9,
+        "wk52_high": 204.74,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "BOP": {
+        "price": 29.79,
+        "ldcp": 29.73,
+        "change": 0.06,
+        "pct": 0.2,
+        "volume": 287116,
+        "pe_ttm": 5.26,
+        "eps": 4.87,
+        "wk52_low": 23.32,
+        "wk52_high": 44.17,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "FABL": {
+        "price": 92.95,
+        "ldcp": 93.28,
+        "change": -0.33,
+        "pct": -0.35,
+        "volume": 13939,
+        "pe_ttm": 6.45,
+        "eps": 14.3,
+        "wk52_low": 75.83,
+        "wk52_high": 106.0,
+        "chg1y": 4.13,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
       },
       "HBL": {
-        "price": 290.17,
-        "ldcp": 292.86,
-        "change": -2.69,
-        "pct": -0.92,
-        "volume": 563512,
+        "price": 290.0,
+        "ldcp": 290.17,
+        "change": -0.17,
+        "pct": -0.06,
+        "volume": 11563,
         "pe_ttm": 6.37,
         "eps": 42.6,
         "wk52_low": 235.55,
         "wk52_high": 369.99,
         "chg1y": null,
-        "as_of": "Thu, Dec 10, 2026 3:43 PM"
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "MCB": {
+        "price": 386.0,
+        "ldcp": 384.45,
+        "change": 1.55,
+        "pct": 0.4,
+        "volume": 3497,
+        "pe_ttm": 8.39,
+        "eps": 45.73,
+        "wk52_low": 345.0,
+        "wk52_high": 452.0,
+        "chg1y": 8.02,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
       },
       "MEBL": {
-        "price": 539.39,
-        "ldcp": 541.88,
-        "change": -2.49,
-        "pct": -0.46,
-        "volume": 328939,
-        "pe_ttm": 10.11,
+        "price": 537.95,
+        "ldcp": 539.39,
+        "change": -1.44,
+        "pct": -0.27,
+        "volume": 22807,
+        "pe_ttm": 10.08,
         "eps": 49.54,
         "wk52_low": 410.0,
         "wk52_high": 605.0,
-        "chg1y": 24.21,
-        "as_of": "Thu, Dec 10, 2026 3:49 PM"
+        "chg1y": 24.81,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
       },
-      "PSO": {
-        "price": 352.07,
-        "ldcp": 352.82,
-        "change": -0.75,
-        "pct": -0.21,
-        "volume": 705934,
-        "pe_ttm": 5.29,
-        "eps": 32.1,
-        "wk52_low": 320.11,
-        "wk52_high": 506.75,
+      "NBP": {
+        "price": 175.63,
+        "ldcp": 175.94,
+        "change": -0.31,
+        "pct": -0.18,
+        "volume": 34417,
+        "pe_ttm": 5.48,
+        "eps": 40.38,
+        "wk52_low": 147.1,
+        "wk52_high": 287.8,
         "chg1y": null,
-        "as_of": "Thu, Dec 10, 2026 3:49 PM"
-      },
-      "FFC": {
-        "price": 576.77,
-        "ldcp": 579.48,
-        "change": -2.71,
-        "pct": -0.47,
-        "volume": 319861,
-        "pe_ttm": 10.34,
-        "eps": 51.69,
-        "wk52_low": 470.06,
-        "wk52_high": 685.0,
-        "chg1y": null,
-        "as_of": "Thu, Dec 10, 2026 3:49 PM"
-      },
-      "MARI": {
-        "price": 697.02,
-        "ldcp": 699.09,
-        "change": -2.07,
-        "pct": -0.3,
-        "volume": 304976,
-        "pe_ttm": 8.98,
-        "eps": 72.52,
-        "wk52_low": 544.56,
-        "wk52_high": 761.9,
-        "chg1y": null,
-        "as_of": "Thu, Dec 10, 2026 3:46 PM"
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
       },
       "UBL": {
-        "price": 304.33,
-        "ldcp": 318.85,
-        "change": -14.52,
-        "pct": -4.55,
-        "volume": 11854494,
-        "pe_ttm": 5.27,
+        "price": 299.8,
+        "ldcp": 304.33,
+        "change": -4.53,
+        "pct": -1.49,
+        "volume": 718072,
+        "pe_ttm": 5.19,
         "eps": 51.33,
         "wk52_low": 293.25,
         "wk52_high": 517.0,
         "chg1y": null,
-        "as_of": "Thu, Dec 10, 2026 3:49 PM"
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "ACPL": {
+        "price": 255.0,
+        "ldcp": 255.12,
+        "change": -0.12,
+        "pct": -0.05,
+        "volume": 1040,
+        "pe_ttm": 9.57,
+        "eps": 24.86,
+        "wk52_low": 205.0,
+        "wk52_high": 301.07,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "BWCL": {
+        "price": 445.95,
+        "ldcp": 444.42,
+        "change": 1.53,
+        "pct": 0.34,
+        "volume": 384,
+        "pe_ttm": 9.81,
+        "eps": 43.2,
+        "wk52_low": 386.0,
+        "wk52_high": 547.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "CHCC": {
+        "price": 289.5,
+        "ldcp": 288.35,
+        "change": 1.15,
+        "pct": 0.4,
+        "volume": 260,
+        "pe_ttm": 7.62,
+        "eps": 37.34,
+        "wk52_low": 225.0,
+        "wk52_high": 378.5,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "DGKC": {
+        "price": 200.1,
+        "ldcp": 198.53,
+        "change": 1.57,
+        "pct": 0.79,
+        "volume": 141529,
+        "pe_ttm": 7.57,
+        "eps": 26.08,
+        "wk52_low": 145.1,
+        "wk52_high": 256.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "FCCL": {
+        "price": 57.5,
+        "ldcp": 57.28,
+        "change": 0.22,
+        "pct": 0.38,
+        "volume": 1428514,
+        "pe_ttm": 7.9,
+        "eps": 6.6,
+        "wk52_low": 36.26,
+        "wk52_high": 63.86,
+        "chg1y": 2.44,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "GWLC": {
+        "price": 43.32,
+        "ldcp": 43.22,
+        "change": 0.1,
+        "pct": 0.23,
+        "volume": 6,
+        "pe_ttm": 8.35,
+        "eps": 5.86,
+        "wk52_low": 38.75,
+        "wk52_high": 69.2,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:41 AM"
+      },
+      "KOHC": {
+        "price": 87.5,
+        "ldcp": 87.5,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 26588,
+        "pe_ttm": 7.27,
+        "eps": 11.64,
+        "wk52_low": 74.0,
+        "wk52_high": 126.6,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "LUCK": {
+        "price": 415.94,
+        "ldcp": 414.83,
+        "change": 1.11,
+        "pct": 0.27,
+        "volume": 11316,
+        "pe_ttm": 12.4,
+        "eps": 31.83,
+        "wk52_low": 339.0,
+        "wk52_high": 529.5,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "MLCF": {
+        "price": 101.02,
+        "ldcp": 100.26,
+        "change": 0.76,
+        "pct": 0.76,
+        "volume": 307852,
+        "pe_ttm": 13.27,
+        "eps": 8.06,
+        "wk52_low": 71.0,
+        "wk52_high": 132.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "PIOC": {
+        "price": 264.0,
+        "ldcp": 261.29,
+        "change": 2.71,
+        "pct": 1.04,
+        "volume": 2893,
+        "pe_ttm": 7.97,
+        "eps": 29.03,
+        "wk52_low": 200.01,
+        "wk52_high": 427.5,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "DOL": {
+        "price": 29.51,
+        "ldcp": 29.59,
+        "change": -0.08,
+        "pct": -0.27,
+        "volume": 316,
+        "pe_ttm": 17.06,
+        "eps": 1.73,
+        "wk52_low": 25.36,
+        "wk52_high": 36.5,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "EPCL": {
+        "price": 33.39,
+        "ldcp": 33.3,
+        "change": 0.09,
+        "pct": 0.27,
+        "volume": 1704,
+        "pe_ttm": 166.95,
+        "eps": null,
+        "wk52_low": 27.71,
+        "wk52_high": 39.32,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "NICL": {
+        "price": 278.05,
+        "ldcp": 277.02,
+        "change": 1.03,
+        "pct": 0.37,
+        "volume": 8509,
+        "pe_ttm": 12.03,
+        "eps": 21.64,
+        "wk52_low": 146.0,
+        "wk52_high": 288.59,
+        "chg1y": 20.59,
+        "as_of": "Fri, Dec 11, 2026 9:41 AM"
+      },
+      "SITC": {
+        "price": 490.0,
+        "ldcp": 484.08,
+        "change": 5.92,
+        "pct": 1.22,
+        "volume": 1992,
+        "pe_ttm": 8.07,
+        "eps": 67.68,
+        "wk52_low": 462.0,
+        "wk52_high": 972.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "AGHA": {
+        "price": 6.07,
+        "ldcp": 6.01,
+        "change": 0.06,
+        "pct": 1.0,
+        "volume": 45224,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 5.85,
+        "wk52_high": 9.61,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "ASTL": {
+        "price": 18.1,
+        "ldcp": 18.26,
+        "change": -0.16,
+        "pct": -0.88,
+        "volume": 96002,
+        "pe_ttm": 4.34,
+        "eps": 1.69,
+        "wk52_low": 13.84,
+        "wk52_high": 24.59,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "DSL": {
+        "price": 4.65,
+        "ldcp": 4.57,
+        "change": 0.08,
+        "pct": 1.75,
+        "volume": 32472,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 3.92,
+        "wk52_high": 8.63,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "ISL": {
+        "price": 82.0,
+        "ldcp": 81.82,
+        "change": 0.18,
+        "pct": 0.22,
+        "volume": 355,
+        "pe_ttm": 6.79,
+        "eps": 8.44,
+        "wk52_low": 65.45,
+        "wk52_high": 118.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "ITTEFAQ": {
+        "price": 8.0,
+        "ldcp": 8.08,
+        "change": -0.08,
+        "pct": -0.99,
+        "volume": 505,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 5.75,
+        "wk52_high": 11.35,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "MUGHAL": {
+        "price": 60.5,
+        "ldcp": 60.48,
+        "change": 0.02,
+        "pct": 0.03,
+        "volume": 8767,
+        "pe_ttm": 12.98,
+        "eps": 6.75,
+        "wk52_low": 56.96,
+        "wk52_high": 113.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "COLG": {
+        "price": 1275.0,
+        "ldcp": 1269.33,
+        "change": 5.67,
+        "pct": 0.45,
+        "volume": 998,
+        "pe_ttm": 16.3,
+        "eps": 76.74,
+        "wk52_low": 1016.0,
+        "wk52_high": 1310.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "FCEPL": {
+        "price": 153.51,
+        "ldcp": 154.33,
+        "change": -0.82,
+        "pct": -0.53,
+        "volume": 17693,
+        "pe_ttm": 18.21,
+        "eps": 3.51,
+        "wk52_low": 63.86,
+        "wk52_high": 163.75,
+        "chg1y": 74.48,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "NATF": {
+        "price": 340.9,
+        "ldcp": 340.04,
+        "change": 0.86,
+        "pct": 0.25,
+        "volume": 2119,
+        "pe_ttm": 14.38,
+        "eps": 24.26,
+        "wk52_low": 301.0,
+        "wk52_high": 439.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "NESTLE": {
+        "price": 7097.0,
+        "ldcp": 7088.52,
+        "change": 8.48,
+        "pct": 0.12,
+        "volume": 23,
+        "pe_ttm": 18.23,
+        "eps": 380.24,
+        "wk52_low": 6802.12,
+        "wk52_high": 8638.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "PREMA": {
+        "price": 31.2,
+        "ldcp": 31.28,
+        "change": -0.08,
+        "pct": -0.26,
+        "volume": 19154,
+        "pe_ttm": 8.41,
+        "eps": 3.76,
+        "wk52_low": 23.0,
+        "wk52_high": 44.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "TREET": {
+        "price": 26.25,
+        "ldcp": 26.41,
+        "change": -0.16,
+        "pct": -0.61,
+        "volume": 251924,
+        "pe_ttm": 9.05,
+        "eps": 2.87,
+        "wk52_low": 19.55,
+        "wk52_high": 37.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "UPFL": {
+        "price": 26304.0,
+        "ldcp": 26449.71,
+        "change": -145.71,
+        "pct": -0.55,
+        "volume": 3,
+        "pe_ttm": 21.76,
+        "eps": null,
+        "wk52_low": 22504.66,
+        "wk52_high": 30675.62,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:41 AM"
+      },
+      "AGL": {
+        "price": 50.75,
+        "ldcp": 51.26,
+        "change": -0.51,
+        "pct": -1.0,
+        "volume": 85475,
+        "pe_ttm": null,
+        "eps": 5.36,
+        "wk52_low": 38.68,
+        "wk52_high": 85.25,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "EFERT": {
+        "price": 218.0,
+        "ldcp": 217.81,
+        "change": 0.19,
+        "pct": 0.09,
+        "volume": 29523,
+        "pe_ttm": 11.83,
+        "eps": 17.8,
+        "wk52_low": 180.01,
+        "wk52_high": 263.3,
+        "chg1y": 0.94,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "FATIMA": {
+        "price": 148.25,
+        "ldcp": 148.53,
+        "change": -0.28,
+        "pct": -0.19,
+        "volume": 4696,
+        "pe_ttm": 12.88,
+        "eps": 14.51,
+        "wk52_low": 120.0,
+        "wk52_high": 192.8,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "FFC": {
+        "price": 577.5,
+        "ldcp": 576.77,
+        "change": 0.73,
+        "pct": 0.13,
+        "volume": 19891,
+        "pe_ttm": 10.35,
+        "eps": 51.69,
+        "wk52_low": 470.06,
+        "wk52_high": 685.0,
+        "chg1y": 0.93,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "GHGL": {
+        "price": 38.8,
+        "ldcp": 38.27,
+        "change": 0.53,
+        "pct": 1.39,
+        "volume": 405,
+        "pe_ttm": 5.09,
+        "eps": 7.23,
+        "wk52_low": 27.78,
+        "wk52_high": 45.1,
+        "chg1y": 3.94,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "STCL": {
+        "price": 9.0,
+        "ldcp": 8.95,
+        "change": 0.05,
+        "pct": 0.56,
+        "volume": 10774,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 7.88,
+        "wk52_high": 16.9,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "TGL": {
+        "price": 189.5,
+        "ldcp": 188.51,
+        "change": 0.99,
+        "pct": 0.53,
+        "volume": 1107,
+        "pe_ttm": 7.06,
+        "eps": 23.31,
+        "wk52_low": 128.0,
+        "wk52_high": 237.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "AICL": {
+        "price": 80.79,
+        "ldcp": 80.81,
+        "change": -0.02,
+        "pct": -0.02,
+        "volume": 4758,
+        "pe_ttm": 5.3,
+        "eps": 14.66,
+        "wk52_low": 60.2,
+        "wk52_high": 124.89,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "EFUL": {
+        "price": 119.4,
+        "ldcp": 118.26,
+        "change": 1.14,
+        "pct": 0.96,
+        "volume": 6,
+        "pe_ttm": 5.5,
+        "eps": 23.26,
+        "wk52_low": 107.01,
+        "wk52_high": 185.5,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "IGIHL": {
+        "price": 231.0,
+        "ldcp": 239.76,
+        "change": -8.76,
+        "pct": -3.65,
+        "volume": 50,
+        "pe_ttm": 21.25,
+        "eps": 12.7,
+        "wk52_low": 165.0,
+        "wk52_high": 324.24,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "JGICL": {
+        "price": 76.25,
+        "ldcp": 76.07,
+        "change": 0.18,
+        "pct": 0.24,
+        "volume": 5000,
+        "pe_ttm": 3.96,
+        "eps": 20.25,
+        "wk52_low": 59.26,
+        "wk52_high": 91.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:41 AM"
+      },
+      "MARI": {
+        "price": 699.49,
+        "ldcp": 697.02,
+        "change": 2.47,
+        "pct": 0.35,
+        "volume": 8352,
+        "pe_ttm": 9.01,
+        "eps": 72.52,
+        "wk52_low": 544.56,
+        "wk52_high": 761.9,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "OGDC": {
+        "price": 291.33,
+        "ldcp": 291.62,
+        "change": -0.29,
+        "pct": -0.1,
+        "volume": 64568,
+        "pe_ttm": 4.77,
+        "eps": 56.35,
+        "wk52_low": 250.0,
+        "wk52_high": 352.0,
+        "chg1y": 6.78,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "POL": {
+        "price": 665.5,
+        "ldcp": 663.58,
+        "change": 1.92,
+        "pct": 0.29,
+        "volume": 1069,
+        "pe_ttm": 5.45,
+        "eps": 112.45,
+        "wk52_low": 600.06,
+        "wk52_high": 770.49,
+        "chg1y": 7.86,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "PPL": {
+        "price": 207.0,
+        "ldcp": 207.45,
+        "change": -0.45,
+        "pct": -0.22,
+        "volume": 36996,
+        "pe_ttm": 5.43,
+        "eps": 36.21,
+        "wk52_low": 186.9,
+        "wk52_high": 284.6,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "APL": {
+        "price": 567.0,
+        "ldcp": 567.13,
+        "change": -0.13,
+        "pct": -0.02,
+        "volume": 78,
+        "pe_ttm": 3.57,
+        "eps": 136.31,
+        "wk52_low": 485.0,
+        "wk52_high": 646.0,
+        "chg1y": 1.92,
+        "as_of": "Fri, Dec 11, 2026 9:41 AM"
+      },
+      "PSO": {
+        "price": 352.7,
+        "ldcp": 352.07,
+        "change": 0.63,
+        "pct": 0.18,
+        "volume": 52230,
+        "pe_ttm": 5.3,
+        "eps": 32.1,
+        "wk52_low": 320.11,
+        "wk52_high": 506.75,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "WAFI": {
+        "price": 159.12,
+        "ldcp": 159.09,
+        "change": 0.03,
+        "pct": 0.02,
+        "volume": 38,
+        "pe_ttm": 4.82,
+        "eps": 16.56,
+        "wk52_low": 141.0,
+        "wk52_high": 260.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "CEPB": {
+        "price": 23.25,
+        "ldcp": 23.38,
+        "change": -0.13,
+        "pct": -0.56,
+        "volume": 12020,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 21.1,
+        "wk52_high": 46.7,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "PKGS": {
+        "price": 626.0,
+        "ldcp": 628.67,
+        "change": -2.67,
+        "pct": -0.43,
+        "volume": 4,
+        "pe_ttm": 17.38,
+        "eps": 34.17,
+        "wk52_low": 600.02,
+        "wk52_high": 855.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "ABOT": {
+        "price": 1016.0,
+        "ldcp": 1022.76,
+        "change": -6.76,
+        "pct": -0.66,
+        "volume": 5,
+        "pe_ttm": 10.71,
+        "eps": 81.37,
+        "wk52_low": 821.0,
+        "wk52_high": 1274.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "AGP": {
+        "price": 150.9,
+        "ldcp": 150.56,
+        "change": 0.34,
+        "pct": 0.23,
+        "volume": 1055,
+        "pe_ttm": 23.62,
+        "eps": 8.43,
+        "wk52_low": 145.65,
+        "wk52_high": 258.67,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "BFBIO": {
+        "price": 128.79,
+        "ldcp": 128.08,
+        "change": 0.71,
+        "pct": 0.55,
+        "volume": 850,
+        "pe_ttm": 17.31,
+        "eps": 7.16,
+        "wk52_low": 117.2,
+        "wk52_high": 177.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "CPHL": {
+        "price": 60.0,
+        "ldcp": 60.01,
+        "change": -0.01,
+        "pct": -0.02,
+        "volume": 4658,
+        "pe_ttm": 16.85,
+        "eps": 3.43,
+        "wk52_low": 56.11,
+        "wk52_high": 93.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "FEROZ": {
+        "price": 353.0,
+        "ldcp": 355.47,
+        "change": -2.47,
+        "pct": -0.69,
+        "volume": 60,
+        "pe_ttm": 22.31,
+        "eps": 14.97,
+        "wk52_low": 293.01,
+        "wk52_high": 475.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:42 AM"
+      },
+      "GLAXO": {
+        "price": 331.01,
+        "ldcp": 331.92,
+        "change": -0.91,
+        "pct": -0.27,
+        "volume": 680,
+        "pe_ttm": 9.6,
+        "eps": 31.48,
+        "wk52_low": 293.09,
+        "wk52_high": 459.27,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "HINOON": {
+        "price": 991.0,
+        "ldcp": 986.95,
+        "change": 4.05,
+        "pct": 0.41,
+        "volume": 383,
+        "pe_ttm": 12.77,
+        "eps": 77.75,
+        "wk52_low": 755.56,
+        "wk52_high": 1101.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "SEARL": {
+        "price": 77.49,
+        "ldcp": 77.35,
+        "change": 0.14,
+        "pct": 0.18,
+        "volume": 25568,
+        "pe_ttm": 11.72,
+        "eps": 6.81,
+        "wk52_low": 73.07,
+        "wk52_high": 137.44,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "HUBC": {
+        "price": 210.75,
+        "ldcp": 210.59,
+        "change": 0.16,
+        "pct": 0.08,
+        "volume": 83032,
+        "pe_ttm": 11.07,
+        "eps": 18.86,
+        "wk52_low": 186.1,
+        "wk52_high": 249.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "KAPCO": {
+        "price": 26.94,
+        "ldcp": 26.98,
+        "change": -0.04,
+        "pct": -0.15,
+        "volume": 5196,
+        "pe_ttm": 7.88,
+        "eps": 2.86,
+        "wk52_low": 23.6,
+        "wk52_high": 41.04,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:43 AM"
+      },
+      "KEL": {
+        "price": 5.92,
+        "ldcp": 5.9,
+        "change": 0.02,
+        "pct": 0.34,
+        "volume": 1138561,
+        "pe_ttm": 592.0,
+        "eps": 0.15,
+        "wk52_low": 5.32,
+        "wk52_high": 9.58,
+        "chg1y": 4.41,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "NCPL": {
+        "price": 47.5,
+        "ldcp": 47.46,
+        "change": 0.04,
+        "pct": 0.08,
+        "volume": 127185,
+        "pe_ttm": 7.0,
+        "eps": 6.75,
+        "wk52_low": 42.82,
+        "wk52_high": 89.48,
+        "chg1y": 4.15,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "NPL": {
+        "price": 49.5,
+        "ldcp": 49.5,
+        "change": 0.0,
+        "pct": 0.0,
+        "volume": 13268,
+        "pe_ttm": 7.18,
+        "eps": 7.01,
+        "wk52_low": 49.25,
+        "wk52_high": 100.45,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "ATRL": {
+        "price": 885.0,
+        "ldcp": 888.28,
+        "change": -3.28,
+        "pct": -0.37,
+        "volume": 21004,
+        "pe_ttm": 2.4,
+        "eps": 207.32,
+        "wk52_low": 640.01,
+        "wk52_high": 1250.0,
+        "chg1y": 34.47,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "CNERGY": {
+        "price": 11.58,
+        "ldcp": 11.63,
+        "change": -0.05,
+        "pct": -0.43,
+        "volume": 520279,
+        "pe_ttm": 2.62,
+        "eps": 1.96,
+        "wk52_low": 5.87,
+        "wk52_high": 15.75,
+        "chg1y": 49.48,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "NRL": {
+        "price": 450.24,
+        "ldcp": 453.69,
+        "change": -3.45,
+        "pct": -0.76,
+        "volume": 69475,
+        "pe_ttm": 2.14,
+        "eps": 77.09,
+        "wk52_low": 259.0,
+        "wk52_high": 688.88,
+        "chg1y": 7.37,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "PRL": {
+        "price": 80.9,
+        "ldcp": 81.36,
+        "change": -0.46,
+        "pct": -0.56,
+        "volume": 239746,
+        "pe_ttm": 1.77,
+        "eps": 25.05,
+        "wk52_low": 23.2,
+        "wk52_high": 114.5,
+        "chg1y": 117.27,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "HABSM": {
+        "price": 83.52,
+        "ldcp": 84.47,
+        "change": -0.95,
+        "pct": -1.12,
+        "volume": 79,
+        "pe_ttm": 5.99,
+        "eps": 11.52,
+        "wk52_low": 59.1,
+        "wk52_high": 96.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:45 AM"
+      },
+      "JDWS": {
+        "price": 910.02,
+        "ldcp": 919.62,
+        "change": -9.6,
+        "pct": -1.04,
+        "volume": 1,
+        "pe_ttm": 5.22,
+        "eps": 110.99,
+        "wk52_low": 780.0,
+        "wk52_high": 999.0,
+        "chg1y": 9.36,
+        "as_of": "Fri, Dec 11, 2026 9:46 AM"
+      },
+      "MIRKS": {
+        "price": 33.0,
+        "ldcp": 32.84,
+        "change": 0.16,
+        "pct": 0.49,
+        "volume": 154,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 22.28,
+        "wk52_high": 42.4,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:45 AM"
+      },
+      "AIRLINK": {
+        "price": 108.65,
+        "ldcp": 108.84,
+        "change": -0.19,
+        "pct": -0.18,
+        "volume": 37244,
+        "pe_ttm": 8.64,
+        "eps": 9.01,
+        "wk52_low": 104.53,
+        "wk52_high": 199.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "AVN": {
+        "price": 25.3,
+        "ldcp": 25.24,
+        "change": 0.06,
+        "pct": 0.24,
+        "volume": 1062,
+        "pe_ttm": null,
+        "eps": 0.14,
+        "wk52_low": 23.67,
+        "wk52_high": 46.24,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "NETSOL": {
+        "price": 113.79,
+        "ldcp": 113.82,
+        "change": -0.03,
+        "pct": -0.03,
+        "volume": 55557,
+        "pe_ttm": 4.66,
+        "eps": 19.45,
+        "wk52_low": 87.66,
+        "wk52_high": 148.25,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "OCTOPUS": {
+        "price": 24.89,
+        "ldcp": 24.87,
+        "change": 0.02,
+        "pct": 0.08,
+        "volume": 3673,
+        "pe_ttm": 37.71,
+        "eps": 0.55,
+        "wk52_low": 24.35,
+        "wk52_high": 46.29,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "PTC": {
+        "price": 43.9,
+        "ldcp": 43.69,
+        "change": 0.21,
+        "pct": 0.48,
+        "volume": 72024,
+        "pe_ttm": 40.27,
+        "eps": 0.27,
+        "wk52_low": 41.41,
+        "wk52_high": 75.5,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "SYS": {
+        "price": 118.75,
+        "ldcp": 118.86,
+        "change": -0.11,
+        "pct": -0.09,
+        "volume": 19144,
+        "pe_ttm": 25.39,
+        "eps": 5.46,
+        "wk52_low": 105.05,
+        "wk52_high": 174.4,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "TRG": {
+        "price": 54.8,
+        "ldcp": 54.45,
+        "change": 0.35,
+        "pct": 0.64,
+        "volume": 186828,
+        "pe_ttm": null,
+        "eps": 5.05,
+        "wk52_low": 40.12,
+        "wk52_high": 81.42,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "WTL": {
+        "price": 1.14,
+        "ldcp": 1.16,
+        "change": -0.02,
+        "pct": -1.72,
+        "volume": 2334175,
+        "pe_ttm": null,
+        "eps": null,
+        "wk52_low": 0.87,
+        "wk52_high": 1.89,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "FML": {
+        "price": 40.0,
+        "ldcp": 39.52,
+        "change": 0.48,
+        "pct": 1.21,
+        "volume": 12786,
+        "pe_ttm": 18.32,
+        "eps": 2.01,
+        "wk52_low": 34.05,
+        "wk52_high": 73.99,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "GADT": {
+        "price": 304.9,
+        "ldcp": 304.97,
+        "change": -0.07,
+        "pct": -0.02,
+        "volume": 1403,
+        "pe_ttm": 2.65,
+        "eps": 93.78,
+        "wk52_low": 215.0,
+        "wk52_high": 394.0,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "GATM": {
+        "price": 22.66,
+        "ldcp": 22.65,
+        "change": 0.01,
+        "pct": 0.04,
+        "volume": 854,
+        "pe_ttm": null,
+        "eps": 0.68,
+        "wk52_low": 16.5,
+        "wk52_high": 33.9,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:46 AM"
+      },
+      "ILP": {
+        "price": 100.5,
+        "ldcp": 100.19,
+        "change": 0.31,
+        "pct": 0.31,
+        "volume": 2236,
+        "pe_ttm": 9.63,
+        "eps": 9.38,
+        "wk52_low": 68.16,
+        "wk52_high": 110.5,
+        "chg1y": 27.72,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "KTML": {
+        "price": 44.5,
+        "ldcp": 44.52,
+        "change": -0.02,
+        "pct": -0.04,
+        "volume": 381910,
+        "pe_ttm": 11.68,
+        "eps": 3.74,
+        "wk52_low": 37.0,
+        "wk52_high": 77.8,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:46 AM"
+      },
+      "NCL": {
+        "price": 45.8,
+        "ldcp": 46.05,
+        "change": -0.25,
+        "pct": -0.54,
+        "volume": 11767,
+        "pe_ttm": 4.11,
+        "eps": 6.66,
+        "wk52_low": 31.18,
+        "wk52_high": 61.41,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "NML": {
+        "price": 128.0,
+        "ldcp": 128.08,
+        "change": -0.08,
+        "pct": -0.06,
+        "volume": 16933,
+        "pe_ttm": 7.18,
+        "eps": 15.59,
+        "wk52_low": 117.1,
+        "wk52_high": 208.4,
+        "chg1y": null,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
+      },
+      "PAKT": {
+        "price": 1572.99,
+        "ldcp": 1568.06,
+        "change": 4.93,
+        "pct": 0.31,
+        "volume": 11,
+        "pe_ttm": 11.27,
+        "eps": 116.85,
+        "wk52_low": 1135.0,
+        "wk52_high": 1690.0,
+        "chg1y": 3.67,
+        "as_of": "Fri, Dec 11, 2026 9:48 AM"
       }
     }
   },
-  "as_of": "Thu, Dec 10, 2026 3:49 PM",
+  "as_of": "Fri, Dec 11, 2026 9:40 AM",
   "source": "https://dps.psx.com.pk/market-watch",
   "ok": true,
-  "fetched_at": "2026-12-10T20:04:09Z",
+  "fetched_at": "2026-12-11T04:49:58Z",
   "cadence": "intraday"
 }

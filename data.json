@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T11:47:11Z",
+  "updated": "2026-12-23T18:21:57Z",
   "macro": {
-    "pkr_usd": 276.53,
+    "pkr_usd": 276.12,
     "sbp_rate": 12.0,
     "sbp_direction": "Tightening",
     "inflation_cpi": 9.7,
@@ -15,8 +15,8 @@
     "sbp_ceiling": 13.0,
     "kse100_change": 463.64,
     "kse100_change_pct": 0.28,
-    "pkr_usd_approx": true,
-    "pkr_usd_source": "open.er-api.com (reference rate — SBP unavailable)",
+    "pkr_usd_approx": false,
+    "pkr_usd_source": "State Bank of Pakistan (SBP) interbank M2M",
     "inflation_cpi_asof": "Nov 2026",
     "fx_reserves_asof": "11 Dec 2026",
     "pkr_usd_asof": "23 Dec 2026",
@@ -159,12 +159,12 @@
       "name": "Al-Ghazi Tractors",
       "sector": "Automobile",
       "price": 420.21,
-      "chg1y": 5.2,
+      "chg1y": 3.29,
       "hi52": 455.5,
       "lo52": 288.0,
       "div": 0,
       "yield": 0,
-      "pe": 8.08,
+      "pe": 7.99,
       "chg": -1.13,
       "eps": 22.44,
       "div_basis_verified": false
@@ -189,18 +189,18 @@
       "name": "Atlas Honda",
       "sector": "Automobile",
       "price": 1608.07,
-      "chg1y": 13.49,
+      "chg1y": 13.84,
       "hi52": 1931.0,
       "lo52": 1390.0,
       "div": 0,
       "yield": 0,
-      "pe": 8.66,
+      "pe": 8.67,
       "chg": 0.08,
       "eps": 170.21,
       "div_latest": 56.0,
       "div_asof": "November 2, 2026 11:51 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "EXIDE",
@@ -212,31 +212,31 @@
       "lo52": 355.15,
       "div": 0,
       "yield": 0,
-      "pe": 19.64,
+      "pe": 19.78,
       "chg": 0.69,
       "eps": 55.57,
       "div_latest": 5.0,
       "div_asof": "June 29, 2026 4:06 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "GHNI",
       "name": "Ghani Automobile",
       "sector": "Automobile",
       "price": 1101.03,
-      "chg1y": 38.22,
+      "chg1y": 38.05,
       "hi52": 1371.99,
       "lo52": 590.0,
       "div": 0,
       "yield": 0,
-      "pe": 5.94,
+      "pe": 5.9,
       "chg": -0.52,
       "eps": 162.57,
       "div_latest": 12.0,
       "div_asof": "September 17, 2026 3:55 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "HCAR",
@@ -248,13 +248,13 @@
       "lo52": 147.5,
       "div": 0,
       "yield": 0,
-      "pe": 4.86,
+      "pe": 4.83,
       "chg": -0.61,
       "eps": 22.64,
       "div_latest": 9.0,
       "div_asof": "May 19, 2026 3:47 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "INDU",
@@ -272,7 +272,7 @@
       "div_latest": 56.0,
       "div_asof": "October 28, 2026 11:57 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "LOADS",
@@ -284,7 +284,7 @@
       "lo52": 10.93,
       "div": 0,
       "yield": 0,
-      "pe": 6.2,
+      "pe": 6.15,
       "chg": -0.88,
       "eps": 1.9,
       "div_basis_verified": false
@@ -294,18 +294,18 @@
       "name": "Millat Tractors",
       "sector": "Automobile",
       "price": 292.12,
-      "chg1y": 12.51,
+      "chg1y": 10.06,
       "hi52": 318.9,
       "lo52": 232.5,
       "div": 0,
       "yield": 0,
-      "pe": 14.94,
+      "pe": 14.95,
       "chg": 0.07,
       "eps": 19.65,
       "div_latest": 11.0,
       "div_asof": "September 16, 2026 3:47 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "THALL",
@@ -317,48 +317,48 @@
       "lo52": 490.0,
       "div": 0,
       "yield": 0,
-      "pe": 3.96,
+      "pe": 3.9,
       "chg": -1.56,
       "eps": 103.14,
       "div_latest": 30.0,
       "div_asof": "September 8, 2026 1:02 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "AKBL",
       "name": "Askari Bank",
       "sector": "Banking",
       "price": 110.3,
-      "chg1y": 13.27,
+      "chg1y": 12.56,
       "hi52": 127.9,
       "lo52": 73.22,
       "div": 0,
       "yield": 0,
-      "pe": 6.38,
+      "pe": 6.33,
       "chg": -0.76,
       "eps": 15.73,
       "div_latest": 2.0,
       "div_asof": "October 22, 2026 3:28 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "BAFL",
       "name": "Bank Alfalah",
       "sector": "Banking",
       "price": 58.25,
-      "chg1y": 11.08,
+      "chg1y": 9.91,
       "hi52": 68.5,
       "lo52": 52.25,
       "div": 0,
       "yield": 0,
-      "pe": 2.93,
+      "pe": 2.92,
       "chg": -0.22,
       "div_latest": 1.5,
       "div_asof": "October 22, 2026 3:37 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "BAHL",
@@ -370,13 +370,13 @@
       "lo52": 144.9,
       "div": 0,
       "yield": 0,
-      "pe": 6.44,
+      "pe": 6.51,
       "chg": 1.17,
       "eps": 27.57,
       "div_latest": 3.5,
       "div_asof": "October 22, 2026 3:52 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "BOP",
@@ -388,20 +388,20 @@
       "lo52": 23.32,
       "div": 0,
       "yield": 0,
-      "pe": 4.98,
+      "pe": 4.96,
       "chg": -0.43,
       "eps": 4.87,
       "div_latest": 1.6,
       "div_asof": "August 28, 2026 4:48 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "FABL",
       "name": "Faysal Bank",
       "sector": "Banking",
       "price": 90.92,
-      "chg1y": 1.3,
+      "chg1y": 1.06,
       "hi52": 106.0,
       "lo52": 75.83,
       "div": 0,
@@ -412,7 +412,7 @@
       "div_latest": 1.5,
       "div_asof": "October 22, 2026 3:08 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "HBL",
@@ -430,25 +430,25 @@
       "div_latest": 6.0,
       "div_asof": "October 23, 2026 3:50 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "MCB",
       "name": "MCB Bank",
       "sector": "Banking",
       "price": 384.64,
-      "chg1y": 4.52,
+      "chg1y": 4.18,
       "hi52": 452.0,
       "lo52": 345.0,
       "div": 0,
       "yield": 0,
-      "pe": 8.34,
+      "pe": 8.36,
       "chg": 0.25,
       "eps": 45.73,
       "div_latest": 9.0,
       "div_asof": "October 22, 2026 3:26 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "MEBL",
@@ -466,7 +466,7 @@
       "div_latest": 8.0,
       "div_asof": "October 22, 2026 2:50 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NBP",
@@ -478,13 +478,13 @@
       "lo52": 147.1,
       "div": 0,
       "yield": 0,
-      "pe": 5.49,
+      "pe": 5.46,
       "chg": -0.53,
       "eps": 40.38,
       "div_latest": 35.0,
       "div_asof": "February 25, 2026 12:26 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "UBL",
@@ -502,7 +502,7 @@
       "div_latest": 16.0,
       "div_asof": "October 16, 2026 4:50 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "ACPL",
@@ -514,13 +514,13 @@
       "lo52": 205.0,
       "div": 0,
       "yield": 0,
-      "pe": 9.25,
+      "pe": 9.2,
       "chg": -0.56,
       "eps": 24.86,
       "div_latest": 0.5,
       "div_asof": "April 10, 2026 4:54 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "BWCL",
@@ -532,13 +532,13 @@
       "lo52": 386.0,
       "div": 0,
       "yield": 0,
-      "pe": 9.79,
+      "pe": 9.9,
       "chg": 1.12,
       "eps": 43.2,
       "div_latest": 10.0,
       "div_asof": "October 27, 2026 11:05 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "CHCC",
@@ -550,13 +550,13 @@
       "lo52": 225.0,
       "div": 0,
       "yield": 0,
-      "pe": 7.5,
+      "pe": 7.53,
       "chg": 0.45,
       "eps": 37.34,
       "div_latest": 4.0,
       "div_asof": "August 21, 2026 3:52 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "DGKC",
@@ -568,31 +568,31 @@
       "lo52": 145.1,
       "div": 0,
       "yield": 0,
-      "pe": 7.29,
+      "pe": 7.25,
       "chg": -0.45,
       "eps": 26.08,
       "div_latest": 1.0,
       "div_asof": "August 27, 2026 3:20 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "FCCL",
       "name": "Fauji Cement",
       "sector": "Cement",
       "price": 57.15,
-      "chg1y": 2.07,
+      "chg1y": 2.79,
       "hi52": 63.86,
       "lo52": 36.26,
       "div": 0,
       "yield": 0,
-      "pe": 7.86,
+      "pe": 7.85,
       "chg": -0.12,
       "eps": 6.6,
       "div_latest": 1.5,
       "div_asof": "August 11, 2026 4:09 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "GWLC",
@@ -604,13 +604,13 @@
       "lo52": 38.75,
       "div": 0,
       "yield": 0,
-      "pe": 7.9,
+      "pe": 7.97,
       "chg": 0.88,
       "eps": 5.86,
       "div_latest": 0.5,
       "div_asof": "April 28, 2026 2:50 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "KOHC",
@@ -622,7 +622,7 @@
       "lo52": 74.0,
       "div": 0,
       "yield": 0,
-      "pe": 7.39,
+      "pe": 7.38,
       "chg": -0.12,
       "eps": 11.64,
       "div_basis_verified": false
@@ -643,7 +643,7 @@
       "div_latest": 5.0,
       "div_asof": "August 10, 2026 4:15 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "MLCF",
@@ -655,7 +655,7 @@
       "lo52": 71.0,
       "div": 0,
       "yield": 0,
-      "pe": 12.95,
+      "pe": 12.88,
       "chg": -0.55,
       "eps": 8.06,
       "div_basis_verified": false
@@ -670,13 +670,13 @@
       "lo52": 200.01,
       "div": 0,
       "yield": 0,
-      "pe": 7.73,
+      "pe": 7.7,
       "chg": -0.46,
       "eps": 29.03,
       "div_latest": 5.0,
       "div_asof": "September 29, 2025 10:44 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "ARPL",
@@ -694,7 +694,7 @@
       "div_latest": 45.0,
       "div_asof": "September 15, 2026 11:27 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "BERGER",
@@ -719,13 +719,13 @@
       "lo52": 25.36,
       "div": 0,
       "yield": 0,
-      "pe": 18.23,
+      "pe": 17.62,
       "chg": -3.36,
       "eps": 1.73,
       "div_latest": 2.0,
       "div_asof": "September 8, 2026 12:28 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "EPCL",
@@ -737,7 +737,7 @@
       "lo52": 27.71,
       "div": 0,
       "yield": 0,
-      "pe": 164.65,
+      "pe": 167.05,
       "chg": 1.46,
       "eps": 1.33,
       "div_basis_verified": false
@@ -771,14 +771,14 @@
       "div_latest": 1.5,
       "div_asof": "July 16, 2026 3:58 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NICL",
       "name": "Nimir Industrial Chemicals",
       "sector": "Chemicals",
       "price": 276.0,
-      "chg1y": 17.44,
+      "chg1y": 17.95,
       "hi52": 288.59,
       "lo52": 146.0,
       "div": 0,
@@ -789,7 +789,7 @@
       "div_latest": 2.0,
       "div_asof": "September 10, 2026 12:06 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "SITC",
@@ -801,13 +801,13 @@
       "lo52": 450.1,
       "div": 0,
       "yield": 0,
-      "pe": 8.12,
+      "pe": 8.11,
       "chg": -0.01,
       "eps": 67.68,
       "div_latest": 13.0,
       "div_asof": "September 29, 2026 12:46 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "AGHA",
@@ -829,11 +829,11 @@
       "sector": "Engineering",
       "price": 17.02,
       "chg1y": -28.5,
-      "hi52": 24.5,
+      "hi52": 24.18,
       "lo52": 13.84,
       "div": 0,
       "yield": 0,
-      "pe": 4.03,
+      "pe": 4.08,
       "chg": 1.31,
       "div_basis_verified": false,
       "eps": 1.69
@@ -863,13 +863,13 @@
       "lo52": 65.45,
       "div": 0,
       "yield": 0,
-      "pe": 6.64,
+      "pe": 6.65,
       "chg": 0.05,
       "eps": 8.44,
       "div_latest": 3.0,
       "div_asof": "August 20, 2026 3:40 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "ITTEFAQ",
@@ -891,35 +891,35 @@
       "sector": "Engineering",
       "price": 58.5,
       "chg1y": 1.07,
-      "hi52": 112.0,
+      "hi52": 108.8,
       "lo52": 56.96,
       "div": 0,
       "yield": 0,
-      "pe": 12.43,
+      "pe": 12.55,
       "chg": 0.98,
       "eps": 6.75,
       "div_basis_verified": false,
       "div_latest": 2.0,
       "div_asof": "September 15, 2026 2:55 PM",
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "COLG",
       "name": "Colgate-Palmolive",
       "sector": "FMCG",
       "price": 1284.11,
-      "chg1y": 0.51,
+      "chg1y": 0.31,
       "hi52": 1318.0,
       "lo52": 1016.0,
       "div": 0,
       "yield": 0,
-      "pe": 16.44,
+      "pe": 16.41,
       "chg": -0.2,
       "eps": 76.74,
       "div_latest": 29.0,
       "div_asof": "February 2, 2026 4:11 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "EFOODS",
@@ -939,18 +939,18 @@
       "name": "Frieslandcampina Engro",
       "sector": "FMCG",
       "price": 145.01,
-      "chg1y": 68.87,
+      "chg1y": 70.38,
       "hi52": 163.75,
       "lo52": 63.86,
       "div": 0,
       "yield": 0,
-      "pe": 17.24,
+      "pe": 17.2,
       "chg": -0.23,
       "eps": 3.51,
       "div_latest": 3.5,
       "div_asof": "February 17, 2026 3:38 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NATF",
@@ -962,13 +962,13 @@
       "lo52": 60.2,
       "div": 0,
       "yield": 0,
-      "pe": 2.91,
+      "pe": 2.88,
       "chg": -0.78,
       "eps": 24.26,
       "div_latest": 6.0,
       "div_asof": "October 27, 2026 11:02 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NESTLE",
@@ -980,13 +980,13 @@
       "lo52": 6802.12,
       "div": 0,
       "yield": 0,
-      "pe": 18.31,
+      "pe": 18.3,
       "chg": -0.03,
       "eps": 380.24,
       "div_latest": 97.0,
       "div_asof": "October 22, 2026 3:19 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "PREMA",
@@ -998,7 +998,7 @@
       "lo52": 23.0,
       "div": 0,
       "yield": 0,
-      "pe": 7.87,
+      "pe": 7.94,
       "chg": 0.92,
       "eps": 3.76,
       "div_basis_verified": false
@@ -1013,7 +1013,7 @@
       "lo52": 19.55,
       "div": 0,
       "yield": 0,
-      "pe": 8.29,
+      "pe": 8.32,
       "chg": 0.33,
       "eps": 2.87,
       "div_basis_verified": false
@@ -1028,12 +1028,12 @@
       "lo52": 22504.66,
       "div": 0,
       "yield": 0,
-      "pe": 21.51,
+      "pe": 21.58,
       "chg": 0.32,
       "div_latest": 312.0,
       "div_asof": "October 23, 2026 4:43 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "AGL",
@@ -1055,18 +1055,18 @@
       "name": "Engro Fertilizers",
       "sector": "Fertilizer",
       "price": 222.53,
-      "chg1y": 2.05,
+      "chg1y": 1.33,
       "hi52": 263.3,
       "lo52": 180.01,
       "div": 0,
       "yield": 0,
-      "pe": 12.08,
+      "pe": 12.07,
       "chg": -0.01,
       "eps": 17.8,
       "div_latest": 5.5,
       "div_asof": "October 19, 2026 4:13 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "ENGRO",
@@ -1091,13 +1091,13 @@
       "lo52": 120.0,
       "div": 0,
       "yield": 0,
-      "pe": 12.68,
+      "pe": 12.77,
       "chg": 0.68,
       "eps": 14.51,
       "div_latest": 2.5,
       "div_asof": "March 9, 2026 2:14 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "FFBL",
@@ -1128,25 +1128,25 @@
       "div_latest": 18.5,
       "div_asof": "October 28, 2026 2:48 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "GHGL",
       "name": "Ghani Glass",
       "sector": "Glass & Ceramics",
       "price": 36.96,
-      "chg1y": 3.99,
+      "chg1y": 4.08,
       "hi52": 45.1,
       "lo52": 27.78,
       "div": 0,
       "yield": 0,
-      "pe": 4.85,
+      "pe": 4.84,
       "chg": -0.08,
       "eps": 7.23,
       "div_latest": 1.0,
       "div_asof": "October 28, 2026 3:01 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "STCL",
@@ -1172,13 +1172,13 @@
       "lo52": 128.0,
       "div": 0,
       "yield": 0,
-      "pe": 6.92,
+      "pe": 6.87,
       "chg": -0.68,
       "eps": 23.31,
       "div_latest": 5.0,
       "div_asof": "February 24, 2026 3:02 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "AICL",
@@ -1190,13 +1190,13 @@
       "lo52": 60.2,
       "div": 0,
       "yield": 0,
-      "pe": 5.18,
+      "pe": 4.93,
       "chg": -4.88,
       "eps": 14.66,
       "div_latest": 3.0,
       "div_asof": "August 27, 2026 3:48 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "EFUL",
@@ -1208,13 +1208,13 @@
       "lo52": 107.01,
       "div": 0,
       "yield": 0,
-      "pe": 5.48,
+      "pe": 5.39,
       "chg": -1.57,
       "eps": 23.26,
       "div_latest": 1.5,
       "div_asof": "October 27, 2026 4:16 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "IGIHL",
@@ -1232,7 +1232,7 @@
       "div_latest": 2.5,
       "div_asof": "August 25, 2026 3:47 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "JGICL",
@@ -1244,13 +1244,13 @@
       "lo52": 59.26,
       "div": 0,
       "yield": 0,
-      "pe": 3.98,
+      "pe": 4.0,
       "chg": 0.43,
       "eps": 20.25,
       "div_latest": 6.0,
       "div_asof": "February 26, 2026 2:45 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "TPLI",
@@ -1283,7 +1283,7 @@
       "div_latest": 18.7,
       "div_asof": "August 7, 2026 4:30 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "OGDC",
@@ -1301,25 +1301,25 @@
       "div_latest": 5.0,
       "div_asof": "October 30, 2026 12:30 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "POL",
       "name": "Pakistan Oilfields",
       "sector": "Oil & Gas Exploration",
       "price": 688.97,
-      "chg1y": 10.26,
+      "chg1y": 13.24,
       "hi52": 770.49,
       "lo52": 600.06,
       "div": 0,
       "yield": 0,
-      "pe": 5.51,
+      "pe": 5.64,
       "chg": 2.36,
       "eps": 112.45,
       "div_latest": 72.5,
       "div_asof": "August 27, 2026 12:39 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "PPL",
@@ -1331,20 +1331,20 @@
       "lo52": 186.9,
       "div": 0,
       "yield": 0,
-      "pe": 5.19,
+      "pe": 5.25,
       "chg": 1.1,
       "eps": 36.21,
       "div_latest": 2.0,
       "div_asof": "October 29, 2026 12:41 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "APL",
       "name": "Attock Petroleum",
       "sector": "Oil & Gas Marketing",
       "price": 564.8,
-      "chg1y": 4.36,
+      "chg1y": 4.45,
       "hi52": 646.0,
       "lo52": 485.0,
       "div": 0,
@@ -1355,7 +1355,7 @@
       "div_latest": 40.0,
       "div_asof": "August 27, 2026 11:40 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "PSO",
@@ -1373,7 +1373,7 @@
       "div_latest": 10.0,
       "div_asof": "September 25, 2026 5:06 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "SHEL",
@@ -1398,13 +1398,13 @@
       "lo52": 141.0,
       "div": 0,
       "yield": 0,
-      "pe": 4.78,
+      "pe": 4.79,
       "chg": 0.15,
       "eps": 16.56,
       "div_latest": 4.0,
       "div_asof": "October 29, 2026 10:47 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "CEPB",
@@ -1427,16 +1427,16 @@
       "price": 629.9,
       "chg1y": 0.01,
       "hi52": 855.0,
-      "lo52": 600.02,
+      "lo52": 580.2,
       "div": 0,
       "yield": 0,
-      "pe": 17.32,
+      "pe": 17.49,
       "chg": 0.98,
       "eps": 34.17,
       "div_latest": 16.0,
       "div_asof": "March 26, 2026 3:56 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "ROSE",
@@ -1461,13 +1461,13 @@
       "lo52": 821.0,
       "div": 0,
       "yield": 0,
-      "pe": 10.91,
+      "pe": 10.89,
       "chg": -0.25,
       "eps": 81.37,
       "div_latest": 40.0,
       "div_asof": "March 16, 2026 2:30 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "AGP",
@@ -1479,13 +1479,13 @@
       "lo52": 145.65,
       "div": 0,
       "yield": 0,
-      "pe": 23.06,
+      "pe": 23.16,
       "chg": 0.42,
       "eps": 8.43,
       "div_latest": 2.0,
       "div_asof": "August 24, 2026 4:08 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "BFBIO",
@@ -1497,7 +1497,7 @@
       "lo52": 117.2,
       "div": 0,
       "yield": 0,
-      "pe": 16.82,
+      "pe": 16.79,
       "chg": -0.16,
       "eps": 7.16,
       "div_basis_verified": false
@@ -1512,13 +1512,13 @@
       "lo52": 56.11,
       "div": 0,
       "yield": 0,
-      "pe": 16.42,
+      "pe": 16.82,
       "chg": 2.45,
       "eps": 3.43,
       "div_latest": 3.5,
       "div_asof": "October 2, 2025 4:35 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "FEROZ",
@@ -1530,13 +1530,13 @@
       "lo52": 293.01,
       "div": 0,
       "yield": 0,
-      "pe": 21.88,
+      "pe": 22.04,
       "chg": 0.72,
       "eps": 14.97,
       "div_latest": 5.5,
       "div_asof": "September 29, 2026 3:37 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "GLAXO",
@@ -1548,13 +1548,13 @@
       "lo52": 293.09,
       "div": 0,
       "yield": 0,
-      "pe": 9.56,
+      "pe": 9.52,
       "chg": -0.4,
       "eps": 31.48,
       "div_latest": 7.0,
       "div_asof": "August 25, 2026 3:39 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "HINOON",
@@ -1566,13 +1566,13 @@
       "lo52": 755.56,
       "div": 0,
       "yield": 0,
-      "pe": 12.55,
+      "pe": 12.49,
       "chg": -0.46,
       "eps": 77.75,
       "div_latest": 50.0,
       "div_asof": "April 7, 2026 4:00 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "SEARL",
@@ -1584,13 +1584,13 @@
       "lo52": 72.71,
       "div": 0,
       "yield": 0,
-      "pe": 11.17,
+      "pe": 11.18,
       "chg": 0.12,
       "eps": 6.81,
       "div_basis_verified": false,
       "div_latest": 1.0,
       "div_asof": "September 25, 2026 4:56 PM",
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "HUBC",
@@ -1602,13 +1602,13 @@
       "lo52": 186.1,
       "div": 0,
       "yield": 0,
-      "pe": 10.91,
+      "pe": 10.92,
       "chg": 0.04,
       "eps": 18.86,
       "div_latest": 5.0,
       "div_asof": "October 28, 2026 2:46 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "KAPCO",
@@ -1620,13 +1620,13 @@
       "lo52": 23.6,
       "div": 0,
       "yield": 0,
-      "pe": 7.58,
+      "pe": 7.6,
       "chg": 0.31,
       "eps": 2.86,
       "div_latest": 1.5,
       "div_asof": "September 11, 2026 3:52 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "KEL",
@@ -1653,13 +1653,13 @@
       "lo52": 39.14,
       "div": 0,
       "yield": 0,
-      "pe": 5.89,
+      "pe": 5.92,
       "chg": 0.5,
       "eps": 6.75,
       "div_latest": 1.0,
       "div_asof": "September 28, 2026 4:02 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NPL",
@@ -1671,13 +1671,13 @@
       "lo52": 42.34,
       "div": 0,
       "yield": 0,
-      "pe": 6.4,
+      "pe": 6.48,
       "chg": 1.29,
       "eps": 7.01,
       "div_latest": 1.0,
       "div_asof": "September 28, 2026 4:00 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "ARL",
@@ -1697,9 +1697,9 @@
       "name": "Attock Refinery",
       "sector": "Refinery",
       "price": 837.34,
-      "chg1y": 30.63,
+      "chg1y": 28.89,
       "hi52": 1250.0,
-      "lo52": 641.0,
+      "lo52": 645.01,
       "div": 0,
       "yield": 0,
       "pe": 2.27,
@@ -1708,19 +1708,19 @@
       "div_latest": 15.0,
       "div_asof": "August 27, 2026 12:42 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "CNERGY",
       "name": "Cnergyico PK",
       "sector": "Refinery",
       "price": 10.72,
-      "chg1y": 45.14,
+      "chg1y": 44.67,
       "hi52": 15.75,
       "lo52": 5.87,
       "div": 0,
       "yield": 0,
-      "pe": 2.47,
+      "pe": 2.43,
       "chg": -1.65,
       "eps": 1.96,
       "div_basis_verified": false
@@ -1730,12 +1730,12 @@
       "name": "National Refinery",
       "sector": "Refinery",
       "price": 410.45,
-      "chg1y": 1.51,
+      "chg1y": 0.77,
       "hi52": 688.88,
       "lo52": 259.0,
       "div": 0,
       "yield": 0,
-      "pe": 1.98,
+      "pe": 1.96,
       "chg": -0.85,
       "eps": 77.09,
       "div_basis_verified": false
@@ -1745,12 +1745,12 @@
       "name": "Pakistan Refinery",
       "sector": "Refinery",
       "price": 73.89,
-      "chg1y": 106.41,
+      "chg1y": 106.11,
       "hi52": 114.5,
       "lo52": 23.2,
       "div": 0,
       "yield": 0,
-      "pe": 1.61,
+      "pe": 1.62,
       "chg": 0.59,
       "eps": 25.05,
       "div_basis_verified": false
@@ -1760,18 +1760,18 @@
       "name": "Al-Noor Sugar",
       "sector": "Sugar",
       "price": 125.95,
-      "chg1y": 17.28,
+      "chg1y": 6.44,
       "hi52": 144.99,
       "lo52": 107.16,
       "div": 0,
       "yield": 0,
-      "pe": 15.48,
+      "pe": 15.25,
       "chg": -1.47,
       "eps": 5.25,
       "div_latest": 4.0,
       "div_asof": "December 31, 2025 4:00 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "HABSM",
@@ -1783,31 +1783,31 @@
       "lo52": 59.1,
       "div": 0,
       "yield": 0,
-      "pe": 6.03,
+      "pe": 6.06,
       "chg": 0.61,
       "eps": 11.52,
       "div_latest": 12.0,
       "div_asof": "December 17, 2025 4:08 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "JDWS",
       "name": "JDW Sugar Mills",
       "sector": "Sugar",
       "price": 905.91,
-      "chg1y": 6.35,
+      "chg1y": 4.37,
       "hi52": 999.0,
-      "lo52": 780.0,
+      "lo52": 787.49,
       "div": 0,
       "yield": 0,
-      "pe": 9.12,
+      "pe": 9.02,
       "chg": -1.12,
       "eps": 100.43,
       "div_latest": 5.0,
       "div_asof": "May 15, 2026 4:53 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "MIRKS",
@@ -1833,13 +1833,13 @@
       "lo52": 92.5,
       "div": 0,
       "yield": 0,
-      "pe": 7.67,
+      "pe": 7.6,
       "chg": -0.89,
       "eps": 9.01,
       "div_latest": 2.0,
       "div_asof": "October 23, 2025 3:22 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "AVN",
@@ -1857,7 +1857,7 @@
       "div_latest": 1.0,
       "div_asof": "April 30, 2026 2:53 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NETSOL",
@@ -1869,13 +1869,13 @@
       "lo52": 87.66,
       "div": 0,
       "yield": 0,
-      "pe": 4.43,
+      "pe": 4.5,
       "chg": 1.51,
       "eps": 19.45,
       "div_basis_verified": false,
       "div_latest": 1.5,
       "div_asof": "September 29, 2026 3:27 PM",
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "OCTOPUS",
@@ -1884,10 +1884,10 @@
       "price": 22.82,
       "chg1y": -33.0,
       "hi52": 46.29,
-      "lo52": 22.9,
+      "lo52": 22.51,
       "div": 0,
       "yield": 0,
-      "pe": 34.85,
+      "pe": 34.58,
       "chg": -0.78,
       "eps": 0.55,
       "div_basis_verified": false
@@ -1902,7 +1902,7 @@
       "lo52": 40.06,
       "div": 0,
       "yield": 0,
-      "pe": 37.56,
+      "pe": 37.5,
       "chg": -0.17,
       "eps": 0.27,
       "div_basis_verified": false
@@ -1917,13 +1917,13 @@
       "lo52": 105.05,
       "div": 0,
       "yield": 0,
-      "pe": 24.61,
+      "pe": 24.46,
       "chg": -0.61,
       "eps": 5.46,
       "div_latest": 2.0,
       "div_asof": "April 7, 2026 3:57 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "TRG",
@@ -1960,11 +1960,11 @@
       "sector": "Textile",
       "price": 38.31,
       "chg1y": 0.24,
-      "hi52": 72.98,
+      "hi52": 70.98,
       "lo52": 34.05,
       "div": 0,
       "yield": 0,
-      "pe": 17.26,
+      "pe": 17.65,
       "chg": 2.27,
       "eps": 2.01,
       "div_basis_verified": false
@@ -1975,17 +1975,17 @@
       "sector": "Textile",
       "price": 287.99,
       "chg1y": -18.3,
-      "hi52": 378.0,
+      "hi52": 377.93,
       "lo52": 215.0,
       "div": 0,
       "yield": 0,
-      "pe": 2.49,
+      "pe": 2.52,
       "chg": 1.12,
       "eps": 93.78,
       "div_latest": 5.0,
       "div_asof": "August 5, 2026 10:06 AM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "GATM",
@@ -2007,18 +2007,18 @@
       "name": "Interloop",
       "sector": "Textile",
       "price": 99.73,
-      "chg1y": 30.24,
+      "chg1y": 30.71,
       "hi52": 110.5,
       "lo52": 68.16,
       "div": 0,
       "yield": 0,
-      "pe": 9.59,
+      "pe": 9.56,
       "chg": -0.27,
       "eps": 9.38,
       "div_latest": 2.0,
       "div_asof": "September 10, 2026 3:35 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "KTML",
@@ -2030,13 +2030,13 @@
       "lo52": 37.0,
       "div": 0,
       "yield": 0,
-      "pe": 10.89,
+      "pe": 10.84,
       "chg": -0.46,
       "eps": 3.74,
       "div_latest": 2.0,
       "div_asof": "August 8, 2025 5:01 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NCL",
@@ -2048,13 +2048,13 @@
       "lo52": 31.18,
       "div": 0,
       "yield": 0,
-      "pe": 3.97,
+      "pe": 3.96,
       "chg": -0.36,
       "eps": 6.66,
       "div_latest": 3.0,
       "div_asof": "September 18, 2026 4:50 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "NML",
@@ -2066,20 +2066,20 @@
       "lo52": 115.5,
       "div": 0,
       "yield": 0,
-      "pe": 6.89,
+      "pe": 6.9,
       "chg": 0.15,
       "eps": 15.59,
       "div_latest": 2.0,
       "div_asof": "September 30, 2026 3:29 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "SLYT",
       "name": "Salfi Textile",
       "sector": "Textile",
       "price": 23.86,
-      "chg1y": 92.15,
+      "chg1y": 93.83,
       "hi52": 43.59,
       "lo52": 10.01,
       "div": 0,
@@ -2093,18 +2093,18 @@
       "name": "Pakistan Tobacco",
       "sector": "Tobacco",
       "price": 1576.53,
-      "chg1y": 2.44,
+      "chg1y": 3.42,
       "hi52": 1690.0,
       "lo52": 1135.0,
       "div": 0,
       "yield": 0,
-      "pe": 11.32,
+      "pe": 11.34,
       "chg": 0.24,
       "eps": 116.85,
       "div_latest": 50.0,
       "div_asof": "October 27, 2026 3:18 PM",
       "div_basis_verified": false,
-      "div_window_end": "2026-12-22"
+      "div_window_end": "2026-12-23"
     },
     {
       "ticker": "PMPK",
@@ -2285,12 +2285,12 @@
   "gold": {
     "source": "gold.pk",
     "source_type": "local",
-    "tola_24k": 396800,
-    "tola_22k": 363733,
-    "g10_24k": 340198,
-    "g10_22k": 311848,
-    "gram_24k": 34020,
-    "gram_22k": 31185,
+    "tola_24k": 397000,
+    "tola_22k": 363917,
+    "g10_24k": 340369,
+    "g10_22k": 312006,
+    "gram_24k": 34037,
+    "gram_22k": 31201,
     "chg1y_pct": null
   },
   "fuel": {
@@ -2304,30 +2304,25 @@
   "data_health": {
     "dividends": {
       "ok": true,
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "Pakistan Stock Exchange (PSX Data Portal) — company/payouts",
       "cadence": "daily",
       "stale": false,
-      "age_days": 1,
+      "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-22T18:24:00Z"
+      "fetched_at": "2026-12-23T18:21:34Z"
     },
     "forex": {
       "ok": true,
       "as_of": "Dec 23, 2026",
-      "source": "open.er-api.com (reference rate — SBP unavailable)",
+      "source": "State Bank of Pakistan (SBP) interbank M2M",
       "cadence": "intraday",
       "stale": false,
       "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-23T11:46:43Z",
-      "source_url": "https://open.er-api.com/v6/latest/USD",
-      "via": "er-api",
-      "failover": true,
-      "primary_errors": [
-        "[sbp-m2m] HTTPError: HTTP Error 503: Service Unavailable",
-        "[sbp-home] HTTPError: HTTP Error 503: Service Unavailable"
-      ]
+      "fetched_at": "2026-12-23T18:12:29Z",
+      "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
+      "via": "sbp-m2m"
     },
     "funds": {
       "ok": false,
@@ -2339,7 +2334,7 @@
       "last_error": "HTTPError: HTTP Error 403: Forbidden",
       "fetched_at": "2026-07-24T13:14:31Z",
       "source_url": "https://www.mufap.com.pk/Industry/IndustryStatDaily?tab=1",
-      "last_attempt": "2026-12-22T18:24:00Z"
+      "last_attempt": "2026-12-23T18:21:34Z"
     },
     "gold": {
       "ok": true,
@@ -2349,7 +2344,7 @@
       "stale": false,
       "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-23T11:46:45Z",
+      "fetched_at": "2026-12-23T18:12:33Z",
       "source_url": "https://gold.pk/"
     },
     "inflation": {
@@ -2360,7 +2355,7 @@
       "stale": false,
       "age_days": 23,
       "last_error": null,
-      "fetched_at": "2026-12-22T18:24:07Z",
+      "fetched_at": "2026-12-23T18:21:41Z",
       "source_url": "https://www.pbs.gov.pk/cpi"
     },
     "kse": {
@@ -2371,7 +2366,7 @@
       "stale": false,
       "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-23T11:46:50Z",
+      "fetched_at": "2026-12-23T18:12:37Z",
       "source_url": "https://dps.psx.com.pk/timeseries/eod/KSE100"
     },
     "macro": {
@@ -2384,7 +2379,7 @@
       "last_error": "ValueError: provisional GDP growth sentence not found on PBS page",
       "fetched_at": "2026-10-16T15:40:31Z",
       "source_url": "https://www.pbs.gov.pk/national-accounts-2",
-      "last_attempt": "2026-12-22T18:24:23Z"
+      "last_attempt": "2026-12-23T18:21:57Z"
     },
     "petrol": {
       "ok": true,
@@ -2394,7 +2389,7 @@
       "stale": false,
       "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-23T11:47:11Z",
+      "fetched_at": "2026-12-23T18:21:57Z",
       "source_url": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
       "via": "pakwheels"
     },
@@ -2404,9 +2399,9 @@
       "source": "State Bank of Pakistan (SBP)",
       "cadence": "event",
       "stale": false,
-      "age_days": 1,
+      "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-22T18:24:11Z",
+      "fetched_at": "2026-12-23T18:21:44Z",
       "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
       "via": "sbp-m2m"
     },
@@ -2418,7 +2413,7 @@
       "stale": false,
       "age_days": 12,
       "last_error": null,
-      "fetched_at": "2026-12-22T18:24:04Z",
+      "fetched_at": "2026-12-23T18:21:38Z",
       "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
       "via": "sbp-m2m"
     },
@@ -2434,18 +2429,18 @@
       "source_url": "https://savings.gov.pk/latest-profit-rates/",
       "reviewed_on": "2026-09-28",
       "verification": "Current notice date, links and document SHA-256 hashes match the reviewed schedule",
-      "last_attempt": "2026-12-22T18:24:19Z",
+      "last_attempt": "2026-12-23T18:21:52Z",
       "via": "cdns-reviewed-notice"
     },
     "stocks": {
       "ok": true,
-      "as_of": "Wed, Dec 23, 2026 3:49 PM",
+      "as_of": "Wed, Dec 23, 2026 3:44 PM",
       "source": "https://dps.psx.com.pk/market-watch",
       "cadence": "intraday",
       "stale": false,
       "age_days": 0,
       "last_error": null,
-      "fetched_at": "2026-12-23T11:47:10Z"
+      "fetched_at": "2026-12-23T18:17:23Z"
     }
   }
 }

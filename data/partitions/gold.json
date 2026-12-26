@@ -10,11 +10,13 @@
   },
   "as_of": null,
   "source": "gold.pk (Karachi Sarafa / APSGJA)",
-  "ok": true,
+  "ok": false,
   "fetched_at": "2026-12-25T17:56:12Z",
   "cadence": "intraday",
   "metric": "retail gold rate (PKR)",
   "unit": "PKR",
   "source_url": "https://gold.pk/",
-  "note": "retail rate; carries a premium over international spot"
+  "note": "retail rate; carries a premium over international spot",
+  "last_error": "HTTPError: HTTP Error 522: <none>",
+  "last_attempt": "2026-12-26T11:14:58Z"
 }

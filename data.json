@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:04:55Z",
+  "updated": "2026-12-26T11:14:58Z",
   "macro": {
     "pkr_usd": 276.11,
     "sbp_rate": 12.0,
@@ -2308,7 +2308,7 @@
       "source": "Pakistan Stock Exchange (PSX Data Portal) — company/payouts",
       "cadence": "daily",
       "stale": false,
-      "age_days": 0,
+      "age_days": 1,
       "last_error": null,
       "fetched_at": "2026-12-25T18:04:31Z"
     },
@@ -2318,9 +2318,9 @@
       "source": "State Bank of Pakistan (SBP) interbank M2M",
       "cadence": "intraday",
       "stale": false,
-      "age_days": 1,
+      "age_days": 2,
       "last_error": null,
-      "fetched_at": "2026-12-25T17:56:10Z",
+      "fetched_at": "2026-12-26T11:13:54Z",
       "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
       "via": "sbp-m2m"
     },
@@ -2330,22 +2330,23 @@
       "source": "Mutual Funds Association of Pakistan (MUFAP)",
       "cadence": "daily",
       "stale": true,
-      "age_days": 154,
+      "age_days": 155,
       "last_error": "HTTPError: HTTP Error 403: Forbidden",
       "fetched_at": "2026-07-24T13:14:31Z",
       "source_url": "https://www.mufap.com.pk/Industry/IndustryStatDaily?tab=1",
       "last_attempt": "2026-12-25T18:04:32Z"
     },
     "gold": {
-      "ok": true,
+      "ok": false,
       "as_of": null,
       "source": "gold.pk (Karachi Sarafa / APSGJA)",
       "cadence": "intraday",
-      "stale": false,
-      "age_days": 0,
-      "last_error": null,
+      "stale": true,
+      "age_days": 1,
+      "last_error": "HTTPError: HTTP Error 522: <none>",
       "fetched_at": "2026-12-25T17:56:12Z",
-      "source_url": "https://gold.pk/"
+      "source_url": "https://gold.pk/",
+      "last_attempt": "2026-12-26T11:14:58Z"
     },
     "inflation": {
       "ok": true,
@@ -2353,7 +2354,7 @@
       "source": "Pakistan Bureau of Statistics (PBS)",
       "cadence": "monthly",
       "stale": false,
-      "age_days": 25,
+      "age_days": 26,
       "last_error": null,
       "fetched_at": "2026-12-25T18:04:39Z",
       "source_url": "https://www.pbs.gov.pk/cpi"
@@ -2364,7 +2365,7 @@
       "source": "Pakistan Stock Exchange (PSX Data Portal)",
       "cadence": "intraday",
       "stale": false,
-      "age_days": 1,
+      "age_days": 2,
       "last_error": null,
       "fetched_at": "2026-12-25T17:56:17Z",
       "source_url": "https://dps.psx.com.pk/timeseries/eod/KSE100"
@@ -2375,7 +2376,7 @@
       "source": "Pakistan Bureau of Statistics (PBS) + IMF",
       "cadence": "event",
       "stale": true,
-      "age_days": 178,
+      "age_days": 179,
       "last_error": "ValueError: provisional GDP growth sentence not found on PBS page",
       "fetched_at": "2026-10-16T15:40:31Z",
       "source_url": "https://www.pbs.gov.pk/national-accounts-2",
@@ -2387,9 +2388,9 @@
       "source": "PakWheels (OGRA-notified rates)",
       "cadence": "daily",
       "stale": false,
-      "age_days": 0,
+      "age_days": 1,
       "last_error": null,
-      "fetched_at": "2026-12-25T18:04:55Z",
+      "fetched_at": "2026-12-26T11:14:58Z",
       "source_url": "https://www.pakwheels.com/petroleum-prices-in-pakistan",
       "via": "pakwheels"
     },
@@ -2399,7 +2400,7 @@
       "source": "State Bank of Pakistan (SBP)",
       "cadence": "event",
       "stale": false,
-      "age_days": 0,
+      "age_days": 1,
       "last_error": null,
       "fetched_at": "2026-12-25T18:04:43Z",
       "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
@@ -2411,7 +2412,7 @@
       "source": "State Bank of Pakistan (SBP)",
       "cadence": "weekly",
       "stale": false,
-      "age_days": 7,
+      "age_days": 8,
       "last_error": null,
       "fetched_at": "2026-12-25T18:04:36Z",
       "source_url": "https://www.sbp.org.pk/ecodata/rates/m2m/m2m-current.asp",
@@ -2423,7 +2424,7 @@
       "source": "Central Directorate of National Savings (CDNS)",
       "cadence": "event",
       "stale": true,
-      "age_days": 112,
+      "age_days": 113,
       "last_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "fetched_at": "2026-10-01T17:37:11Z",
       "source_url": "https://savings.gov.pk/latest-profit-rates/",
@@ -2438,7 +2439,7 @@
       "source": "https://dps.psx.com.pk/market-watch",
       "cadence": "intraday",
       "stale": false,
-      "age_days": 1,
+      "age_days": 2,
       "last_error": null,
       "fetched_at": "2026-12-25T18:00:49Z"
     }

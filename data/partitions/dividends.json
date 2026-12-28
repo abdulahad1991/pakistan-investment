@@ -2944,9 +2944,11 @@
   },
   "as_of": "2026-12-25",
   "source": "Pakistan Stock Exchange (PSX Data Portal) — company/payouts",
-  "ok": true,
+  "ok": false,
   "fetched_at": "2026-12-25T18:04:31Z",
   "cadence": "daily",
   "count": 79,
-  "latest_announce": "2026-11-02"
+  "latest_announce": "2026-11-02",
+  "last_error": "ValueError: no payouts parsed for any requested symbol",
+  "last_attempt": "2026-12-28T21:54:46Z"
 }

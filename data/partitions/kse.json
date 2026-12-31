@@ -1,13 +1,12 @@
 {
   "name": "kse",
   "value": {
-    "level": 167423.54,
-    "prev_close": 166990.1,
-    "change": 433.44,
-    "change_pct": 0.26,
+    "level": 167334.78,
+    "prev_close": 167423.54,
+    "change": -88.76,
+    "change_pct": -0.05,
     "history": {
       "labels": [
-        "Dec'21",
         "Jan'22",
         "Feb'22",
         "Mar'22",
@@ -70,7 +69,6 @@
         "Dec'26"
       ],
       "values": [
-        44343.74,
         45139.09,
         43999.42,
         44394.56,
@@ -130,17 +128,15 @@
         170041.98,
         167338.73,
         178084.77,
-        167423.54
+        167334.78
       ]
     }
   },
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "source": "Pakistan Stock Exchange (PSX Data Portal)",
-  "ok": false,
-  "fetched_at": "2026-12-30T18:42:46Z",
+  "ok": true,
+  "fetched_at": "2026-12-31T19:00:07Z",
   "cadence": "intraday",
   "metric": "KSE-100 index level (close)",
-  "source_url": "https://dps.psx.com.pk/timeseries/eod/KSE100",
-  "last_error": "RemoteDisconnected: Remote end closed connection without response",
-  "last_attempt": "2026-12-31T12:40:08Z"
+  "source_url": "https://dps.psx.com.pk/timeseries/eod/KSE100"
 }
